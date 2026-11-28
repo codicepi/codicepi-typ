@@ -1,4 +1,5 @@
 #import "../../codicepi-template.typ": (
+  qty,
   Rambiente, Rbeni, Rvita, delta-alpha, delta-occ, h, metri-quadrati, nota, qf, ref-num, t-alpha, tf, th,
 )
 
@@ -33,7 +34,7 @@
 
   #nota[Per "_prevalenti_" si intendono le caratteristiche degli occupanti che per numerosità e tipologia sono più rappresentativi dell'attività svolta nell'ambito considerato in qualsiasi condizione d'esercizio. Ad esempio, un ufficio in cui vi sia modesta presenza solo occasionale e di breve durata di pubblico può essere classificato #delta-occ = A.]
 
-  #delta-alpha: velocità caratteristica prevalente di crescita dell'incendio, riferita al tempo #t-alpha in secondi, impiegato dalla potenza termica per raggiungere il valore di 1000~kW.
+  #delta-alpha: velocità caratteristica prevalente di crescita dell'incendio, riferita al tempo #t-alpha in secondi, impiegato dalla potenza termica per raggiungere il valore di #qty("1000", "kW").
 
   #nota[Per "_prevalente_" si intende la caratteristica rappresentativa del rischio di incendio in qualsiasi condizione d'esercizio. Ad esempio, la presenza nelle attività civili di limitate quantità di prodotti infiammabili per la pulizia adeguatamente stoccati non è considerata significativa e dunque neanche prevalente.]
 
@@ -94,19 +95,19 @@
       align: (center + horizon, center + horizon, left + horizon),
       table.header(th[#delta-alpha], th[#t-alpha [1]], th[Criteri]),
       [1],
-      [600~s \ lenta],
-      [Ambiti di attività con carico di incendio specifico #qf ≤ 200~MJ/#metri-quadrati, oppure ove siano presenti prevalentemente materiali o altri combustibili che contribuiscono in modo trascurabile all'incendio.],
+      [#qty("600", "s") \ lenta],
+      [Ambiti di attività con carico di incendio specifico #qf ≤ #qty("200", "MJ")/#metri-quadrati, oppure ove siano presenti prevalentemente materiali o altri combustibili che contribuiscono in modo trascurabile all'incendio.],
 
       [2],
-      [300~s \ media],
+      [#qty("300", "s") \ media],
       [Ambiti di attività ove siano presenti prevalentemente materiali o altri combustibili che contribuiscono in modo moderato all'incendio.],
 
       [3],
-      [150~s \ rapida],
+      [#qty("150", "s") \ rapida],
       [
         Ambiti con presenza di significative quantità di materiali plastici impilati, prodotti tessili sintetici, apparecchiature elettriche e elettroniche, materiali combustibili non classificati per reazione al fuoco (@ch_reazione_al_fuoco).
 
-        Ambiti ove avvenga impilamento verticale di significative quantità di materiali combustibili con 3,0~m < #h ≤ 5,0~m [2].
+        Ambiti ove avvenga impilamento verticale di significative quantità di materiali combustibili con #qty("3,0", "m") < #h ≤ #qty("5,0", "m") [2].
 
         Stoccaggi classificati HHS3 oppure attività classificate HHP1, secondo la norma UNI EN 12845.
 
@@ -116,9 +117,9 @@
       ],
 
       [4],
-      [75~s \ ultra-rapida],
+      [#qty("75", "s") \ ultra-rapida],
       [
-        Ambiti ove avvenga impilamento verticale di significative quantità di materiali combustibili con #h > 5,0~m [2].
+        Ambiti ove avvenga impilamento verticale di significative quantità di materiali combustibili con #h > #qty("5,0", "m") [2].
 
         Stoccaggi classificati HHS4 oppure attività classificate HHP2, HHP3 o HHP4, secondo la norma UNI EN 12845.
 
@@ -127,7 +128,7 @@
 
       table.footer(
         tf(colspan: 3)[
-          A meno di valutazioni più approfondite da parte del progettista (es.~dati di letteratura, misure dirette, ...), si ritengono non significative ai fini della presente classificazione almeno le quantità di materiali nei compartimenti con carico di incendio specifico #qf ≤ 200~MJ/#metri-quadrati. // FIXME
+          A meno di valutazioni più approfondite da parte del progettista (es.~dati di letteratura, misure dirette, ...), si ritengono non significative ai fini della presente classificazione almeno le quantità di materiali nei compartimenti con carico di incendio specifico #qf ≤ #qty("200", "MJ")/#metri-quadrati. // FIXME
 
           [1] Velocità caratteristica prevalente di crescita dell'incendio.
 

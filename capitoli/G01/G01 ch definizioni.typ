@@ -46,7 +46,7 @@
 
 + Soluzione conforme (_deemed to satisfy provision_): soluzione progettuale di immediata applicazione nei casi specificati, che garantisce il raggiungimento del collegato livello di prestazione.
 
-  #nota[Le soluzioni conformi sono soluzioni progettuali prescrittive che non richiedono ulteriori valutazioni tecniche (es.~"La distanza di protezione è pari a 5 m").]
+  #nota[Le soluzioni conformi sono soluzioni progettuali prescrittive che non richiedono ulteriori valutazioni tecniche (es.~"La distanza di protezione è pari a #qty("5", "m")").]
 
 + Soluzione alternativa (_alternative solution_): soluzione progettuale alternativa alle soluzioni conformi. Il professionista antincendio è tenuto a dimostrare il raggiungimento del collegato livello di prestazione impiegando uno dei _metodi di progettazione della sicurezza antincendio_ ammessi.
 
@@ -275,11 +275,11 @@
 
 + Via d'esodo (o via d'emergenza): percorso senza ostacoli al deflusso, appartenente al sistema d'esodo, che consente agli occupanti di raggiungere un luogo sicuro dal luogo in cui si trovano.
 
-+ Via d'esodo orizzontale: porzione di via d'esodo a quota costante o con pendenza ≤ 5%.
++ Via d'esodo orizzontale: porzione di via d'esodo a quota costante o con pendenza ≤ #qty("5", "%").
 
   #nota[Ad esempio: corridoi, porte, uscite, ...]
 
-+ Via d'esodo verticale: porzione di via d'esodo che consente agli occupanti variazioni di quota con pendenza > 5%.
++ Via d'esodo verticale: porzione di via d'esodo che consente agli occupanti variazioni di quota con pendenza > #qty("5", "%").
 
   #nota[Ad esempio: scale, rampe, ...]
 
@@ -369,7 +369,7 @@
 
 + Capacità di compartimentazione in caso d'incendio: attitudine di un elemento costruttivo a conservare, sotto l'azione del fuoco, un sufficiente isolamento termico ed una sufficiente tenuta ai fumi e ai gas caldi della combustione, nonché tutte le altre prestazioni se richieste.
 
-+ Carico di incendio: potenziale termico netto della totalità dei materiali combustibili contenuti in uno spazio, corretto in base ai parametri indicativi della partecipazione alla combustione dei singoli materiali. Limitatamente agli elementi strutturali di legno, è possibile considerarne il contributo tenendo conto del fatto che gli stessi devono altresì garantire la conseguente resistenza al fuoco. Tale contributo deve essere determinato tramite consolidati criteri di interpretazione del fenomeno. Il carico di incendio è espresso in MJ; convenzionalmente 1 MJ è assunto pari all'energia sviluppata da 0,057 kg di legna equivalente.
++ Carico di incendio: potenziale termico netto della totalità dei materiali combustibili contenuti in uno spazio, corretto in base ai parametri indicativi della partecipazione alla combustione dei singoli materiali. Limitatamente agli elementi strutturali di legno, è possibile considerarne il contributo tenendo conto del fatto che gli stessi devono altresì garantire la conseguente resistenza al fuoco. Tale contributo deve essere determinato tramite consolidati criteri di interpretazione del fenomeno. Il carico di incendio è espresso in MJ; convenzionalmente #qty("1", "MJ") è assunto pari all'energia sviluppata da #qty("0,057", "kg") di legna equivalente.
 
 + Carico d'incendio specifico: carico di incendio riferito all'unità di superficie lorda di piano, espresso in MJ/m#super[2]. // FIXME unit
 
@@ -448,7 +448,7 @@
 
   #nota[Generalmente, le norme adottate dall'ente di normazione nazionale riportano le indicazioni minime dei contenuti della documentazione per la fase preliminare e per la fase definitiva di progetto di un impianto di protezione attiva; i contenuti minimi della specifica di impianto possono essere i medesimi richiesti dalla norma tecnica applicata nella fase di progetto preliminare.]
 
-+ Modifica sostanziale dell'impianto: trasformazione della tipologia originale dell'impianto di protezione attiva contro l'incendio o ampliamento della sua dimensione tipica oltre il 50% dell'originale, ove non diversamente definito da specifica regolamentazione o norma.
++ Modifica sostanziale dell'impianto: trasformazione della tipologia originale dell'impianto di protezione attiva contro l'incendio o ampliamento della sua dimensione tipica oltre il #qty("50", "%") dell'originale, ove non diversamente definito da specifica regolamentazione o norma.
 
 + Tipologia originale dell'impianto: natura dell'impianto di protezione attiva contro l'incendio o dell'agente estinguente utilizzato.
 
@@ -562,7 +562,7 @@
 
 + Tolleranza: differenza in valore assoluto tra la misurazione effettuata in sito e la corrispondente misura progettuale.
 
-  #nota[Ad esempio: larghezza vano di progetto 120 cm, larghezza vano eseguito 122 cm, tolleranza 2 cm. La _tolleranza_ non deve essere confusa con la _precisione_ dello strumento impiegato per la misura. Per definizione, la tolleranza non può essere già impiegata in fase progettuale.]
+  #nota[Ad esempio: larghezza vano di progetto #qty("120", "cm"), larghezza vano eseguito #qty("122", "cm"), tolleranza #qty("2", "cm"). La _tolleranza_ non deve essere confusa con la _precisione_ dello strumento impiegato per la misura. Per definizione, la tolleranza non può essere già impiegata in fase progettuale.]
 
 + Tolleranza ammissibile: valore ammissibile della tolleranza stabilito in forza di una norma o di una regola tecnica o, in assenza, dal progettista.
 
@@ -574,14 +574,14 @@
       align: (left + horizon, left + horizon, center + horizon),
       table.header(th(colspan: 2)[Grandezza misurata], th[Tolleranza ammissibile]),
       table.cell(rowspan: 2)[Lunghezza [1], [2]],
-      [≤ 2,40 m],
-      [±5%],
-      [per la porzione eccedente la lunghezza di 2,40 m],
-      [±2%],
+      [≤ #qty("2,40", "m")],
+      [±#qty("5", "%")],
+      [per la porzione eccedente la lunghezza di #qty("2,40", "m")],
+      [±#qty("2", "%")],
       table.cell(colspan: 2)[Superficie, volume, illuminamento, tempo, massa, temperatura, portata [1]],
-      [±5%],
+      [±#qty("5", "%")],
       table.cell(colspan: 2)[Pressione [1]],
-      [±5%],
+      [±#qty("5", "%")],
       table.footer(
         tf(colspan: 3)[
           [1] Si intendono le grandezze definite nel Sistema internazionale di misura.

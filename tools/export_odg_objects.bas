@@ -140,8 +140,8 @@ Function SafeFilename(name As String) As String
     stem = Replace(stem, "|", "-")
     stem = Replace(stem, "?", "-")
     stem = Replace(stem, "*", "-")
-    Do While InStr(stem, "  ") > 0
-        stem = Replace(stem, "  ", " ")
+    Do While InStr(stem, " ") > 0
+        stem = Replace(stem, " ", " ")
     Loop
     SafeFilename = Trim(stem)
 End Function

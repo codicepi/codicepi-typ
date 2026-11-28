@@ -1,4 +1,5 @@
 #import "../../codicepi-template.typ": (
+  qty,
   Rvita, nota, ref-num, ta, ta-criteri-attribuzione, ta-livelli-prestazione, ta-soluzioni-alternative, tf, th,
 )
 
@@ -65,7 +66,7 @@
 
 + Sono esclusi da valutazione dei requisiti di reazione al fuoco i materiali indicati nel @ch_reazione_al_fuoco_esclusione.
 
-+ Indipendentemente dalle soluzioni conformi adottate per i rivestimenti, sono comunque ammessi materiali, installati a parete o a pavimento, compresi nel gruppo di materiali GM4, per una superficie ≤ 5% della superficie lorda interna delle vie d'esodo o dei locali dell'attività (es.~somma delle superfici lorde di soffitto, pareti, pavimento ed aperture del locale).
++ Indipendentemente dalle soluzioni conformi adottate per i rivestimenti, sono comunque ammessi materiali, installati a parete o a pavimento, compresi nel gruppo di materiali GM4, per una superficie ≤ #qty("5", "%") della superficie lorda interna delle vie d'esodo o dei locali dell'attività (es.~somma delle superfici lorde di soffitto, pareti, pavimento ed aperture del locale).
 
 ==== Soluzioni conformi per il livello di prestazione II <ch_reazione_al_fuoco_livello_ii>
 + Si considera soluzione conforme l'impiego di materiali compresi nel gruppo GM3.
@@ -214,7 +215,7 @@
 
       [2] Non protetti come indicato nella nota [1] della presente tabella.
 
-      [3] Classificazione riferita a prodotti di forma lineare destinati all'isolamento termico di condutture di diametro massimo comprensivo dell'isolamento di 300~mm.
+      [3] Classificazione riferita a prodotti di forma lineare destinati all'isolamento termico di condutture di diametro massimo comprensivo dell'isolamento di #qty("300", "mm").
     ],
     caption: [Classificazione in gruppi di materiali per l'isolamento],
   ) <ta_reazione_isolamento>
@@ -257,7 +258,7 @@
     [B-s2,d0],
     [[na]],
     [B-s3,d0],
-    [Raccordi e giunti per condotte di \ ventilazione e riscaldamento (L < 1,5~m)],
+    [Raccordi e giunti per condotte di \ ventilazione e riscaldamento (L < #qty("1,5", "m"))],
     [1],
     [B-s1,d0],
     [1],
