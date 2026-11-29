@@ -1,8 +1,8 @@
 #import "../../codicepi-template.typ": nota, qty, tf, th
 
-== Strutture sanitarie <ch_rtv_strutture_sanitarie>
+== Strutture sanitarie
 
-=== Campo di applicazione <ch_strutture_sanitarie_campo_di_applicazione>
+=== Campo di applicazione
 
 + La presente regola tecnica verticale reca disposizioni di prevenzione incendi riguardanti:
   + le strutture sanitarie che erogano prestazioni in regime di ricovero ospedaliero o residenziale a ciclo continuativo o diurno con numero di posti letto~P~\>~25;
@@ -11,7 +11,7 @@
 
 #nota[Per superficie complessiva si considera la superficie lorda della struttura comprensiva di servizi e depositi funzionali alla struttura sanitaria medesima.]
 
-=== Definizioni <ch_strutture_sanitarie_definizioni>
+=== Definizioni
 
 + Apparecchiatura ad alta energia di tipo ionizzante: apparecchiatura in grado di accelerare particelle ad energia superiore a #qty("10", "MeV"), per la quale non è possibile escludere a priori la presenza di radioattività, nei pressi della apparecchiatura, anche dopo lo spegnimento della stessa (es.~ciclotroni per la produzione di radiofarmaci, betatroni,~...).
 + Apparecchiatura ad elevata tecnologia: apparecchiatura in grado di accelerare particelle ad energia non superiore a #qty("10", "MeV"), per la quale è possibile escludere a priori la presenza di radioattività, nei pressi dell'apparecchiatura stessa e macchina magnetica che non produce radiazioni ionizzanti (es.~risonanza magnetica, tomografia computerizzata,~...).
@@ -89,11 +89,11 @@
 
 
 
-=== Valutazione del rischio di incendio <ch_strutture_sanitarie_valutazione_del_rischio_di_incendio>
+=== Valutazione del rischio di incendio
 
 + La progettazione della sicurezza antincendio deve essere effettuata attuando la metodologia di cui a @ch_progettazione.
 + La valutazione del rischio di incendio, effettuata secondo la metodologia di cui a @ch_progettazione, deve tener conto della necessaria continuità, anche in caso di incendio, delle cure salvavita eventualmente erogate nell'attività sanitaria.
-+ In @ref_v11_reftable0 si riporta un'indicazione, non esaustiva, del profilo di rischio Rvita per alcune aree delle attività sanitarie. Qualora il progettista scelga valori diversi da quelli proposti, è tenuto a indicare le motivazioni della scelta nei documenti progettuali.
++ In @tab_valutazione_rischio_incendio si riporta un'indicazione, non esaustiva, del profilo di rischio Rvita per alcune aree delle attività sanitarie. Qualora il progettista scelga valori diversi da quelli proposti, è tenuto a indicare le motivazioni della scelta nei documenti progettuali.
 
 
 #figure(
@@ -108,17 +108,17 @@
     table.cell(colspan: 2)[[1] Per uffici non aperti al pubblico è possibile adottare Rvita pari a A1 o A2],
   ),
   caption: [Profili di rischio per le attività sanitarie in funzione delle aree presenti nel compartimento],
-) <ref_v11_reftable0>
+) <tab_valutazione_rischio_incendio>
 
-=== Strategia antincendio <ch_strutture_sanitarie_strategia_antincendio>
+=== Strategia antincendio
 
 + Devono essere applicate tutte le misure antincendio della regola tecnica orizzontale (RTO) attribuendo i livelli di prestazione secondo i criteri in esse definiti, fermo restando quanto indicato al successivo comma~3.
 + Devono essere applicate le prescrizioni di @ch_aree_a_rischio_specifico in merito alle aree a rischio specifico, e, ove pertinenti, le prescrizioni delle altre regole tecniche verticali.
 + Nei paragrafi che seguono sono riportate indicazioni complementari o sostitutive, delle soluzioni conformi previste dai corrispondenti livelli di prestazione della~RTO.
 
-==== Resistenza al fuoco <ch_strutture_sanitarie_resistenza_al_fuoco>
+==== Resistenza al fuoco
 
-+ La classe di resistenza al fuoco dei compartimenti (@ch_resistenza_al_fuoco) non può essere inferiore a quanto previsto in @ref_v11_reftable1.
++ La classe di resistenza al fuoco dei compartimenti (@ch_resistenza_al_fuoco) non può essere inferiore a quanto previsto in @tab_v11_resistenza_fuoco.
 
 
 #figure(
@@ -134,9 +134,9 @@
     [Piani interrati], table.cell(colspan: 3)[60], table.cell(colspan: 2)[90],
   ),
   caption: [Classe di resistenza al fuoco],
-) <ref_v11_reftable1>
+) <tab_v11_resistenza_fuoco>
 
-==== Compartimentazione <ch_strutture_sanitarie_compartimentazione>
+==== Compartimentazione
 
 + I compartimenti destinati ad aree di tipo TA:
   + devono soddisfare il livello di prestazione~III per la compartimentazione (@ch_compartimentazione);
@@ -162,7 +162,7 @@
 
 #nota[Le aree~TA2 e TB2 inserite in attività~SC possono erogare prestazioni sanitarie solo in regime ambulatoriale (non può essere previsto il ricovero o la degenza).]
 
-===== Ubicazione <ch_strutture_sanitarie_ubicazione>
+===== Ubicazione
 
 + Le aree di tipo~TA1 non possono essere ubicate a quota di piano \<~#qty("-1", "m").
 + Le aree di tipo~TM2 con carico di incendio specifico qf~\>~#qty("450", "MJ/m^2") e inserite in opere da costruzione contenenti attività di tipo~SA o SB devono essere ubicate fuori terra o avere accesso diretto da spazio scoperto esterno all'opera da costruzione anche mediante percorso protetto.
@@ -173,26 +173,26 @@
   + l'accesso all'area di tipo~TM3 avviene da spazio scoperto esterno all'opera da costruzione, anche mediante percorso protetto.
 + Le aree di tipo~TM3 ubicate nella stessa opera da costruzione delle attività di tipo~SA o SB con superficie lorda S~\>~#qty("300", "m^2") o carico di incendio specifico~qf~\>~#qty("450", "MJ/m^2") devono essere ubicate fuori terra.
 
-===== Comunicazioni <ch_strutture_sanitarie_comunicazioni>
+===== Comunicazioni
 
 + Le attività di tipo~SA e SB possono comunicare con le attività ad esse funzionali (es.~convitti, scuole mediche,~...).
 + Le aree~TM1 con carico di incendio specifico qf~≤~#qty("200", "MJ/m^2") possono comunicare con le aree di tipo TA.
 + Le aree di tipo~TM1 con carico di incendio specifico qf~\>~#qty("200", "MJ/m^2") dotate di misura di controllo dell'incendio (@ch_controllo_incendio) di livello di prestazione~IV possono comunicare con le aree di tipo TA.
 + Sono ammesse comunicazioni di tipo protetto con chiusure almeno E~30-Sa tra le attività di tipo~SC prive di aree di tipo~TA e altre attività.
 
-==== Esodo <ch_strutture_sanitarie_esodo>
+==== Esodo
 
 + Le aree di tipo~TA devono consentire l'esodo orizzontale progressivo.
 + Le aree di tipo~TA2 devono consentire l'esodo orizzontale progressivo nell'ambito delle stesse aree.
 
 #nota[I varchi e le porte di comunicazione devono essere dimensionati per lo spostamento di pazienti su barella considerando anche l'ingombro delle eventuali apparecchiature elettromedicali da trasportare assieme al paziente.]
 
-==== Gestione della sicurezza antincendio <ch_strutture_sanitarie_gestione_della_sicurezza_antincendio>
+==== Gestione della sicurezza antincendio
 
 + Le attività di tipo~SC con sistemi di esodo comuni con altre attività (@ch_compartimentazione) devono adottare la GSA (@ch_gestione_sicurezza) di livello di prestazione~III.
 + Nelle attività di tipo~SC il centro di gestione delle emergenze può essere ubicato in locale non distinto (es.~ricevimento, reception, portineria,~...).
 
-==== Controllo dell'incendio <ch_strutture_sanitarie_controllo_dellincendio>
+==== Controllo dell'incendio
 
 + Le attività di tipo~SA devono essere dotate di misure di controllo dell'incendio (@ch_controllo_incendio) con livello di prestazione non inferiore a~III.
 + Per le aree di seguito indicate, se ubicate in opere da costruzione contenenti aree~TA o TB, deve essere assicurato il livello di prestazione~IV:
@@ -208,9 +208,9 @@
       + superficie lorda #qty("50", "m^2")~\<~S~≤~#qty("300", "m^2") e qf~\>~(530~-~1,6~·~S)~MJ/m2;
   + TC se di superficie lorda S~\>~#qty("3000", "m^2");
   + TT1 di superficie lorda S~\>~#qty("100", "m^2");
-+ Ai fini della eventuale applicazione della norma UNI~10779, devono essere adottati i parametri riportati in @ref_v11_reftable2.
-+ Nella aree di tipo TM4 con qf~\>~#qty("1200", "MJ/m^2") deve essere prevista la protezione mediante rete idranti all'aperto. Ai fini della eventuale applicazione della norma UNI~10779, devono essere adottati i parametri riportati in @ref_v11_reftable3.
-+ Per la progettazione dell'eventuale impianto automatico di controllo o estinzione dell'incendio di tipo sprinkler secondo norma UNI EN~12845 devono essere adottati i parametri riportati in @ref_v11_reftable4.
++ Ai fini della eventuale applicazione della norma UNI~10779, devono essere adottati i parametri riportati in @tab_v11_controllo_incendio_1.
++ Nella aree di tipo TM4 con qf~\>~#qty("1200", "MJ/m^2") deve essere prevista la protezione mediante rete idranti all'aperto. Ai fini della eventuale applicazione della norma UNI~10779, devono essere adottati i parametri riportati in @tab_v11_controllo_incendio_2.
++ Per la progettazione dell'eventuale impianto automatico di controllo o estinzione dell'incendio di tipo sprinkler secondo norma UNI EN~12845 devono essere adottati i parametri riportati in @tab_v11_controllo_incendio_3.
 
 
 #figure(
@@ -231,7 +231,7 @@
     )[[1] Per attività~SA o SB distribuite in più opere da costruzione, il livello di pericolosità per il dimensionamento della rete idranti a protezione interna, può essere selezionato in riferimento ai posti letto di ciascuna opera da costruzione. \\ [2] Per attività~SA o SB distribuite in più opere da costruzione, la protezione esterna e le caratteristiche della alimentazione idrica devono essere selezionati in riferimento ai posti letto dell'intera attività. \\ [3] È consentita alimentazione promiscua secondo UNI~10779.],
   ),
   caption: [Parametri progettuali per rete idranti ordinaria secondo UNI~10779 e caratteristiche minime alimentazione idrica UNI~EN 12845],
-) <ref_v11_reftable2>
+) <tab_v11_controllo_incendio_1>
 
 
 #figure(
@@ -242,7 +242,7 @@
     [2], [Capacità ordinaria], [Singola],
   ),
   caption: [Parametri progettuali per rete idranti all'aperto secondo UNI~10779 e caratteristiche minime alimentazione idrica UNI~EN 12845],
-) <ref_v11_reftable3>
+) <tab_v11_controllo_incendio_2>
 
 
 #figure(
@@ -255,11 +255,11 @@
     [PE], [Doppia],
   ),
   caption: [Parametri progettuali impianto sprinkler e caratteristiche minime alimentazione idrica],
-) <ref_v11_reftable4>
+) <tab_v11_controllo_incendio_3>
 
-==== Rivelazione ed allarme <ch_strutture_sanitarie_rivelazione_ed_allarme>
+==== Rivelazione ed allarme
 
-+ L'attività deve essere dotata di misure di rivelazione ed allarme (@ch_irai) secondo i livelli di prestazione di cui a @ref_v11_reftable5.
++ L'attività deve essere dotata di misure di rivelazione ed allarme (@ch_irai) secondo i livelli di prestazione di cui a @tab_v11_rivelazione_allarme.
 
 
 #figure(
@@ -299,19 +299,19 @@
     )[[1] Per attività di tipo~SC ubicate in un'opera da costruzione monopiano è consentito il livello di prestazione~II. \\ [2] Le eventuali funzioni~E, F, G ed H devono essere automatiche su comando della centrale o con centrali autonome di azionamento asservite alla centrale master. \\ [3] Deve essere previsto il sistema EVAC. \\ [4] Nelle aree~TA e TB devono essere implementate le funzioni secondarie~E ed F per il monitoraggio, in tempo reale, dello stato di trasmissione e ricezione dell'allarme incendio. \\ [5] La funzione~A (rivelazione automatica) deve essere estesa alle aree~TM0, TM1, TM2 e TM3.],
   ),
   caption: [Livelli di prestazione per la rivelazione ed allarme],
-) <ref_v11_reftable5>
+) <tab_v11_rivelazione_allarme>
 
-==== Controllo di fumi e calore <ch_strutture_sanitarie_controllo_di_fumi_e_calore>
+==== Controllo di fumi e calore
 
 + Nei compartimenti destinati ad aree di tipo~TA2, le aperture di smaltimento per il livello di prestazione~II (@ch_sefc) devono essere realizzate secondo il tipo d'impiego~SEb.
 + Le aree di tipo~TB2 con presenza di sorgenti di radiazioni ionizzanti non sigillate e in generale ogni area ove, a seguito d'incendio, non si può escludere la presenza di contaminazione radiologica dei prodotti della combustione, devono essere dotate di sistemi di ventilazione meccanica dotati di filtri assoluti (es.~filtri assoluti a carboni attivi,~...), realizzati in modo da evitare la dispersione di sostanze radiologiche eventualmente contenute nei prodotti della combustione.
 + I sistemi di ventilazione meccanica delle aree di tipo~TB2 devono essere in grado di garantire la prestazione in caso di incendio. L'alimentazione elettrica dell'impianto deve essere garantita, oltre che dalla sorgente di alimentazione ordinaria, da alimentazione di sicurezza con caratteristiche di autonomia ed interruzione previste per "altri impianti" (@ch_sicurezza_impianti).
 
-==== Operatività antincendio <ch_strutture_sanitarie_operativit_antincendio>
+==== Operatività antincendio
 
 #nota[In @ch_esodo per i compartimenti con profilo di rischio~D1 e D2 è richiesta la presenza di un ascensore (montalettighe) antincendio.]
 
-==== Sicurezza degli impianti tecnologici e di servizio <ch_strutture_sanitarie_sicurezza_degli_impianti_tecnologici_e_di_servizio>
+==== Sicurezza degli impianti tecnologici e di servizio
 
 + Nelle attività di tipo~SA, allo scopo di evitare che un incendio sviluppatosi in un'area dell'attività comporti l'interruzione dell'alimentazione elettrica anche in aree non coinvolte dall'incendio, la distribuzione elettrica dal quadro principale di distribuzione, sino ai quadri dei compartimenti delle aree di tipo~TA o TB, deve essere protetta dall'incendio per una durata pari alla classe di resistenza al fuoco più elevata dei compartimenti attraversati.
 + Gli impianti tecnologici e di servizio di ciascun compartimento delle aree di tipo~TA2 devono essere realizzati in modo da garantire la continuità delle prestazioni sanitarie anche in caso di incendio coinvolgente un qualunque altro compartimento dell'attività.
@@ -325,7 +325,7 @@
 
 + I gas refrigeranti negli impianti di climatizzazione e condizionamento (@ch_sicurezza_impianti) inseriti in aree di tipo~TA, TB o TC, devono essere classificati~A1 o A2L secondo la norma ISO~817.
 
-=== Altre indicazioni <ch_strutture_sanitarie_altre_indicazioni>
+=== Altre indicazioni
 
 + Nelle attività di tipo~SA e SB è consentito detenere bombole di gas medicali nelle aree di tipo~TA e TB, con esclusione dei percorsi di esodo e nelle aree degli ambienti con presenza di visitatori non autorizzati all'assistenza, sotto l'osservanza delle seguenti prescrizioni:
   + il numero di bombole deve essere strettamente limitato alle esigenze sanitarie in caso di emergenza;
@@ -344,7 +344,7 @@
 === Opera da costruzione con un numero di posti letto~P~≤~25 <ch_strutture_sanitarie_opera_da_costruzione_con_un_numero_di_posti_letto_p_25>
 
 + Per le attività di tipo~SA o SB con numero di posti letto~P~≤~25 si applicano le prescrizioni della regola tecnica orizzontale (RTO) con le seguenti soluzioni progettuali complementari o sostitutive e prescrizioni aggiuntive:
-  + Le misure antincendio per le aree~TA si applicano con i livelli di prestazione indicati in @ref_v11_reftable6.
+  + Le misure antincendio per le aree~TA si applicano con i livelli di prestazione indicati in @tab_opera_costruzione_numero_posti_letto_p_25.
 
 
 #figure(
@@ -362,4 +362,4 @@
     )[[1] Il livello di prestazione del sistema di gestione della sicurezza antincendio delle opere da costruzione in cui sono eventualmente distribuiti i complessi ospedalieri, deve essere corrispondente a quello dell'intero complesso.],
   ),
   caption: [Livelli di prestazione per attività in opere da costruzione con un numero di posti letto~P~≤~25],
-) <ref_v11_reftable6>
+) <tab_opera_costruzione_numero_posti_letto_p_25>

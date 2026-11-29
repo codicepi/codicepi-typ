@@ -2,11 +2,11 @@
 
 == Attività commerciali <ch_rtv_commerciali>
 
-=== Campo di applicazione <ch_attivit_commerciali_campo_di_applicazione>
+=== Campo di applicazione
 
 + La presente regola tecnica verticale reca disposizioni di prevenzione incendi riguardanti le attività commerciali, ove sia prevista la vendita e l'esposizione di beni, con superficie lorda superiore a~#qty("400", "m^2") comprensiva di servizi, depositi e spazi comuni coperti.
 
-=== Definizioni <ch_attivit_commerciali_definizioni>
+=== Definizioni
 
 + Attività commerciale: attività costituita da una o più aree di vendita comunicanti anche afferenti a responsabili diversi, comprensiva di servizi, depositi e spazi comuni coperti.
 + Spazio comune: area a servizio di più aree di vendita (es.~atrii, gallerie, sistemi di collegamento quali corridoi, scale,~...).
@@ -17,7 +17,7 @@
 
 + Articoli pirotecnici NSL: articoli pirotecnici non soggetti a _licenza per la minuta vendita di esplosivi_ ai sensi del Regio Decreto 18 giugno 1931, n. 773.
 
-=== Classificazioni <ch_attivit_commerciali_classificazioni>
+=== Classificazioni
 
 + Ai fini della presente regola tecnica, le attività commerciali sono classificate come segue:
   + in relazione alla _superficie lorda utile_ A:
@@ -72,25 +72,25 @@
 
 + Sono considerate aree a rischio specifico (@ch_aree_a_rischio_specifico) almeno le seguenti aree: aree TK1, TK2, TM2, TM3, TT2.
 
-=== Valutazione del rischio di incendio <ch_attivit_commerciali_valutazione_del_rischio_di_incendio>
+=== Valutazione del rischio di incendio
 
 + La progettazione della sicurezza antincendio deve essere effettuata attuando la metodologia di cui a @ch_progettazione.
 + I profili di rischio sono determinati secondo la metodologia di cui a @ch_profili_di_rischio.
 
-=== Strategia antincendio <ch_attivit_commerciali_strategia_antincendio>
+=== Strategia antincendio
 
 + Devono essere applicate tutte le misure antincendio della _regola tecnica orizzontale_ attribuendo i livelli di prestazione secondo i criteri in esse definiti, fermo restando quanto indicato al successivo comma~3.
 + Devono essere applicate le prescrizioni di @ch_aree_a_rischio_specifico in merito alle aree a rischio specifico e le prescrizioni delle altre _regole tecniche verticali_, ove pertinenti.
 + Nei paragrafi che seguono sono riportate indicazioni complementari o sostitutive delle _soluzioni conformi_ previste dai corrispondenti livelli di prestazione della RTO.
 
-==== Reazione al fuoco <ch_attivit_commerciali_reazione_al_fuoco>
+==== Reazione al fuoco
 
 + Nelle vie d'esodo verticali, _percorsi d'esodo_ (es.~corridoi, atri, filtri,~...) e _spazi calmi_ devono essere impiegati materiali appartenenti almeno al gruppo~GM2 di reazione al fuoco (@ch_reazione_al_fuoco).
 + Negli spazi di esposizione e vendita delle aree~TA devono essere impiegati materiali almeno appartenenti al gruppo~GM3, limitatamente ai materiali per _rivestimento e completamento_, per _isolamento_, per _impianti_ (@ch_reazione_al_fuoco_classificazione).
 
-==== Resistenza al fuoco <ch_attivit_commerciali_resistenza_al_fuoco>
+==== Resistenza al fuoco
 
-+ La classe di resistenza al fuoco dei compartimenti (@ch_resistenza_al_fuoco) non può essere inferiore a quanto previsto in @ref_v08_reftable0.
++ La classe di resistenza al fuoco dei compartimenti (@ch_resistenza_al_fuoco) non può essere inferiore a quanto previsto in @tab_v08_resistenza_fuoco.
 
 
 #figure(
@@ -108,12 +108,12 @@
     )[[1] Per le attività classificate AA o AB, che occupino un unico piano a quota compresa fra #qty("-1", "m") e +#qty("1", "m"), in opere da costruzione destinate esclusivamente a tali attività e compartimentate rispetto ad altre opere da costruzione, senza comunicazioni, è ammessa classe di resistenza al fuoco ≥~15.],
   ),
   caption: [Classe di resistenza al fuoco],
-) <ref_v08_reftable0>
+) <tab_v08_resistenza_fuoco>
 
-==== Compartimentazione <ch_attivit_commerciali_compartimentazione>
+==== Compartimentazione
 
-+ Le aree di tipo TA devono rispettare le quote di piano, le limitazioni e le misure antincendio di @ref_v08_reftable1.
-+ Le aree dell'attività devono avere le caratteristiche di compartimentazione (@ch_compartimentazione) previste in @ref_v08_reftable2
++ Le aree di tipo TA devono rispettare le quote di piano, le limitazioni e le misure antincendio di @tab_v08_compartimentazione_1.
++ Le aree dell'attività devono avere le caratteristiche di compartimentazione (@ch_compartimentazione) previste in @tab_v08_compartimentazione_2
 + Per le attività con controllo dell'incendio (@ch_controllo_incendio) di livello di prestazione~IV, la quota #qty("12", "m") dei piani di @ch_compartimentazione_multipiano per la _compartimentazione multipiano_ è riferibile a~#qty("15", "m").
 + Le aree~TA devono essere compartimentate rispetto alle aree~TK2, oppure devono essere interposte distanze di separazione (@ch_compartimentazione) assumendo il carico d'incendio specifico delle aree~TK2 #qf~≥~#qty("600", "MJ/m^2").
 + Sono ammesse le seguenti comunicazioni tra diverse attività (@ch_compartimentazione):
@@ -146,7 +146,7 @@
     )[[1] Per attività con quota dei piani h~\>~#qty("24", "m"), vie di esodo verticali di tipo a prova di fumo. \\ [2] Per attività con carico d'incendio specifico #qf ≤~#qty("600", "MJ/m^2") è ammesso il livello di prestazione~III per il controllo dell'incendio (@ch_controllo_incendio). \\ [3] Nel caso di un solo piano interrato è ammessa quota dei piani~h sino a #qty("-7,5", "m").],
   ),
   caption: [Quote di piano, limitazioni e misure antincendio delle aree di tipo TA],
-) <ref_v08_reftable1>
+) <tab_v08_compartimentazione_1>
 
 
 #figure(
@@ -168,9 +168,9 @@
     )[[1] Nessun requisito aggiuntivo per le aree TM1 rispetto alle aree TB2. \\ [2] Per attività HB, se le aree TK1 o TM2 sono ubicate a quota \<~#qty("-1", "m"), il resto dell'attività accessibile al pubblico deve essere a prova di fumo proveniente dalle medesime aree.],
   ),
   caption: [Compartimentazione],
-) <ref_v08_reftable2>
+) <tab_v08_compartimentazione_2>
 
-==== Esodo <ch_attivit_commerciali_esodo>
+==== Esodo
 
 + La progettazione dell'esodo (@ch_esodo) deve prevedere densità di affollamento almeno pari a 0,2~persone/m#super[2] per gli spazi comuni aperti al pubblico considerando, inoltre, gli eventuali ulteriori affollamenti provenienti da altre attività.
 
@@ -180,7 +180,7 @@
   + aree di vendita di piccole attività commerciali al dettaglio con settore alimentare o misto le aree TA delle attività AA o AB;
   + aree di vendita di piccole attività commerciali al dettaglio con specifica gamma merceologica non alimentare le aree TA delle attività AA;
 + Le vie d'esodo (@ch_esodo) delle aree TA non devono attraversare le altre tipologie di aree.
-+ Ai fini del computo della lunghezza di esodo, la _mall_ può essere assimilata a _luogo sicuro temporaneo_ se sono verificate tutte le condizioni di cui a @ref_v08_reftable3.
++ Ai fini del computo della lunghezza di esodo, la _mall_ può essere assimilata a _luogo sicuro temporaneo_ se sono verificate tutte le condizioni di cui a @tab_v08_esodo.
 
 
 #figure(
@@ -196,9 +196,9 @@
     [Controllo fumo e calore (@ch_sefc) di livello di prestazione~III, esteso alla mall e a tutti gli ambiti non compartimentati che vi si affacciano.],
   ),
   caption: [Condizioni per assimilare la mall a luogo sicuro temporaneo],
-) <ref_v08_reftable3>
+) <tab_v08_esodo>
 
-==== Gestione della sicurezza antincendio <ch_attivit_commerciali_gestione_della_sicurezza_antincendio>
+==== Gestione della sicurezza antincendio
 
 + Le attività commerciali con sistemi d'esodo comuni rispetto ad altre attività (@ch_compartimentazione) devono adottare la GSA (@ch_gestione_sicurezza) di livello di prestazione~III.
 + La GSA in condizione ordinarie (@ch_gestione_sicurezza) deve prevedere specifiche procedure per la verifica e l'osservanza delle limitazioni e delle condizioni di esercizio previste nella progettazione delle singole aree dell'attività.
@@ -207,16 +207,16 @@
 
 + Le attività classificate AD+HB, AD+HC, AE o HD devono prevedere il centro di gestione delle emergenze in apposito locale (@ch_gestione_sicurezza).
 
-==== Controllo dell'incendio <ch_attivit_commerciali_controllo_dellincendio>
+==== Controllo dell'incendio
 
-+ L'attività deve essere dotata di misure di controllo dell'incendio (@ch_controllo_incendio) secondo i livelli di prestazione previsti in @ref_v08_reftable4.
++ L'attività deve essere dotata di misure di controllo dell'incendio (@ch_controllo_incendio) secondo i livelli di prestazione previsti in @tab_v08_controllo_incendio_1.
 + Per la scelta del tipo di estintori, nella aree TA, TB1 e~TB2, è necessario tener conto degli effetti causati sugli occupanti dall'erogazione dell'agente estinguente.
 
 #nota[Al fine dell'efficacia nei confronti dei principi di incendio di classe A o classe B, è preferibile l'utilizzo di estintori a base d'acqua (estintori idrici).]
 
-+ Nella aree TK2 con #qf~\>~#qty("1200", "MJ/m^2") deve essere prevista la protezione mediante una _rete idranti all'aperto_. Ai fini della eventuale applicazione della norma UNI~10779, devono essere adottati i parametri riportati in @ref_v08_reftable5.
-+ Ai fini della eventuale applicazione della norma UNI~10779 per le reti idranti ordinarie, devono essere adottati i parametri riportati in @ref_v08_reftable6.
-+ Per la progettazione dell'eventuale impianto automatico di controllo o estinzione dell'incendio di tipo sprinkler secondo norma UNI EN~12845 devono essere adottati i parametri riportati in @ref_v08_reftable7.
++ Nella aree TK2 con #qf~\>~#qty("1200", "MJ/m^2") deve essere prevista la protezione mediante una _rete idranti all'aperto_. Ai fini della eventuale applicazione della norma UNI~10779, devono essere adottati i parametri riportati in @tab_v08_controllo_incendio_2.
++ Ai fini della eventuale applicazione della norma UNI~10779 per le reti idranti ordinarie, devono essere adottati i parametri riportati in @tab_v08_controllo_incendio_3.
++ Per la progettazione dell'eventuale impianto automatico di controllo o estinzione dell'incendio di tipo sprinkler secondo norma UNI EN~12845 devono essere adottati i parametri riportati in @tab_v08_controllo_incendio_4.
 
 
 #figure(
@@ -240,7 +240,7 @@
     )[[1] Livello di prestazione III per le attività con carico d'incendio specifico #qf~\>~#qty("600", "MJ/m^2"). \\ [2] Livello di prestazione II per le attività con carico d'incendio specifico #qf~\<~#qty("100", "MJ/m^2"). \\ [3] Livello di prestazione IV con carico d'incendio specifico #qf~\>~#qty("900", "MJ/m^2"), oppure con carico d'incendio specifico #qf~\>~#qty("600", "MJ/m^2") se ubicate in opere da costruzione con presenza di altre attività (fabbricato o edificio di tipo misto). \\ [4] Livello di prestazione~IV con carico d'incendio specifico #qf~≤~#qty("600", "MJ/m^2"). \\ [5] Per le aree TK2, livello di prestazione~III],
   ),
   caption: [Livelli di prestazione per il controllo dell'incendio],
-) <ref_v08_reftable4>
+) <tab_v08_controllo_incendio_1>
 
 
 #figure(
@@ -251,7 +251,7 @@
     [2], [Capacità ordinaria], [Singola],
   ),
   caption: [Parametri progettuali per rete idranti all'aperto secondo UNI 10779 e caratteristiche minime alimentazione idrica UNI~EN 12845],
-) <ref_v08_reftable5>
+) <tab_v08_controllo_incendio_2>
 
 
 #figure(
@@ -277,7 +277,7 @@
     )[[1] Per le attività HC o HD si indica il livello di pericolosità 2. \\ [2] Per le attività AA+HA è ammessa alimentazione idrica di tipo promiscuo; per le attività HD si indica alimentazione idrica di tipo singola superiore. \\ [3] Per le attività con carico di incendio specifico #qf~\>~#qty("1200", "MJ/m^2") si indica il livello di pericolosità 3. \\ [4] Per le attività AE con superficie lorda utile \>~#qty("50000", "m^2") si indica alimentazione doppia.],
   ),
   caption: [Parametri progettuali per rete idranti ordinarie secondo UNI 10779 e caratteristiche minime alimentazione idrica UNI~EN 12845],
-) <ref_v08_reftable6>
+) <tab_v08_controllo_incendio_3>
 
 
 #figure(
@@ -292,11 +292,11 @@
     )[[1] Per le eventuali aree TK1 o TM inserite in attività AA o AB si indica alimentazione idrica di tipo singolo. \\ [2] Per le eventuali aree TZ secondo valutazione del rischio. \\ [3] Per le attività AE con superfici lorda utile \>~#qty("50000", "m^2") si indica alimentazione doppia.],
   ),
   caption: [Parametri progettuali impianto sprinkler e caratteristiche minime alimentazione idrica secondo UNI EN 12845],
-) <ref_v08_reftable7>
+) <tab_v08_controllo_incendio_4>
 
-==== Rivelazione ed allarme <ch_attivit_commerciali_rivelazione_ed_allarme>
+==== Rivelazione ed allarme
 
-+ L'attività deve essere dotata di misure di rivelazione ed allarme (@ch_irai) secondo i livelli di prestazione di cui a @ref_v08_reftable8.
++ L'attività deve essere dotata di misure di rivelazione ed allarme (@ch_irai) secondo i livelli di prestazione di cui a @tab_v08_rivelazione_allarme.
 + Per il livello di prestazione~IV deve essere previsto il sistema EVAC esteso almeno alle aree TA.
 
 
@@ -314,11 +314,11 @@
     )[[1] Per attività con carico d'incendio specifico #qf ≤~#qty("600", "MJ/m^2") o ubicata in un'opera da costruzione monopiano è consentito il livello di prestazione~II. \\ [2] Le eventuali funzioni E, F, G ed H devono essere automatiche su comando della centrale o con centrali autonome di azionamento asservite alla centrale master.],
   ),
   caption: [Livelli di prestazione per rivelazione ed allarme],
-) <ref_v08_reftable8>
+) <tab_v08_rivelazione_allarme>
 
-==== Controllo di fumi e calore <ch_attivit_commerciali_controllo_di_fumi_e_calore>
+==== Controllo di fumi e calore
 
-+ Le aree TA devono essere dotate di misure per il controllo di fumi e calore (@ch_sefc) secondo i livelli di prestazione di cui a @ref_v08_reftable9.
++ Le aree TA devono essere dotate di misure per il controllo di fumi e calore (@ch_sefc) secondo i livelli di prestazione di cui a @tab_v08_controllo_fumi_calore.
 
 
 #figure(
@@ -334,17 +334,17 @@
     [AB, AC, AD, AE], [Nessuna], [III],
   ),
   caption: [Livelli di prestazione per il controllo di fumi e calore per le aree TA],
-) <ref_v08_reftable9>
+) <tab_v08_controllo_fumi_calore>
 
-==== Operatività antincendio <ch_attivit_commerciali_operativit_antincendio>
+==== Operatività antincendio
 
 + Le attività di tipo HC e HD devono essere dotate di almeno un ascensore antincendio (@ch_operatività e @ch_ascensori) a servizio di tutti i piani dell'attività.
 
-==== Sicurezza impianti tecnologici e di servizio <ch_attivit_commerciali_sicurezza_impianti_tecnologici_e_di_servizio>
+==== Sicurezza impianti tecnologici e di servizio
 
 + I gas refrigeranti negli impianti centralizzati di climatizzazione e condizionamento (@ch_sicurezza_impianti) e di refrigerazione alimentare, inseriti in aree~TA, devono essere classificati~A1 o~A2L secondo ISO~817.
 
-=== Altre indicazioni <ch_attivit_commerciali_altre_indicazioni>
+=== Altre indicazioni
 
 + All'interno delle aree TA, TB1 e TB2 non è ammesso l'impiego di apparecchiature alimentate a combustibile liquido o gassoso.
 
@@ -355,7 +355,7 @@
   + recipienti di GPL di singola capacità ≤~#qty("5", "kg"), in quantitativi ≤~#qty("75", "kg"), in locali posti a quota h ≥~#qty("-1", "m");
   + _articoli pirotecnici NSL_, con quantitativi netti di manufatti ≤~#qty("50", "kg").
 
-=== Riferimenti <ch_attivit_commerciali_riferimenti>
+=== Riferimenti
 
 + Si indicano i seguenti riferimenti:
   + Instruction technique n°263 relative à la construction et au désenfumage des volumes libres intérieurs dans les établissements recevant du public, France.

@@ -1,12 +1,12 @@
 #import "../../codicepi-template.typ": nota, qty, tf, th
 
-== Musei, gallerie, esposizioni, mostre, biblioteche e archivi in edifici tutelati <ch_rtv_edifici_tutelati>
+== Musei, gallerie, esposizioni, mostre, biblioteche e archivi in edifici tutelati
 
 === Campo di applicazione <ch_edifici_sottoposti_a_tutela_campo_di_applicazione>
 
 + La presente regola tecnica verticale reca disposizioni di prevenzione incendi riguardanti gli edifici sottoposti a tutela ai sensi del decreto legislativo 22~gennaio~2004, n.~42, aperti al pubblico, destinati a contenere musei, gallerie, esposizioni, mostre, biblioteche e archivi.
 
-=== Definizioni <ch_edifici_sottoposti_a_tutela_definizioni>
+=== Definizioni
 
 + Bene tutelato: bene mobile o immobile soggetto alle disposizioni di tutela ai sensi del decreto legislativo 22~gennaio 2004, n.~42.
 
@@ -20,7 +20,7 @@
 
 #nota[Dal campo di applicazione della presente RTV sono escluse le attività temporanee collocate in opere da costruzione non permanentemente dedicate alle attività di cui a @ch_edifici_sottoposti_a_tutela_campo_di_applicazione, per le quali la presente RTV può comunque costituire un utile riferimento.]
 
-=== Classificazioni <ch_edifici_sottoposti_a_tutela_classificazioni>
+=== Classificazioni
 
 + Ai fini della presente regola tecnica, le aree dell'attività sono classificate come segue:
 
@@ -46,12 +46,12 @@ TA: locali aperti al pubblico dedicati a sale espositive, sala lettura, sala di 
 
 + Sono considerate aree a rischio specifico (@ch_aree_a_rischio_specifico) almeno le seguenti aree: aree~TK1.
 
-=== Valutazione del rischio di incendio <ch_edifici_sottoposti_a_tutela_valutazione_del_rischio_di_incendio>
+=== Valutazione del rischio di incendio
 
 + La progettazione della sicurezza antincendio deve essere effettuata attuando la metodologia di cui a @ch_progettazione.
 + I profili di rischio sono determinati secondo la metodologia di cui a @ch_profili_di_rischio.
 
-=== Strategia antincendio <ch_edifici_sottoposti_a_tutela_strategia_antincendio>
+=== Strategia antincendio
 
 + Devono essere applicate tutte le misure antincendio della regola tecnica orizzontale attribuendo i livelli di prestazione secondo i criteri in esse definiti, fermo restando quanto indicato al successivo comma~3.
 + Devono essere applicate le prescrizioni di @ch_aree_a_rischio_specifico in merito alle aree a rischio specifico e le prescrizioni delle altre regole tecniche verticali, ove pertinenti.
@@ -62,9 +62,9 @@ TA: locali aperti al pubblico dedicati a sale espositive, sala lettura, sala di 
 + Nelle vie d'esodo verticali, percorsi d'esodo (es.~corridoi, atri, filtri,~...) e spazi calmi devono essere impiegati materiali appartenenti almeno al gruppo~GM2 di reazione al fuoco (@ch_reazione_al_fuoco).
 + Non è richiesta la verifica dei requisiti di reazione al fuoco dei beni tutelati ivi compresi i beni costituenti arredo storico (es.~librerie, cassettonati, tendaggi, poltrone, mobilio,~...).
 
-==== Resistenza al fuoco <ch_edifici_sottoposti_a_tutela_resistenza_al_fuoco>
+==== Resistenza al fuoco
 
-+ La classe di resistenza al fuoco dei compartimenti (@ch_resistenza_al_fuoco) non può essere inferiore a quanto previsto in @ref_v10_reftable0.
++ La classe di resistenza al fuoco dei compartimenti (@ch_resistenza_al_fuoco) non può essere inferiore a quanto previsto in @tab_v10_resistenza_fuoco.
 + Per le aree TA, TC, TO, ove la natura di bene tutelato non renda possibile l'adeguamento o la determinazione della classe di resistenza al fuoco richiesta, devono essere adottati tutti i seguenti requisiti aggiuntivi:
   + valore di qf,d~\<~#qty("200", "MJ/m^2"), calcolato escludendo gli elementi strutturali portanti combustibili e i beni tutelati;
   + sistema di gestione della sicurezza antincendio di livello di prestazione~III.
@@ -79,12 +79,12 @@ TA: locali aperti al pubblico dedicati a sale espositive, sala lettura, sala di 
     [≤ #qty("-1", "m")], [60],
   ),
   caption: [Classe di resistenza al fuoco],
-) <ref_v10_reftable0>
+) <tab_v10_resistenza_fuoco>
 
-==== Compartimentazione <ch_edifici_sottoposti_a_tutela_compartimentazione>
+==== Compartimentazione
 
 + Le aree di tipo TA e TO non devono essere ubicate a quota \<~#qty("-5", "m").
-+ Le aree dell'attività devono avere le caratteristiche di compartimentazione (@ch_compartimentazione) previste in @ref_v10_reftable1.
++ Le aree dell'attività devono avere le caratteristiche di compartimentazione (@ch_compartimentazione) previste in @tab_v10_compartimentazione.
 + Per le particolari caratteristiche costruttive e architettoniche proprie degli edifici tutelati, la quota #qty("12", "m") dei piani di @ch_compartimentazione_multipiano per la compartimentazione multipiano è riferibile a #qty("18", "m").
 + Sono ammesse comunicazioni tra le attività di cui a @ch_edifici_sottoposti_a_tutela_campo_di_applicazione e altre attività civili (@ch_compartimentazione), anche se afferenti a responsabili diversi pur in assenza di necessità funzionale. Nel caso in cui tali comunicazioni avvengano tramite un sistema di esodo comune, i compartimenti dovranno essere:
   + di tipo protetto per attività con profili di rischio Rvita A1, A2, B1 o B2;
@@ -101,11 +101,11 @@ TA: locali aperti al pubblico dedicati a sale espositive, sala lettura, sala di 
     [TZ], [Secondo le risultanze della valutazione del rischio],
   ),
   caption: [Compartimentazione],
-) <ref_v10_reftable1>
+) <tab_v10_compartimentazione>
 
-==== Esodo <ch_edifici_sottoposti_a_tutela_esodo>
+==== Esodo
 
-+ Sono ammesse le soluzioni conformi (@ch_esodo) di cui a @ref_v10_reftable2 alle seguenti condizioni aggiuntive:
++ Sono ammesse le soluzioni conformi (@ch_esodo) di cui a @tab_v10_esodo alle seguenti condizioni aggiuntive:
   + nelle vie di esodo verticali, percorsi d'esodo (corridoi, atri, filtri,~...) e spazi calmi devono essere impiegati materiali appartenenti al gruppo~GM0 o GM1 di reazione al fuoco, fatto salvo quanto previsto al comma~2 di @ch_edifici_sottoposti_a_tutela_reazione_al_fuoco;
   + la porzione di impianto di illuminazione di sicurezza in corrispondenza delle criticità sia progettato per garantire il doppio dell'illuminamento minimo previsto dalla norma UNI EN~1838;
   + siano previste specifiche misure gestionali (@ch_gestione_sicurezza).
@@ -129,11 +129,11 @@ TA: locali aperti al pubblico dedicati a sale espositive, sala lettura, sala di 
     [[1] Le larghezze minime per le vie d'esodo orizzontali \<~#qty("800", "mm") della tabella~S.4-28 (@ch_esodo) possono essere applicate ai varchi da ambiti serviti con i criteri previsti.],
   ),
   caption: [Soluzioni conformi per l'esodo],
-) <ref_v10_reftable2>
+) <tab_v10_esodo>
 
-==== Gestione della sicurezza antincendio <ch_edifici_sottoposti_a_tutela_gestione_della_sicurezza_antincendio>
+==== Gestione della sicurezza antincendio
 
-+ Ad integrazione delle soluzioni conformi relative ai livelli di prestazione previsti, deve essere attuato quanto riportato in @ref_v10_reftable3.
++ Ad integrazione delle soluzioni conformi relative ai livelli di prestazione previsti, deve essere attuato quanto riportato in @tab_gestione_sicurezza_antincendio.
 + Qualora il centro di gestione delle emergenze (@ch_gestione_sicurezza) non possa garantire il rispetto dei requisiti di accesso previsti, le dotazioni (es.~planimetrie, schemi funzionali di impianti, strumenti di comunicazione, controllo degli impianti di protezione attiva,~...) devono essere duplicate in un compartimento distinto.
 + Le attività di cui a @ch_edifici_sottoposti_a_tutela_campo_di_applicazione con sistemi d'esodo comuni rispetto ad altre attività (@ch_esodo) devono adottare la GSA (@ch_gestione_sicurezza) di livello di prestazione~III.
 + I sottotetti (aree~TZ) devono essere mantenuti liberi da materiali di ogni genere.
@@ -153,7 +153,7 @@ TA: locali aperti al pubblico dedicati a sale espositive, sala lettura, sala di 
     )[[1] Ad esempio disalimentazione impianti elettrici fuori dall'orario di lavoro, adeguamento segnaletica di sicurezza, impedimento vie di esodo, controllo lavorazioni a caldo,~...],
   ),
   caption: [Requisiti aggiuntivi per la GSA],
-) <ref_v10_reftable3>
+) <tab_gestione_sicurezza_antincendio>
 
 ===== Piano di limitazione dei danni <ch_edifici_sottoposti_a_tutela_piano_di_limitazione_dei_danni>
 
@@ -172,7 +172,7 @@ TA: locali aperti al pubblico dedicati a sale espositive, sala lettura, sala di 
 
 #nota[Ad esempio: zone in cui è necessario evitare o limitare l'uso di acqua per minimizzare i danni ai beni tutelati in esso contenuti~...]
 
-==== Controllo dell'incendio <ch_edifici_sottoposti_a_tutela_controllo_dellincendio>
+==== Controllo dell'incendio
 
 + Il valore del carico di incendio specifico qf da impiegare per i criteri di attribuzione generalmente accettati dei livelli di prestazione di @ch_controllo_incendio, può non tenere conto del contributo degli elementi strutturali portanti combustibili e dei beni tutelati presenti.
 + Nelle attività con superficie lorda \>~#qty("400", "m^2") deve essere attribuito almeno il livello di prestazione~IV per la misura antincendio controllo dell'incendio (@ch_controllo_incendio) nelle seguenti aree:
@@ -181,16 +181,16 @@ TA: locali aperti al pubblico dedicati a sale espositive, sala lettura, sala di 
   + TZ, limitatamente ai sottotetti con struttura portante combustibile che non costituiscono compartimento distinto.
 + La scelta degli agenti estinguenti deve essere effettuata secondo quanto previsto a @ch_controllo_incendio tenendo in considerazione anche la compatibilità degli stessi con i beni tutelati presenti.
 
-==== Rivelazione ed allarme <ch_edifici_sottoposti_a_tutela_rivelazione_ed_allarme>
+==== Rivelazione ed allarme
 
 + L'attività deve essere dotata di misure di rivelazione ed allarme (@ch_irai) di livello di prestazione~IV.
 
 #nota[Le funzioni secondarie dovranno essere realizzate se pertinenti e secondo le risultanze della valutazione del rischio.]
 
-==== Controllo di fumi e calore <ch_edifici_sottoposti_a_tutela_controllo_di_fumi_e_calore>
+==== Controllo di fumi e calore
 
 + Per il dimensionamento delle aperture di smaltimento (@ch_sefc) il valore del carico di incendio specifico qf può non tenere conto del contributo degli elementi strutturali portanti combustibili e dei beni tutelati presenti.
 
-==== Sicurezza degli impianti tecnologici e di servizio <ch_edifici_sottoposti_a_tutela_sicurezza_degli_impianti_tecnologici_e_di_servizio>
+==== Sicurezza degli impianti tecnologici e di servizio
 
 + I gas refrigeranti negli impianti di climatizzazione e condizionamento (@ch_sicurezza_impianti) inseriti in aree TA e TO devono essere classificati~A1 o~A2L secondo ISO~817.

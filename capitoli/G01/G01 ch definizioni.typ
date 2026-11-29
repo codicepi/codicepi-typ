@@ -144,19 +144,19 @@
 
 + Piano di riferimento del compartimento: _piano_ del luogo esterno verso cui avviene prevalentemente l'_esodo degli occupanti_ del compartimento e da cui _accedono i soccorritori_. Se non è presente piano con tali caratteristiche, si considera il piano di _accesso dei soccorritori_ con le migliori caratteristiche di operatività antincendio (@ch_operatività). Per ogni compartimento è determinato un unico piano di riferimento, che generalmente corrisponde con la strada pubblica o privata di accesso. La determinazione del piano di riferimento del compartimento è riportata nel progetto.
 
-  #nota[Si riportano esempi nell'@il_altezza_antincendio_quote.]
+  #nota[Si riportano esempi nell'@fig_esempi_altezza_antincendio_quote_piano_compartimento_sezione.]
 
 + Quota di piano: dislivello tra il _piano_ ed il relativo _piano di riferimento del compartimento_ cui appartiene.
 
-  #nota[La quota di piano può essere positiva, negativa o nulla. Si riportano esempi nell'@il_altezza_antincendio_quote.]
+  #nota[La quota di piano può essere positiva, negativa o nulla. Si riportano esempi nell'@fig_esempi_altezza_antincendio_quote_piano_compartimento_sezione.]
 
 + Altezza antincendio: massima _quota dei piani_ dell'attività. Sono esclusi i piani con presenza occasionale e di breve durata di personale addetto (es.~vani tecnici).
 
-  #nota[Si riportano esempi nell'@il_altezza_antincendio_quote.]
+  #nota[Si riportano esempi nell'@fig_esempi_altezza_antincendio_quote_piano_compartimento_sezione.]
 
 + Quota del compartimento: dislivello tra il piano del compartimento ed il relativo piano di riferimento. In caso di compartimento multipiano si assume il dislivello che determina le soluzioni più gravose (es.~per il piano _più elevato_ di compartimento fuori terra, per il piano _più profondo_ di compartimento interrato).
 
-  #nota[La quota del compartimento può essere positiva, negativa o nulla. Si riportano esempi nell'@il_altezza_antincendio_quote.]
+  #nota[La quota del compartimento può essere positiva, negativa o nulla. Si riportano esempi nell'@fig_esempi_altezza_antincendio_quote_piano_compartimento_sezione.]
 
 + Compartimento o piano fuori terra: compartimento o piano avente quota non negativa.
 
@@ -180,25 +180,25 @@
     h_m = (sum_i h_i A_i) / (sum_i A_i)
   $
 
-  #nota[Si riportano esempi nell'@il_det_altezza_media.]
+  #nota[Si riportano esempi nell'@fig_esempi_determinazione_altezza_media_sezione.]
 
   #figure(
     grid(
       columns: (1fr, 1fr, 1fr, 1fr),
       align: (center + horizon, left + horizon),
-      image("img/altezza-media-sezione-costante.svg"),
+      image("fig/fig_esempi_determinazione_altezza_media_sezione_1.svg"),
       [$h_m = H$],
-      image("img/altezza-media-sezione-due-altezze.svg"),
+      image("fig/fig_esempi_determinazione_altezza_media_sezione_2.svg"),
       [$h_m = (H_1 + H_2) / 2$],
 
-      image("img/altezza-media-sezione-circolare.svg"),
+      image("fig/fig_esempi_determinazione_altezza_media_sezione_3.svg"),
       [$h_m = H + pi R / 4$],
-      image("img/altezza-media-sezione-ponderata.svg"),
+      image("fig/fig_esempi_determinazione_altezza_media_sezione_4.svg"),
       [$h_m = (H_1 A_1 + H_2 A_2) / (A_1 + A_2)$],
     ),
     kind: auto,
     caption: [Esempi di determinazione dell'altezza media, in sezione],
-  ) <il_det_altezza_media>
+  ) <fig_esempi_determinazione_altezza_media_sezione>
 
 + Distanza di sicurezza esterna: distanza minima misurata in pianta tra il perimetro di ciascun elemento pericoloso di un'attività ed i seguenti elementi esterni al confine dell'attività e da preservare:
 
@@ -215,17 +215,17 @@
 
 + Area di influenza di un elemento: area i cui confini sono ottenuti dalla traslazione (_offset_) su un piano di riferimento dei confini dell'elemento ad una distanza detta _raggio di influenza_ $r_"offset"$.
 
-  #nota[Si riportano esempi nell'@il_costruizione_area_influenza.]
+  #nota[Si riportano esempi nell'@fig_costruzione_area_influenza_elemento_pianta.]
 
   #figure(
-    image("img/costruzione-area-influenza.svg", width: 6cm),
+    image("fig/fig_costruzione_area_influenza_elemento_pianta.svg", width: 6cm),
     caption: [Costruzione dell'area di influenza di un elemento, in pianta],
-  ) <il_costruizione_area_influenza>
+  ) <fig_costruzione_area_influenza_elemento_pianta>
 
   #figure(
-    image("img/altezza-antincendio-quote-piano-compartimento.svg", width: 17cm),
+    image("fig/fig_esempi_altezza_antincendio_quote_piano_compartimento_sezione.svg", width: 17cm),
     caption: [Esempi di altezza antincendio, quote di piano e di compartimento, in sezione],
-  ) <il_altezza_antincendio_quote>
+  ) <fig_esempi_altezza_antincendio_quote_piano_compartimento_sezione>
 
 === Compartimentazione
 
@@ -482,9 +482,9 @@
 + Percorso d'accesso ai piani per soccorritori: percorso che conduce dal piano d'accesso per soccorritori fino ad uno o più ingressi di ciascun piano delle opere da costruzione dell'attività. Gli ingressi selezionati devono consentire ai soccorritori di raggiungere tutti i locali dell'attività.
 
   #figure(
-    image("img/percorsi-accesso-piani-soccorritori.svg", width: 12cm),
+    image("fig/fig_percorsi_accesso_piani_soccorritori.svg", width: 12cm),
     caption: [Percorsi d'accesso ai piani per soccorritori (linee piene), gli ingressi di piano consentono ai soccorritori di raggiungere tutti i locali (linee tratteggiate)],
-  ) <il_percorsi_accesso_soccorritori>
+  )
 
 === Aree a rischio specifico
 
@@ -566,7 +566,7 @@
 
 + Tolleranza ammissibile: valore ammissibile della tolleranza stabilito in forza di una norma o di una regola tecnica o, in assenza, dal progettista.
 
-+ Valori delle tolleranze ammissibili: salvo indicazioni specifiche da parte di norme, specificazioni tecniche o regole tecniche, le tolleranze ammissibili per le misure di vario tipo, ai fini dell'applicazione del presente documento, sono riportate nella @ta_tolleranze.
++ Valori delle tolleranze ammissibili: salvo indicazioni specifiche da parte di norme, specificazioni tecniche o regole tecniche, le tolleranze ammissibili per le misure di vario tipo, ai fini dell'applicazione del presente documento, sono riportate nella @tab_tolleranze.
 
   #figure(
     table(
@@ -592,11 +592,11 @@
       ),
     ),
     caption: [Tolleranze ammissibili per grandezza misurata],
-  ) <ta_tolleranze>
+  ) <tab_tolleranze>
 
 === Simboli grafici
 
-+ Nell'esecuzione degli elaborati tecnici il progettista impiega i simboli grafici della norma UNI EN ISO 7010, oppure quelli contenuti nella @ta_simboli_grafici_1 e nella @ta_simboli_grafici_2. Tale simbologia può essere integrata da indicazioni di maggiore dettaglio, utili alla definizione di specifici aspetti antincendio.
++ Nell'esecuzione degli elaborati tecnici il progettista impiega i simboli grafici della norma UNI EN ISO 7010, oppure quelli contenuti nella @tab_g01_simboli_grafici_1 e nella @tab_g01_simboli_grafici_2. Tale simbologia può essere integrata da indicazioni di maggiore dettaglio, utili alla definizione di specifici aspetti antincendio.
 
   #nota[Ad esempio: dimensioni utili delle porte, presenza di ritegni elettromeccanici, coefficienti k degli erogatori, tipologia dei dispositivi di apertura delle porte, tipologia di rivelatori antincendio, temperature di attivazione di sensori, tipologie di erogatori ad attivazione automatica, ...]
 
@@ -608,33 +608,33 @@
       align: (left + horizon, center + horizon, left + horizon),
       table.header(th[Tipologia], th[Simbolo], th[Descrizione]),
       [Elementi costruttivi \ e relative aperture],
-      image("img/simbolo-porta-rf.svg"),
+      image("fig/tab_g01_simboli_grafici_1_1.svg"),
       [Porta resistente al fuoco. \ Per tali porte la sporgenza indica il verso di apertura [1].],
       [Distanziamenti],
-      image("img/simbolo-distanza.svg"),
+      image("fig/tab_g01_simboli_grafici_1_2.svg"),
       [Distanza di separazione [2]],
       table.cell(rowspan: 3)[Vie d'esodo],
-      image("img/simbolo-esodo-alto.svg"),
+      image("fig/tab_g01_simboli_grafici_1_3.svg"),
       [Porzione della via di esodo verso l'alto],
-      image("img/simbolo-esodo-orizzontale.svg"),
+      image("fig/tab_g01_simboli_grafici_1_4.svg"),
       [Porzione della via di esodo orizzontale],
-      image("img/simbolo-esodo-basso.svg"),
+      image("fig/tab_g01_simboli_grafici_1_5.svg"),
       [Porzione della via di esodo verso il basso],
       table.cell(rowspan: 2)[Estintori],
-      image("img/simbolo-estintore-portatile.svg"),
+      image("fig/tab_g01_simboli_grafici_1_6.svg"),
       [Estintore portatile [3]],
-      image("img/simbolo-estintore-carrellato.svg"),
+      image("fig/tab_g01_simboli_grafici_1_7.svg"),
       [Estintore carrellato [3]],
       table.cell(rowspan: 5)[Sistemi idrici \ antincendio],
-      image("img/simbolo-naspo.svg"),
+      image("fig/tab_g01_simboli_grafici_1_8.svg"),
       [Naspo],
-      image("img/simbolo-idrante-muro.svg"),
+      image("fig/tab_g01_simboli_grafici_1_9.svg"),
       [Idrante a muro],
-      image("img/simbolo-idrante-sottosuolo.svg"),
+      image("fig/tab_g01_simboli_grafici_1_10.svg"),
       [Idrante sottosuolo [4]],
-      image("img/simbolo-idrante-colonna.svg"),
+      image("fig/tab_g01_simboli_grafici_1_11.svg"),
       [Idrante a colonna soprassuolo [4]],
-      image("img/simbolo-attacco-autopompa.svg"),
+      image("fig/tab_g01_simboli_grafici_1_12.svg"),
       [Attacco di mandata per autopompa [5]],
       table.footer(
         tf(colspan: 3)[
@@ -651,7 +651,7 @@
       ),
     ),
     caption: [Simboli grafici],
-  ) <ta_simboli_grafici_1>
+  ) <tab_g01_simboli_grafici_1>
 
   #figure(
     table(
@@ -659,14 +659,14 @@
       align: (left + horizon, center + horizon, left + horizon),
       table.header(th[Tipologia], th[Simbolo], th[Descrizione]),
       table.cell(rowspan: 2)[Sistemi di \ segnalazione],
-      image("img/simbolo-pulsante-allarme.svg"),
+      image("fig/tab_g01_simboli_grafici_2_1.svg"),
       [Pulsante di allarme],
-      image("img/simbolo-rivelatore-incendio.svg"),
+      image("fig/tab_g01_simboli_grafici_2_2.svg"),
       [Rivelatore di incendio (o rivelatore) [1]],
       table.cell(rowspan: 2)[Impianti fissi di \ estinzione],
-      image("img/simbolo-erogatore-automatico.svg"),
+      image("fig/tab_g01_simboli_grafici_2_3.svg"),
       [Erogatore di impianto ad attivazione automatica [2]],
-      image("img/simbolo-erogatore-manuale.svg"),
+      image("fig/tab_g01_simboli_grafici_2_4.svg"),
       [Erogatore di impianto ad attivazione manuale [2]],
       tf(colspan: 3)[
         [1] All'interno del cerchio deve essere riportato il simbolo del tipo di rivelatore.
@@ -675,7 +675,7 @@
       ],
     ),
     caption: [Simboli grafici],
-  ) <ta_simboli_grafici_2>
+  ) <tab_g01_simboli_grafici_2>
 
 === Sigle
 

@@ -1,9 +1,5 @@
 #import "../../codicepi-template.typ": (
-  qty,
-  nota, ta-criteri-attribuzione, ta-livelli-prestazione, ta-soluzioni-alternative, tf, th,  Rvita,
-  Rambiente,
-  qf,
-
+  Rambiente, Rvita, nota, qf, qty, tab-criteri-attribuzione, tab-livelli-prestazione, tab-soluzioni-alternative, tf, th,
 )
 
 == Esodo <ch_esodo>
@@ -39,36 +35,36 @@
 
 #nota[Le definizioni di _esodo simultaneo, esodo per fasi, esodo orizzontale progressivo, protezione sul posto, gestione della folla_ sono reperibili in @ch_definizioni.]
 
-=== Livelli di prestazione <ch_esodo_livelli_di_prestazione>
+=== Livelli di prestazione
 
-+ @ref_s04_reftable0 riporta i livelli di prestazione attribuibili agli ambiti dell'attività per la presente misura antincendio.
++ @tab_s04_livelli_prestazione riporta i livelli di prestazione attribuibili agli ambiti dell'attività per la presente misura antincendio.
 
 
-#ta-livelli-prestazione(
+#tab-livelli-prestazione(
   [I],
   [Gli occupanti raggiungono un _luogo sicuro_ prima che l'incendio determini condizioni incapacitanti negli ambiti dell'attività attraversati durante l'esodo.],
 
   [II],
   [Gli occupanti sono protetti dagli effetti dell'incendio nel luogo in cui si trovano.],
   caption: [Livelli di prestazione],
-) <ref_s04_reftable0>
+) <tab_s04_livelli_prestazione>
 
-=== Criteri di attribuzione dei livelli di prestazione <ch_esodo_criteri_di_attribuzione_dei_livelli_di_prestazione>
+=== Criteri di attribuzione dei livelli di prestazione
 
-+ @ref_s04_reftable1 riporta i criteri _generalmente accettati_ per l'attribuzione dei singoli livelli di prestazione.
++ @tab_s04_criteri_attribuzione_livelli_prestazione riporta i criteri _generalmente accettati_ per l'attribuzione dei singoli livelli di prestazione.
 
 
-#ta-criteri-attribuzione(
+#tab-criteri-attribuzione(
   [I],
   [Tutte le attività],
   [II],
   [Ambiti per i quali non sia possibile assicurare il livello di prestazione~I (es.~a causa di dimensione, ubicazione, abilità degli occupanti, tipologia dell'attività, caratteristiche geometriche particolari, vincoli architettonici,~...)],
   caption: [Criteri di attribuzione dei livelli di prestazione],
-) <ref_s04_reftable1>
+) <tab_s04_criteri_attribuzione_livelli_prestazione>
 
-=== Soluzioni progettuali <ch_esodo_soluzioni_progettuali>
+=== Soluzioni progettuali
 
-==== Soluzioni conformi per il livello di prestazione I <ch_esodo_soluzioni_conformi_per_il_livello_di_prestazione_i>
+==== Soluzioni conformi per il livello di prestazione I
 
 + Il sistema d'esodo deve essere progettato iterativamente come segue:
   + si definiscono i _dati di ingresso_ di cui a @ch_esodo_dati_di_ingresso_per_la_progettazione_del_sistema_desodo: profilo di rischio~#Rvita di riferimento ed affollamento;
@@ -79,7 +75,7 @@
 + Possono essere eventualmente previsti i _requisiti antincendio aggiuntivi_ di @ch_esodo_requisiti_antincendio_aggiuntivi_per_lesodo.
 + Qualora l'attività sia svolta prevalentemente all'aperto, devono essere impiegate nella loro completezza anche le indicazioni di cui a @ch_esodo_esodo_per_attivit_allaperto.
 
-==== Soluzioni conformi per il livello di prestazione II <ch_esodo_soluzioni_conformi_per_il_livello_di_prestazione_ii>
+==== Soluzioni conformi per il livello di prestazione II
 
 + Non è indicata soluzione conforme.
 
@@ -89,10 +85,10 @@
 
 + Sono ammesse _soluzioni alternative_ per tutti i livelli di prestazione.
 + Al fine di dimostrare il raggiungimento del _livello di prestazione_, il progettista deve impiegare uno dei metodi di @ch_progettazione_metodi.
-+ In @ref_s04_reftable2 sono riportate alcune modalità _generalmente accettate_ per la progettazione di soluzioni alternative. Il progettista può comunque impiegare modalità diverse da quelle elencate.
++ In @tab_s04_soluzioni_alternative sono riportate alcune modalità _generalmente accettate_ per la progettazione di soluzioni alternative. Il progettista può comunque impiegare modalità diverse da quelle elencate.
 
 
-#ta-soluzioni-alternative(
+#tab-soluzioni-alternative(
   [Caratteristiche del luogo sicuro (@ch_esodo_luogo_sicuro)],
   [Si dimostri che tali luoghi non siano investiti da effetti dell'incendio che determinano condizioni incapacitanti per gli occupanti.],
 
@@ -117,7 +113,7 @@
   [Tutti i casi],
   [Si dimostri il raggiungimento degli obiettivi di sicurezza per gli occupanti impiegando i metodi di @ch_fse_vita e le informazioni reperibili nei riferimenti (@ch_esodo_riferimenti).],
   caption: [Modalità progettuali per soluzioni alternative],
-) <ref_s04_reftable2>
+) <tab_s04_soluzioni_alternative>
 
 === Caratteristiche del sistema d'esodo <ch_esodo_caratteristiche_del_sistema_desodo>
 
@@ -135,13 +131,13 @@
 
   + la distanza di separazione che limita l'irraggiamento sugli occupanti è calcolata con i metodi previsti a @ch_compartimentazione; tale distanza è da ritenersi cautelativa anche nei confronti dei prodotti della combustione;
   + qualora all'opera da costruzione sia attribuito livello di prestazione per la resistenza al fuoco inferiore a~III (@ch_resistenza_al_fuoco), a meno di valutazioni più approfondite da parte del progettista, la distanza minima per evitare il pericolo di crollo è pari alla sua massima altezza;
-  + la minima superficie lorda è calcolata tenendo in considerazione le superfici minime per occupante di @ref_s04_reftable35.
+  + la minima superficie lorda è calcolata tenendo in considerazione le superfici minime per occupante di @tab_s04_esodo_orizzontale_progressivo_1.
 
 
 
-#nota[In @ref_s04_reftable32 è riportato un esempio di calcolo della minima superficie lorda.]
+#nota[In @tab_s04_scale_marciapiedi_mobili_impiegati_moto_1 è riportato un esempio di calcolo della minima superficie lorda.]
 
-+ Il luogo sicuro dovrebbe essere contrassegnato con segnale UNI EN ISO~7010-E007, esemplificato in @ref_s04_reftable7.
++ Il luogo sicuro dovrebbe essere contrassegnato con segnale UNI EN ISO~7010-E007, esemplificato in @tab_segnaletica_d_esodo_orientamento.
 
 ==== Luogo sicuro temporaneo <ch_esodo_luogo_sicuro_temporaneo>
 
@@ -158,7 +154,7 @@
     ),
   ),
   caption: [Esempi di luogo sicuro temporaneo],
-) <ref_s04_reftable3>
+)
 
 ==== Vie d'esodo <ch_esodo_vie_desodo>
 
@@ -178,7 +174,7 @@
 
 #nota[Ad esempio, non sono accettabili aperture di smaltimento o evacuatori di fumo e calore (@ch_sefc) sottostanti o adiacenti a vie d'esodo esterne.]
 
-===== Via d'esodo protetta <ch_esodo_via_desodo_protetta>
+===== Via d'esodo protetta
 
 + I _percorsi_ _d'esodo_ _protetti_ (es.~corridoi, scale, rampe, atri,~...) devono essere inseriti in vani protetti ad essi dedicati. \ In tali vani è generalmente ammessa la presenza di impianti tecnologici e di servizi ausiliari al funzionamento dell'attività, nel rispetto dei vincoli imposti in @ch_sicurezza_impianti e~@ch_ascensori.
 
@@ -188,7 +184,7 @@
 
 #nota[Anche in tali percorsi vale quanto previsto in merito alla presenza di impianti tecnologici e di servizi.]
 
-===== Via d'esodo a prova di fumo <ch_esodo_via_desodo_a_prova_di_fumo>
+===== Via d'esodo a prova di fumo
 
 + I _percorsi_ _d'esodo_ _a prova di fumo_ (es.~corridoi, scale, rampe, atri,~...) devono essere inseriti in vani a prova di fumo ad essi dedicati. \ In tali vani è generalmente ammessa la presenza di impianti tecnologici e di servizi ausiliari al funzionamento dell'attività, nel rispetto dei vincoli imposti in @ch_sicurezza_impianti e~@ch_ascensori.
 
@@ -204,7 +200,7 @@
 
 #nota[Ad esempio: ascensori, montacarichi, montalettighe, scale mobili, marciapiedi mobili, impianti elettrici civili, impianti antincendio,~...]
 
-+ Si ritengono soddisfatte le condizioni del comma~1 applicando almeno uno dei criteri di cui a @ref_s04_reftable4.
++ Si ritengono soddisfatte le condizioni del comma~1 applicando almeno uno dei criteri di cui a @tab_via_d_esodo_senza_protezione.
 + Ai fini delle prestazioni, una via d'esodo esterna è considerata equivalente:
   + per piani con quota ≤~#qty("24", "m"), ad una via d'esodo _a prova di fumo_ con caratteristiche di _filtro_;
   + nei restanti casi, ad una via d'esodo _protetta_ con caratteristiche di _filtro_.
@@ -216,17 +212,17 @@
 
 #nota[Anche in tali percorsi vale quanto previsto in merito alla presenza di impianti tecnologici e di servizi.]
 
-===== Via d'esodo senza protezione <ch_esodo_via_desodo_senza_protezione>
+===== Via d'esodo senza protezione
 
 + Le _vie_ _d'esodo_ _senza protezione_ sono tutte quelle che non possono essere classificate come _protette_, _a prova di fumo_ o _esterne_.
 
-#nota[Come descritto nell'@ref_s04_refillustration0, tra le vie d'esodo si distinguono quelle con un certo grado di protezione dall'incendio, da tutte le altre denominate _senza protezione_.]
+#nota[Come descritto nell'@fig_classificazione_vie_d_esodo_funzione_protezione_dall_incendio, tra le vie d'esodo si distinguono quelle con un certo grado di protezione dall'incendio, da tutte le altre denominate _senza protezione_.]
 
 
 #figure(
-  image("assets/s04-illustration-01.png", width: 100%),
+  image("fig/fig_classificazione_vie_d_esodo_funzione_protezione_dall_incendio.png", width: 100%),
   caption: [Classificazione delle vie d'esodo in funzione della protezione dall'incendio],
-) <ref_s04_refillustration0>
+) <fig_classificazione_vie_d_esodo_funzione_protezione_dall_incendio>
 
 
 
@@ -248,9 +244,9 @@
     [ ],
   ),
   caption: [Criteri per la realizzazione di vie d'esodo esterne orizzontali o verticali],
-) <ref_s04_reftable4>
+) <tab_via_d_esodo_senza_protezione>
 
-==== Scale d'esodo <ch_esodo_scale_desodo>
+==== Scale d'esodo
 
 + Quando un pavimento inclinato immette in una scala d'esodo, la pendenza deve interrompersi almeno ad una distanza dalla scala pari alla larghezza della stessa.
 + Le scale d'esodo devono essere dotate di corrimano laterale. Le scale d'esodo di larghezza maggiore di #qty("2400", "mm") dovrebbero essere dotate di uno o più corrimano centrali.
@@ -272,7 +268,7 @@
 
 #nota[Ad esempio, attraverso modalità di fermata o di inversione del moto graduali, accompagnate da segnalazioni visive ed acustiche. \ Le scale ed i marciapiedi mobili d'esodo devono soddisfare anche i requisiti previsti in @ch_sicurezza_impianti.]
 
-==== Rampe d'esodo <ch_esodo_rampe_desodo>
+==== Rampe d'esodo
 
 + In corrispondenza di accessi o uscite, le rampe d'esodo devono prevedere pianerottoli di dimensioni pari almeno alla larghezza complessiva del varco.
 
@@ -290,13 +286,13 @@
 
 ===== Porte ad apertura manuale <ch_esodo_porte_ad_apertura_manuale>
 
-+ Al fine di consentire l'affidabile, immediata e semplice apertura delle porte ad apertura manuale in condizioni di elevata densità di affollamento, ciascuna porta deve possedere i requisiti di @ref_s04_reftable5 in funzione delle caratteristiche dell'ambito servito e del numero di occupanti dell'ambito che impiegano tale porta nella condizione d'esodo più gravosa.
++ Al fine di consentire l'affidabile, immediata e semplice apertura delle porte ad apertura manuale in condizioni di elevata densità di affollamento, ciascuna porta deve possedere i requisiti di @tab_s04_tornelli_1 in funzione delle caratteristiche dell'ambito servito e del numero di occupanti dell'ambito che impiegano tale porta nella condizione d'esodo più gravosa.
 
-#nota[Si riportano esempi di calcolo in @ref_s04_reftable6.]
+#nota[Si riportano esempi di calcolo in @tab_s04_tornelli_2.]
 
-+ In alternativa a porte munite dei dispositivi di apertura di @ref_s04_reftable5, sono comunque ammesse porte apribili nel verso dell'esodo, a condizione che le stesse siano progettate e realizzate a regola d'arte e che l'apertura durante l'esercizio possa avvenire a semplice spinta sull'intera superficie della porta.
++ In alternativa a porte munite dei dispositivi di apertura di @tab_s04_tornelli_1, sono comunque ammesse porte apribili nel verso dell'esodo, a condizione che le stesse siano progettate e realizzate a regola d'arte e che l'apertura durante l'esercizio possa avvenire a semplice spinta sull'intera superficie della porta.
 
-===== Porte ad azionamento automatico <ch_esodo_porte_ad_azionamento_automatico>
+===== Porte ad azionamento automatico
 
 + Lungo le vie d'esodo è consentito installare porte ad azionamento automatico dello specifico tipo previsto dalla norma UNI~EN~16005. Tali porte non devono costituire intralcio all'esodo degli occupanti, in particolare in caso di emergenza, in assenza di alimentazione elettrica, in caso di guasto.
 
@@ -304,7 +300,7 @@
 
 + Le porte ad azionamento automatico devono essere inserite nella progettazione della GSA dell'attività (@ch_gestione_sicurezza).
 
-===== Tornelli <ch_esodo_tornelli>
+===== Tornelli
 
 + È consentito installare tornelli e varchi automatici per il controllo degli accessi lungo le vie d'esodo. Tali tornelli non devono costituire intralcio all'esodo degli occupanti, in particolare in caso di emergenza, in assenza di alimentazione elettrica, in caso di guasto.
 
@@ -338,7 +334,7 @@
     )[[1] Numero degli occupanti che impiegano la singola porta nella condizione d'esodo più gravosa, considerando anche la verifica di ridondanza di cui a @ch_esodo_verifica_di_ridondanza_delle_vie_desodo. \ [2] Qualora l'esodo possa avvenire nelle due direzioni devono essere previste specifiche misure (es.~porte distinte per ciascuna direzione, porte apribili nelle due direzioni, porte ad azionamento automatico, segnaletica variabile,~...). Sono escluse dal verso di apertura le porte ad azionamento automatico del tipo a scorrimento. \ [3] Oppure dispositivo per specifiche necessità, da selezionare secondo risultanze della valutazione del rischio (es.~EN 13633, EN 13637,~...). \ [4] I dispositivi UNI~EN~179 sono progettati per l'impiego da parte di personale specificamente formato. \ [5] Ove possibile, è preferibile che il verso di apertura sia comunque nel senso dell'esodo, anche qualora si mantenga il dispositivo di apertura ordinario.],
   ),
   caption: [Caratteristiche delle porte ad apertura manuale lungo le vie d'esodo],
-) <ref_s04_reftable5>
+) <tab_s04_tornelli_1>
 
 
 #figure(
@@ -362,20 +358,20 @@
     )[[1] Numero occupanti serviti dalla singola porta nella condizione d'esodo più gravosa \ [2] Dispositivo e verso di apertura di tutte le porte del locale \ [3] Con verifica di ridondanza, ipotizzando indisponibile una qualsiasi delle vie d'esodo del locale~1 \ [4] Nella condizione d'esodo più gravosa per verifica di ridondanza, ipotizzando indisponibile il varco U2 o U3 \ Dispositivo di apertura manuale UNI~EN~1125],
   ),
   caption: [Esempi di determinazione caratteristiche delle porte lungo le vie d'esodo],
-) <ref_s04_reftable6>
+) <tab_s04_tornelli_2>
 
-==== Uscite finali <ch_esodo_uscite_finali>
+==== Uscite finali
 
 + Le _uscite finali_ devono essere posizionate in modo da consentire l'esodo rapido degli occupanti verso luogo sicuro.
-+ Le uscite finali dovrebbero essere contrassegnate sul lato verso luogo sicuro con Segnale UNI EN ISO~7010-M001, riportante il messaggio _ "Uscita di emergenza, lasciare libero il passaggio"_ dell'@ref_s04_refillustration1.
++ Le uscite finali dovrebbero essere contrassegnate sul lato verso luogo sicuro con Segnale UNI EN ISO~7010-M001, riportante il messaggio _ "Uscita di emergenza, lasciare libero il passaggio"_ dell'@fig_esempio_segnale_uscita_finale.
 
 #figure(
-  image("assets/s04-illustration-02.png", width: 100%),
+  image("fig/fig_esempio_segnale_uscita_finale.png", width: 100%),
   caption: [Esempio di segnale per uscita finale],
-) <ref_s04_refillustration1>
+) <fig_esempio_segnale_uscita_finale>
 
 
-==== Segnaletica d'esodo ed orientamento <ch_esodo_segnaletica_desodo_ed_orientamento>
+==== Segnaletica d'esodo ed orientamento
 
 + Il sistema d'esodo (es.~vie d'esodo, luoghi sicuri, spazi calmi,~...) deve essere facilmente riconosciuto ed impiegato dagli occupanti grazie ad apposita _segnaletica di sicurezza_. \ Ciò può essere conseguito anche con ulteriori _indicatori ambientali_ quali:
   + accesso visivo e tattile alle informazioni;
@@ -394,11 +390,11 @@
     columns: (1fr, 1fr, 1fr, 1fr, 1fr),
     align: (left + horizon, left + horizon, left + horizon, left + horizon, left + horizon),
     table.header(
-      th[#image("assets/s04-01-10000001000000C8000000C8E83B0F528AA38A42.png", width: 1.69cm)],
-      th[#image("assets/s04-02-10000001000000C8000000C819131516F8A2BAF9.png", width: 1.69cm)],
-      th[#image("assets/s04-03-10000001000000C8000000C8F7644B266703630B.png", width: 1.69cm)],
-      th[#image("assets/s04-04-10000001000000C8000000C8B6835700B2D91EC5.png", width: 1.69cm)],
-      th[#image("assets/s04-05-10000001000000C8000000C8565C7713230F625A.png", width: 1.69cm)],
+      th[#image("fig/tab_segnaletica_d_esodo_orientamento_1.png", width: 1.69cm)],
+      th[#image("fig/tab_segnaletica_d_esodo_orientamento_2.png", width: 1.69cm)],
+      th[#image("fig/tab_segnaletica_d_esodo_orientamento_3.png", width: 1.69cm)],
+      th[#image("fig/tab_segnaletica_d_esodo_orientamento_4.png", width: 1.69cm)],
+      th[#image("fig/tab_segnaletica_d_esodo_orientamento_5.png", width: 1.69cm)],
     ),
     [E007 \ Luogo sicuro],
     [E024 \ Spazio calmo],
@@ -407,9 +403,9 @@
     [E060 \ Sedia d'evacuazione],
   ),
   caption: [Esempi di segnali UNI EN ISO 7010],
-) <ref_s04_reftable7>
+) <tab_segnaletica_d_esodo_orientamento>
 
-==== Illuminazione di sicurezza <ch_esodo_illuminazione_di_sicurezza>
+==== Illuminazione di sicurezza
 
 + Lungo le vie d'esodo deve essere installato impianto di illuminazione di sicurezza, qualora l'illuminazione possa risultare anche occasionalmente insufficiente a consentire l'esodo degli occupanti.
 
@@ -429,19 +425,19 @@
 + Negli ambiti ove siano prevalentemente installati posti a sedere, sono ammessi anche occupanti in piedi. Le aree dedicate agli occupanti in piedi devono essere identificate e non devono interferire con il sistema d'esodo.
 
 #figure(
-  image("assets/s04-illustration-03.png", width: 100%),
+  image("fig/fig_disposizione_posti_sedere_settori_file.png", width: 100%),
   caption: [Disposizione dei posti a sedere in settori e file],
-) <ref_s04_refillustration2>
+)
 
 
-===== Posti a sedere fissi <ch_esodo_posti_a_sedere_fissi>
+===== Posti a sedere fissi
 
-+ Il numero di sedili saldamente fissati al suolo che compongono la fila non deve essere superiore al numero previsto in @ref_s04_reftable8 in funzione della larghezza del passaggio tra le file di sedili e della possibilità per gli occupanti di muoversi verso una o due direzioni di uscita dal settore.
++ Il numero di sedili saldamente fissati al suolo che compongono la fila non deve essere superiore al numero previsto in @tab_s04_posti_sedere_mobili_1 in funzione della larghezza del passaggio tra le file di sedili e della possibilità per gli occupanti di muoversi verso una o due direzioni di uscita dal settore.
 
-===== Posti a sedere mobili <ch_esodo_posti_a_sedere_mobili>
+===== Posti a sedere mobili
 
 + Ogni settore deve essere costituito al massimo da 10~file di sedili mobili collegati rigidamente tra loro per fila.
-+ Il numero di sedili mobili che compongono la fila non deve essere superiore al numero previsto in @ref_s04_reftable9 in funzione della possibilità per gli occupanti di muoversi verso una o due direzioni di uscita dal settore.
++ Il numero di sedili mobili che compongono la fila non deve essere superiore al numero previsto in @tab_s04_posti_sedere_mobili_2 in funzione della possibilità per gli occupanti di muoversi verso una o due direzioni di uscita dal settore.
 + La larghezza dei _passaggi tra le file di sedili_ deve essere ≥~#qty("300", "mm").
 + È ammesso l'impiego di sedili mobili, anche non collegati rigidamente tra loro, in ambiti dell'attività ove si dimostri che la presenza di sedili mobili non intralci l'esodo sicuro degli occupanti (es.~locali con bassa densità di affollamento, palchi dei teatri, ristoranti,~...).
 
@@ -469,7 +465,7 @@
     [L ≥ 500], [Limitato dalla lunghezza d'esodo],
   ),
   caption: [Massimo numero di sedili fissi per fila del settore],
-) <ref_s04_reftable8>
+) <tab_s04_posti_sedere_mobili_1>
 
 
 #figure(
@@ -481,13 +477,13 @@
     [5], [10],
   ),
   caption: [Massimo numero di sedili mobili per fila del settore],
-) <ref_s04_reftable9>
+) <tab_s04_posti_sedere_mobili_2>
 
-==== Installazioni per gli spettatori <ch_esodo_installazioni_per_gli_spettatori>
+==== Installazioni per gli spettatori
 
 + Sono ammesse installazioni per gli spettatori (es.~tribune,~...) progettate, realizzate e gestite secondo la regola dell'arte (es.~serie di norme UNI EN~13200,~...).
 + I posti a sedere (_sedili_) devono essere raggruppati in _settori_ separati l'uno dall'altro mediante _passaggi tra i settori_ longitudinali e trasversali. Tali passaggi tra i settori devono essere dimensionati come vie d'esodo oppure, se ogni settore contiene non più di 600~posti, avere larghezza ≥~#qty("1200", "mm").
-+ Il numero di sedili che compongono la fila non deve essere superiore al numero previsto in @ref_s04_reftable10 in funzione della possibilità per gli occupanti di muoversi verso una o due direzioni di uscita dal settore.
++ Il numero di sedili che compongono la fila non deve essere superiore al numero previsto in @tab_installazioni_spettatori in funzione della possibilità per gli occupanti di muoversi verso una o due direzioni di uscita dal settore.
 
 
 #figure(
@@ -499,9 +495,9 @@
     [20], [40],
   ),
   caption: [Massimo numero di sedili per fila del settore di installazioni per gli spettatori],
-) <ref_s04_reftable10>
+) <tab_installazioni_spettatori>
 
-==== Sistemi d'esodo comuni <ch_esodo_sistemi_desodo_comuni>
+==== Sistemi d'esodo comuni
 
 + Al fine di evitare la propagazione di fumi e calore durante l'esodo, qualora nell'edificio siano esercite attività afferenti a diversi _responsabili dell'attività_, devono essere effettuate specifiche valutazioni atte a determinare se sia necessario prevedere sistemi d'esodo distinti o se siano sufficienti specifici accorgimenti progettuali.
 
@@ -520,8 +516,8 @@
 ==== Affollamento <ch_esodo_affollamento>
 
 + L'affollamento _massimo_ di ciascun locale è determinato: \ Qualora le indicazioni relative all'affollamento non siano reperibili secondo quanto indicato alle lettere a e b è comunque ammesso il riferimento a norme o documenti tecnici emanati da organismi europei o internazionali, riconosciuti nel settore della sicurezza antincendio.
-  + moltiplicando la _densità di affollamento_ di @ref_s04_reftable11 per la _superficie lorda_ del locale stesso.
-  + impiegando i _criteri_ di @ref_s04_reftable12;
+  + moltiplicando la _densità di affollamento_ di @tab_s04_affollamento_1 per la _superficie lorda_ del locale stesso.
+  + impiegando i _criteri_ di @tab_s04_affollamento_2;
   + secondo le indicazioni della regola tecnica verticale.
 
 + Il responsabile dell'attività può dichiarare un valore dell'affollamento _inferiore_ a quello determinato come previsto al comma~1..
@@ -554,7 +550,7 @@
     [Civile abitazione], [0,05 persone/m#super[2]],
   ),
   caption: [Densità di affollamento per tipologia di attività],
-) <ref_s04_reftable11>
+) <tab_s04_affollamento_1>
 
 
 #figure(
@@ -571,7 +567,7 @@
     [Altri ambiti], [Numero massimo presenti \ (addetti + pubblico)],
   ),
   caption: [Criteri per tipologia di attività],
-) <ref_s04_reftable12>
+) <tab_s04_affollamento_2>
 
 === Requisiti antincendio minimi per l'esodo <ch_esodo_requisiti_antincendio_minimi_per_lesodo>
 
@@ -589,8 +585,8 @@
 #nota[Ad esempio, a tal fine è sufficiente separare al piano terra le vie d'esodo verticali fuori terra da quelle interrate con chiusure tagliafuoco dei varchi di comunicazione.]
 
 + Per assicurare l'esodo degli occupanti dai piani più remoti dell'opera da costruzione, in funzione del profilo di rischio #Rvita di riferimento (@ch_esodo_profilo_di_rischio_rvita_di_riferimento):
-  + qualora esistano _piani a quota superiore_ a quella prevista in @ref_s04_reftable13, tutti i piani fuori terra devono essere serviti da almeno due vie d'esodo indipendenti;
-  + qualora esistano _piani a quota inferiore_ a quella prevista in @ref_s04_reftable13, tutti i piani interrati devono essere serviti da almeno due vie d'esodo indipendenti.
+  + qualora esistano _piani a quota superiore_ a quella prevista in @tab_requisiti_antincendio_minimi_l_esodo, tutti i piani fuori terra devono essere serviti da almeno due vie d'esodo indipendenti;
+  + qualora esistano _piani a quota inferiore_ a quella prevista in @tab_requisiti_antincendio_minimi_l_esodo, tutti i piani interrati devono essere serviti da almeno due vie d'esodo indipendenti.
 
 
 
@@ -606,7 +602,7 @@
     table.cell(colspan: 3)[[1] Ambiti con densità d'affollamento >~0,4~p/m#super[2]],
   ),
   caption: [Quote dei piani soglia per due vie d'esodo indipendenti],
-) <ref_s04_reftable13>
+) <tab_requisiti_antincendio_minimi_l_esodo>
 
 + Le vie d'esodo da _ambiti aperti al pubblico_ non devono attraversare _ambiti non aperti al pubblico_, se non esclusivamente dedicati all'esodo, a meno di specifica valutazione del rischio e di misure aggiuntive al fine di consentire che tale passaggio avvenga in sicurezza in ogni condizione d'esercizio.
 
@@ -619,7 +615,7 @@
 + La _convergenza_ dei flussi di occupanti da distinte vie d'esodo non deve essere ostacolata (es.~da arredi fissi o mobili, da conformazioni geometriche del sito, dalle direzioni contrastanti di ingresso dei flussi di occupanti nell'area,~...).
 + In condizioni di elevato affollamento o densità di affollamento, deve essere evitato per quanto possibile il controflusso di soccorritori o di occupanti lungo le vie d'esodo. A tal fine possono essere previsti percorsi separati per le specifiche necessità.
 
-==== Requisiti antincendio in caso di esodo per fasi <ch_esodo_requisiti_antincendio_in_caso_di_esodo_per_fasi>
+==== Requisiti antincendio in caso di esodo per fasi
 
 + In caso di _esodo per fasi_ devono essere assicurati anche i seguenti requisiti:
   + tutti i piani dell'attività per cui si applica l'esodo per fasi devono essere serviti da almeno due vie d'esodo indipendenti;
@@ -637,14 +633,14 @@
 
 + Vie d'esodo o uscite sono ritenute _indipendenti_ quando sia minimizzata la probabilità che possano essere contemporaneamente rese indisponibili dagli effetti dell'incendio.
 
-===== Numero minimo di vie d'esodo indipendenti <ch_esodo_numero_minimo_di_vie_desodo_indipendenti>
+===== Numero minimo di vie d'esodo indipendenti
 
 + Al fine di limitare la probabilità che l'esodo degli occupanti sia impedito dall'incendio, devono essere previste almeno due vie d'esodo indipendenti.
 + È ammessa la presenza di _corridoi ciechi_ secondo le prescrizioni di @ch_esodo_corridoi_ciechi.
 
-===== Numero minimo di uscite indipendenti <ch_esodo_numero_minimo_di_uscite_indipendenti>
+===== Numero minimo di uscite indipendenti
 
-+ Al fine di limitare la probabilità che si sviluppi _sovraffollamento localizzato_ alle uscite, da ciascun _locale_ o _spazio a cielo libero_ dell'attività deve essere previsto almeno il numero di uscite indipendenti previsto in @ref_s04_reftable14 in funzione del profilo di rischio #Rvita di riferimento e dell'affollamento dell'ambito servito.
++ Al fine di limitare la probabilità che si sviluppi _sovraffollamento localizzato_ alle uscite, da ciascun _locale_ o _spazio a cielo libero_ dell'attività deve essere previsto almeno il numero di uscite indipendenti previsto in @tab_numero_minimo_uscite_indipendenti in funzione del profilo di rischio #Rvita di riferimento e dell'affollamento dell'ambito servito.
 
 
 #figure(
@@ -662,9 +658,9 @@
     table.cell(colspan: 3)[[1] Ambiti con densità d'affollamento >~0,4~p/m#super[2]],
   ),
   caption: [Numero minimo di uscite indipendenti da locale o spazio a cielo libero],
-) <ref_s04_reftable14>
+) <tab_numero_minimo_uscite_indipendenti>
 
-===== Determinazione dell'indipendenza tra vie d'esodo orizzontali e tra uscite <ch_esodo_determinazione_dellindipendenza_tra_vie_desodo_orizzontali_e_tra_uscite>
+===== Determinazione dell'indipendenza tra vie d'esodo orizzontali e tra uscite
 
 + Si considerano _indipendenti_ coppie di vie d'esodo orizzontali per le quali sia verificata almeno una delle seguenti condizioni:
   + l'angolo formato dai percorsi rettilinei sia ≥~#qty("45", "deg");
@@ -672,12 +668,12 @@
 
 + Si considerano _indipendenti_ coppie di uscite da un _locale_ o da uno _spazio a cielo libero_ per le quali sia verificata almeno una delle condizioni del comma~1 per i percorsi di raggiungimento.
 
-#nota[Si riportano esempi di vie d'esodo orizzontali ed uscite indipendenti nell'@ref_s04_refillustration3 e in @ref_s04_reftable15. Le aree campite rappresentano i punti dove non è assicurata l'indipendenza, cioè i corridoi ciechi.]
+#nota[Si riportano esempi di vie d'esodo orizzontali ed uscite indipendenti nell'@fig_esempi_vie_d_esodo_orizzontali_uscite_indipendenti e in @tab_s04_determinazione_indipendenza_vie_d_esodo_verticali_1. Le aree campite rappresentano i punti dove non è assicurata l'indipendenza, cioè i corridoi ciechi.]
 
 #figure(
-  image("assets/s04-illustration-04.png", width: 100%),
+  image("fig/fig_esempi_vie_d_esodo_orizzontali_uscite_indipendenti.png", width: 100%),
   caption: [Esempi di vie d'esodo orizzontali ed uscite indipendenti],
-) <ref_s04_refillustration3>
+) <fig_esempi_vie_d_esodo_orizzontali_uscite_indipendenti>
 
 
 ===== Determinazione dell'indipendenza tra vie d'esodo verticali <ch_esodo_determinazione_dellindipendenza_tra_vie_desodo_verticali>
@@ -692,7 +688,7 @@
   + nei percorsi collegati a monte ed a valle non vi sia corridoio cieco.
 
 
-#nota[Ad esempio, possono essere considerate indipendenti tra loro due scale senza protezione, adeguatamente distanziate, al servizio di un soppalco inserito nello stesso compartimento. Si riporta un esempio in @ref_s04_reftable16.]
+#nota[Ad esempio, possono essere considerate indipendenti tra loro due scale senza protezione, adeguatamente distanziate, al servizio di un soppalco inserito nello stesso compartimento. Si riporta un esempio in @tab_s04_determinazione_indipendenza_vie_d_esodo_verticali_2.]
 
 + È ammesso considerare _indipendenti_ coppie di vie d'esodo verticali non protette che colleghino diversi piani di uno stesso _locale_ _a gradoni o inclinato_, a condizione che le vie d'esodo ad esse collegate a valle siano indipendenti.
 
@@ -714,7 +710,7 @@
     [I compartimenti~1, 2a, 2b, 3 hanno una sola via d'esodo in _corridoio cieco_. Infatti i due percorsi sono resi contemporaneamente indisponibili dagli effetti dell'incendio nel compartimento~1.],
   ),
   caption: [Esempi di vie d'esodo indipendenti, uscite indipendenti e corridoio cieco],
-) <ref_s04_reftable15>
+) <tab_s04_determinazione_indipendenza_vie_d_esodo_verticali_1>
 
 
 #figure(
@@ -725,7 +721,7 @@
     [Con le limitazioni di cui al comma~2. di @ch_esodo_determinazione_dellindipendenza_tra_vie_desodo_verticali, nel primo caso sono considerate indipendenti tra loro le due scale _senza protezione_ nello stesso compartimento. Nel secondo caso le due scale non sono indipendenti, perché a monte c'è un corridoio cieco. Nel terzo caso le due scale non sono indipendenti, perché a valle c'è un corridoio cieco.],
   ),
   caption: [Esempi di vie d'esodo indipendenti senza protezione],
-) <ref_s04_reftable16>
+) <tab_s04_determinazione_indipendenza_vie_d_esodo_verticali_2>
 
 ==== Corridoi ciechi <ch_esodo_corridoi_ciechi>
 
@@ -733,11 +729,11 @@
 
 + Dall'ambito servito, il _corridoio cieco_ offre agli occupanti _una sola via d'esodo_ senza alternative. Per quanto possibile, è preferibile evitare la realizzazione di percorsi unidirezionali.
 + Per ogni _corridoio cieco_ devono essere verificate le seguenti condizioni, in funzione del profilo di rischio #Rvita di riferimento:
-  + per limitare il _numero degli occupanti_ eventualmente bloccati dall'incendio, l'_affollamento_ complessivo degli ambiti serviti dal corridoio cieco non deve superare i valori massimi previsti in @ref_s04_reftable17,
-  + per limitare la _probabilità_ che gli occupanti siano bloccati dall'incendio, la _lunghezza del corridoio cieco_ non deve superare i valori massimi~L#sub[cc] di @ref_s04_reftable17.
+  + per limitare il _numero degli occupanti_ eventualmente bloccati dall'incendio, l'_affollamento_ complessivo degli ambiti serviti dal corridoio cieco non deve superare i valori massimi previsti in @tab_s04_corridoi_ciechi_1,
+  + per limitare la _probabilità_ che gli occupanti siano bloccati dall'incendio, la _lunghezza del corridoio cieco_ non deve superare i valori massimi~L#sub[cc] di @tab_s04_corridoi_ciechi_1.
 
 
-#nota[Si riporta un esempio in @ref_s04_reftable18.]
+#nota[Si riporta un esempio in @tab_s04_corridoi_ciechi_2.]
 
 
 #figure(
@@ -778,7 +774,7 @@
     )[I valori delle massime lunghezze di corridoio cieco di riferimento L#sub[cc] possono essere incrementati in relazione a _requisiti antincendio aggiuntivi_, secondo la metodologia di @ch_esodo_requisiti_antincendio_aggiuntivi_per_lesodo.],
   ),
   caption: [Condizioni per il corridoio cieco],
-) <ref_s04_reftable17>
+) <tab_s04_corridoi_ciechi_1>
 
 
 #figure(
@@ -787,15 +783,15 @@
     align: (left + horizon, left + horizon),
     table.header(
       th[ ],
-      th[Se non viene omessa alcuna porzione di corridoio cieco, è necessario verificare l'_affollamento_ e la _lunghezza di corridoio cieco_~L#sub[cc] (@ref_s04_reftable17) per l'intero percorso unidirezionale. In questo caso l'affollamento da considerare nella scala è quello totale dei piani serviti a prescindere dalla modalità d'esodo selezionata (es.~_simultaneo_ o _per fasi_).],
+      th[Se non viene omessa alcuna porzione di corridoio cieco, è necessario verificare l'_affollamento_ e la _lunghezza di corridoio cieco_~L#sub[cc] (@tab_s04_corridoi_ciechi_1) per l'intero percorso unidirezionale. In questo caso l'affollamento da considerare nella scala è quello totale dei piani serviti a prescindere dalla modalità d'esodo selezionata (es.~_simultaneo_ o _per fasi_).],
     ),
     [ ],
-    [Ad esempio, i piani~+1 e~+2 sono serviti da un'unica scala (_corridoio cieco_). \ Per la verifica del corridoio cieco (@ref_s04_reftable17), se #Rvita~=~A2, l'affollamento complessivo di tali due piani deve essere ≤~100~occupanti e la lunghezza di ciascun corridoio cieco deve essere ≤~#qty("30", "m") (L#sub[cc]). \ La lunghezza massima L#sub[cc] può essere incrementata secondo la metodologia di @ch_esodo_requisiti_antincendio_aggiuntivi_per_lesodo.],
+    [Ad esempio, i piani~+1 e~+2 sono serviti da un'unica scala (_corridoio cieco_). \ Per la verifica del corridoio cieco (@tab_s04_corridoi_ciechi_1), se #Rvita~=~A2, l'affollamento complessivo di tali due piani deve essere ≤~100~occupanti e la lunghezza di ciascun corridoio cieco deve essere ≤~#qty("30", "m") (L#sub[cc]). \ La lunghezza massima L#sub[cc] può essere incrementata secondo la metodologia di @ch_esodo_requisiti_antincendio_aggiuntivi_per_lesodo.],
   ),
   caption: [Esempio senza omissione di porzione di corridoio cieco],
-) <ref_s04_reftable18>
+) <tab_s04_corridoi_ciechi_2>
 
-+ In relazione alla maggiore protezione offerta, è ammesso _omettere_ dalla verifica delle condizioni di @ref_s04_reftable17 la porzione di corridoio cieco _continua_ e _finale_, avente una delle caratteristiche di @ref_s04_reftable19.
++ In relazione alla maggiore protezione offerta, è ammesso _omettere_ dalla verifica delle condizioni di @tab_s04_corridoi_ciechi_1 la porzione di corridoio cieco _continua_ e _finale_, avente una delle caratteristiche di @tab_s04_corridoi_ciechi_3.
 
 #nota[La porzione omessa è _finale_ perché termina nel punto dove diventano disponibili almeno due vie d'esodo indipendenti o direttamente in luogo sicuro. \ La lunghezza della scala è misurata con il metodo del filo teso. Generalmente negli edifici civili la lunghezza della scala per un singolo piano è pari a circa #qty("12,50", "m"). \ Anche nel caso sia ammesso omettere porzione di corridoio cieco, devono essere rispettati i requisiti di @ch_esodo_requisiti_antincendio_minimi_per_lesodo.]
 
@@ -805,30 +801,28 @@
     columns: (1fr, 1fr, 1fr),
     align: (left + horizon, left + horizon, left + horizon),
     table.header(
-      th[Caratteristiche porzione omessa],
-      th[Max lunghezza \ omessa L#sub[o]#sub[m] [1]],
-      th[Prescrizioni \ aggiuntive],
+      th[Caratteristiche porzione omessa], th[Max lunghezza \ omessa L#sub[o]#sub[m] [1]], th[Prescrizioni \ aggiuntive]
     ),
     table.cell(
       rowspan: 2,
-    )[Con caratteristiche di _filtro_ (esempio in @ref_s04_reftable20)],
+    )[Con caratteristiche di _filtro_ (esempio in @tab_s04_corridoi_ciechi_4)],
     [≤ #qty("45", "m")],
     [Nessuna],
     [≤ #qty("90", "m")], [[2]],
     table.cell(rowspan: 2)[Con caratteristiche di _filtro_ ed _a prova di fumo_], [≤ #qty("120", "m")], [Nessuna],
     [Illimitata], [[2]],
-    [Anche senza protezione, che termini direttamente all'_uscita finale_ \ o in _luogo sicuro_ (esempio in @ref_s04_reftable22)],
+    [Anche senza protezione, che termini direttamente all'_uscita finale_ \ o in _luogo sicuro_ (esempio in @tab_s04_corridoi_ciechi_6)],
     [≤ #qty("15", "m")],
     [Nessuna],
-    [Dall'_uscita finale_ fino al _luogo sicuro_, in _via d'esodo esterna_ \ (esempio in @ref_s04_reftable23)],
+    [Dall'_uscita finale_ fino al _luogo sicuro_, in _via d'esodo esterna_ \ (esempio in @tab_s04_corridoi_ciechi_7)],
     [Illimitata],
     [Nessuna],
     table.cell(
       colspan: 3,
-    )[Gli ambiti serviti devono avere densità di affollamento ≤~0,4~p/m#super[2] e, se aperti al pubblico, affollamento complessivo ≤~300~occupanti, altrimenti affollamento complessivo ≤~500~occupanti. In tali ambiti non è ammessa presenza di sostanze o miscele pericolose in quantità significative, o di lavorazioni pericolose ai fini dell'incendio. Ciascun locale dove gli occupanti possono dormire deve essere protetto ed avere chiusure almeno E~30-S#sub[a]. \ [1] Se costituita da più porzioni continue con caratteristiche differenti, la _max lunghezza omessa_~L#sub[om] è calcolata come _media pesata_, senza considerare le porzioni con~L#sub[om] _illimitata_ (esempio in @ref_s04_reftable21). Le caratteristiche di protezione dovrebbero essere crescenti nel senso dell'esodo. \ [2] Gli ambiti serviti siano sorvegliati da IRAI di livello di prestazione~III (@ch_irai) e sia prevista gestione della sicurezza di livello di prestazione~II (@ch_gestione_sicurezza).],
+    )[Gli ambiti serviti devono avere densità di affollamento ≤~0,4~p/m#super[2] e, se aperti al pubblico, affollamento complessivo ≤~300~occupanti, altrimenti affollamento complessivo ≤~500~occupanti. In tali ambiti non è ammessa presenza di sostanze o miscele pericolose in quantità significative, o di lavorazioni pericolose ai fini dell'incendio. Ciascun locale dove gli occupanti possono dormire deve essere protetto ed avere chiusure almeno E~30-S#sub[a]. \ [1] Se costituita da più porzioni continue con caratteristiche differenti, la _max lunghezza omessa_~L#sub[om] è calcolata come _media pesata_, senza considerare le porzioni con~L#sub[om] _illimitata_ (esempio in @tab_s04_corridoi_ciechi_5). Le caratteristiche di protezione dovrebbero essere crescenti nel senso dell'esodo. \ [2] Gli ambiti serviti siano sorvegliati da IRAI di livello di prestazione~III (@ch_irai) e sia prevista gestione della sicurezza di livello di prestazione~II (@ch_gestione_sicurezza).],
   ),
   caption: [Condizioni per l'omissione di porzione di corridoio cieco],
-) <ref_s04_reftable19>
+) <tab_s04_corridoi_ciechi_3>
 
 
 #figure(
@@ -837,13 +831,13 @@
     align: (left + horizon, left + horizon),
     table.header(
       th[ ],
-      th[Se viene omessa l'unica scala al servizio dell'edificio multipiano, le verifiche dell'_affollamento_ e della massima _lunghezza di corridoio cieco_~L#sub[cc] (@ref_s04_reftable17) sono condotte solo per le parti di corridoio cieco che terminano all'uscita di piano, per ogni piano.],
+      th[Se viene omessa l'unica scala al servizio dell'edificio multipiano, le verifiche dell'_affollamento_ e della massima _lunghezza di corridoio cieco_~L#sub[cc] (@tab_s04_corridoi_ciechi_1) sono condotte solo per le parti di corridoio cieco che terminano all'uscita di piano, per ogni piano.],
     ),
     [ ],
-    [Ad esempio, i piani~+1 e~+2 sono serviti da un'unica scala (_corridoio cieco_). \ Secondo una delle possibilità di @ref_s04_reftable19, se l'unica scala ha caratteristiche di _filtro_ e lunghezza ≤~#qty("45", "m") (L#sub[om]), essa può essere omessa dalle verifiche di @ref_s04_reftable17. \ Per la verifica del corridoio cieco (@ref_s04_reftable17), se #Rvita~=~A2, l'affollamento complessivo di _ciascuno_ dei due piani deve essere ≤~100~occupanti e la lunghezza di ciascun corridoio cieco fino all'uscita di piano deve essere ≤~#qty("30", "m") (L#sub[cc]). \ La lunghezza massima L#sub[cc] può essere incrementata secondo la metodologia di @ch_esodo_requisiti_antincendio_aggiuntivi_per_lesodo.],
+    [Ad esempio, i piani~+1 e~+2 sono serviti da un'unica scala (_corridoio cieco_). \ Secondo una delle possibilità di @tab_s04_corridoi_ciechi_3, se l'unica scala ha caratteristiche di _filtro_ e lunghezza ≤~#qty("45", "m") (L#sub[om]), essa può essere omessa dalle verifiche di @tab_s04_corridoi_ciechi_1. \ Per la verifica del corridoio cieco (@tab_s04_corridoi_ciechi_1), se #Rvita~=~A2, l'affollamento complessivo di _ciascuno_ dei due piani deve essere ≤~100~occupanti e la lunghezza di ciascun corridoio cieco fino all'uscita di piano deve essere ≤~#qty("30", "m") (L#sub[cc]). \ La lunghezza massima L#sub[cc] può essere incrementata secondo la metodologia di @ch_esodo_requisiti_antincendio_aggiuntivi_per_lesodo.],
   ),
   caption: [Esempio di omissione di porzione di corridoio cieco con protezione],
-) <ref_s04_reftable20>
+) <tab_s04_corridoi_ciechi_4>
 
 
 #figure(
@@ -852,11 +846,11 @@
     align: (left + horizon, left + horizon),
     table.header(
       th[ ],
-      th[In questo caso vengono omessi l'unica scala al servizio dell'edificio multipiano ed i corridoi di piano, che hanno caratteristiche differenti. La _max lunghezza omessa_~L#sub[om] è pari alla _media pesata_ dei relativi valori da @ref_s04_reftable19: \ $L_("om") = (sum ((L_("om" (i)) dot L_i)))/(sum L_i)$con $L_i <= L_("om" (i))$],
+      th[In questo caso vengono omessi l'unica scala al servizio dell'edificio multipiano ed i corridoi di piano, che hanno caratteristiche differenti. La _max lunghezza omessa_~L#sub[om] è pari alla _media pesata_ dei relativi valori da @tab_s04_corridoi_ciechi_3: \ $L_("om") = (sum ((L_("om" (i)) dot L_i)))/(sum L_i)$con $L_i <= L_("om" (i))$],
     ),
   ),
   caption: [Esempio di omissione di porzioni di corridoio cieco differenti],
-) <ref_s04_reftable21>
+) <tab_s04_corridoi_ciechi_5>
 
 
 #figure(
@@ -865,11 +859,11 @@
     align: (left + horizon, left + horizon),
     table.header(
       th[ ],
-      th[L'atrio, anche _senza protezione_, termina direttamente all'_uscita finale_ (es.~atrio condominiale). Se ha le caratteristiche richieste da @ref_s04_reftable19, può essere considerato _porzione di corridoio cieco omessa_.],
+      th[L'atrio, anche _senza protezione_, termina direttamente all'_uscita finale_ (es.~atrio condominiale). Se ha le caratteristiche richieste da @tab_s04_corridoi_ciechi_3, può essere considerato _porzione di corridoio cieco omessa_.],
     ),
   ),
   caption: [Esempio di omissione di porzione di corridoio cieco verso uscita finale],
-) <ref_s04_reftable22>
+) <tab_s04_corridoi_ciechi_6>
 
 
 #figure(
@@ -884,17 +878,17 @@
     [In questo caso l'opera da costruzione ha due vie d'esodo indipendenti fino a luogo sicuro, pertanto il corridoio cieco termina all'_uscita finale_.],
   ),
   caption: [Esempio di omissione di porzione di corridoio cieco in via d'esodo esterna],
-) <ref_s04_reftable23>
+) <tab_s04_corridoi_ciechi_7>
 
 ==== Lunghezze d'esodo <ch_esodo_lunghezze_desodo>
 
 #nota[La definizione di _lunghezza d'esodo_ si trova in @ch_definizioni.]
 
-+ Al fine di limitare il tempo necessario agli occupanti per abbandonare il compartimento di primo innesco dell'incendio, almeno una delle _lunghezze d'esodo_ determinate da qualsiasi punto dell'attività non deve superare i valori massimi~L#sub[es] di @ref_s04_reftable24 in funzione del profilo di rischio~#Rvita di riferimento, come mostrato in @ref_s04_reftable25.
++ Al fine di limitare il tempo necessario agli occupanti per abbandonare il compartimento di primo innesco dell'incendio, almeno una delle _lunghezze d'esodo_ determinate da qualsiasi punto dell'attività non deve superare i valori massimi~L#sub[es] di @tab_s04_lunghezze_d_esodo_1 in funzione del profilo di rischio~#Rvita di riferimento, come mostrato in @tab_s04_lunghezze_d_esodo_2.
 + Quando la prima porzione della via d'esodo è costituita da _corridoio cieco_, devono essere contemporaneamente verificate la limitazione relativa alla _lunghezza d'esodo_, comprensiva del percorso effettuato in corridoio cieco, e le condizioni di @ch_esodo_corridoi_ciechi per i corridoi ciechi.
 + È ammesso _omettere_ la verifica della _lunghezza d'esodo_ di cui al comma~1 nelle vie d'esodo verticali con caratteristiche di filtro e nelle vie d'esodo esterne.
 
-#nota[Ad esempio, non è necessario verificare la lunghezza d'esodo nelle scale d'esodo protette, che abbiano caratteristiche di _filtro_. \ Si riportano esempi di verifica della lunghezza d'esodo in @ref_s04_reftable25.]
+#nota[Ad esempio, non è necessario verificare la lunghezza d'esodo nelle scale d'esodo protette, che abbiano caratteristiche di _filtro_. \ Si riportano esempi di verifica della lunghezza d'esodo in @tab_s04_lunghezze_d_esodo_2.]
 
 
 #figure(
@@ -915,7 +909,7 @@
     )[I valori delle massime lunghezze d'esodo di riferimento possono essere incrementati in relazione a _requisiti antincendio aggiuntivi_, secondo la metodologia di @ch_esodo_requisiti_antincendio_aggiuntivi_per_lesodo.],
   ),
   caption: [Massime lunghezze d'esodo],
-) <ref_s04_reftable24>
+) <tab_s04_lunghezze_d_esodo_1>
 
 
 #figure(
@@ -930,9 +924,9 @@
     [Le scale d'esodo protette sono _luogo sicuro temporaneo_ per i compartimenti di piano, le _lunghezze d'esodo_ terminano alle uscite di piano. \ Per le scale protette il _luogo sicuro temporaneo_ sono i compartimenti di piano, tramite i quali è possibile raggiungere l'altra scala d'esodo. Al piano terra, oltre al compartimento adiacente a ciascuna scala d'esodo, anche lo spazio scoperto è _luogo sicuro temporaneo_. \ Se le _lunghezze d'esodo_ sono inferiori al massimo consentito, la verifica ha esito positivo.],
   ),
   caption: [Esempi di verifica della lunghezza d'esodo],
-) <ref_s04_reftable25>
+) <tab_s04_lunghezze_d_esodo_2>
 
-==== Altezza delle vie d'esodo <ch_esodo_altezza_delle_vie_desodo>
+==== Altezza delle vie d'esodo
 
 + L'_altezza_ minima delle vie di esodo è pari a #qty("2", "m").
 + Sono ammesse altezze inferiori, per brevi tratti segnalati, lungo le vie d'esodo da ambiti ove vi sia esclusiva presenza di personale specificamente formato od occasionale e di breve durata di un numero limitato di occupanti (es.~locali impianti o di servizio, piccoli depositi,~...), oppure secondo le risultanze di specifica valutazione del rischio.
@@ -943,7 +937,7 @@
 + La larghezza delle vie d'esodo deve essere valutata lungo tutta la via d'esodo.
 + Dopo aver individuato le condizioni più gravose per i componenti del sistema d'esodo tramite la verifica di ridondanza prevista a @ch_esodo_verifica_di_ridondanza_delle_vie_desodo, si determina la _larghezza_ _minima_ delle vie d'esodo come previsto a @ch_esodo_calcolo_della_larghezza_minima_delle_vie_desodo_orizzontali, @ch_esodo_calcolo_della_larghezza_minima_delle_vie_desodo_verticali, @ch_esodo_calcolo_della_larghezza_minima_delle_uscite_finali, @ch_esodo_calcolo_della_larghezza_minima_per_scale_e_marciapiedi_mobili_desodo.
 
-#nota[Si riportano esempi di calcolo in @ref_s04_reftable32, @ref_s04_reftable33 e~@ref_s04_reftable34.]
+#nota[Si riportano esempi di calcolo in @tab_s04_scale_marciapiedi_mobili_impiegati_moto_1, @tab_s04_scale_marciapiedi_mobili_impiegati_moto_2 e~@tab_s04_scale_marciapiedi_mobili_impiegati_moto_3.]
 
 + Nelle attività con densità di affollamento ≥~0,7~persone/m#super[2], ciascuna via d'esodo orizzontale non _deve_ presentare riduzioni di larghezza da monte a valle nella direzione dell'esodo, al fine di limitare la probabilità che si sviluppi _sovraffollamento localizzato_. Ciò _dovrebbe_ essere previsto anche nelle altre attività.
 + Per le porzioni di via d'esodo impiegate come _percorso di accesso ai piani per soccorritori_ deve essere applicato quanto previsto a @ch_operatività_accesso.
@@ -967,19 +961,19 @@
 
 $
   L_(O) = L_(U) dot n_(O)
-$ <ref_s04_reftext0>
+$ <equ_calcolo_larghezza_minima_vie_d_esodo_orizzontali>
 
 con:
 
 L#sub[O] larghezza minima della via d'esodo orizzontale [mm]
 
-L#sub[U] _larghezza unitaria_ per le vie d'esodo orizzontali determinata da @ref_s04_reftable26 in funzione del profilo di rischio #Rvita di riferimento  \  [mm/persona]
+L#sub[U] _larghezza unitaria_ per le vie d'esodo orizzontali determinata da @tab_s04_calcolo_larghezza_minima_vie_d_esodo_orizzontali_1 in funzione del profilo di rischio #Rvita di riferimento  \  [mm/persona]
 
 n#sub[O] numero degli occupanti che impiegano tale via d'esodo orizzontale, nelle condizioni d'esodo più gravose (@ch_esodo_verifica_di_ridondanza_delle_vie_desodo).
 
-+ La larghezza L#sub[O] può essere suddivisa tra più percorsi. Al fine di limitare la probabilità che si sviluppi _sovraffollamento localizzato_, in particolare in caso di affollamenti o densità di affollamento significativi oppure laddove gli occupanti si distribuiscano in modo imprevisto, la larghezza di ciascun percorso deve rispettare i criteri di @ref_s04_reftable27, oppure essere oggetto di specifica valutazione del rischio.
++ La larghezza L#sub[O] può essere suddivisa tra più percorsi. Al fine di limitare la probabilità che si sviluppi _sovraffollamento localizzato_, in particolare in caso di affollamenti o densità di affollamento significativi oppure laddove gli occupanti si distribuiscano in modo imprevisto, la larghezza di ciascun percorso deve rispettare i criteri di @tab_s04_calcolo_larghezza_minima_vie_d_esodo_orizzontali_2, oppure essere oggetto di specifica valutazione del rischio.
 
-#nota[Si riportano esempi in @ref_s04_reftable32.]
+#nota[Si riportano esempi in @tab_s04_scale_marciapiedi_mobili_impiegati_moto_1.]
 
 
 #figure(
@@ -995,13 +989,7 @@ n#sub[O] numero degli occupanti che impiegano tale via d'esodo orizzontale, nell
       left + horizon,
     ),
     table.header(
-      th[#Rvita],
-      th[Larghezza unitaria],
-      th[Δt#sub[coda]],
-      th[ ],
-      th[#Rvita],
-      th[Larghezza unitaria],
-      th[Δt#sub[coda]],
+      th[#Rvita], th[Larghezza unitaria], th[Δt#sub[coda]], th[ ], th[#Rvita], th[Larghezza unitaria], th[Δt#sub[coda]]
     ),
     [A1], [3,40], [#qty("330", "s")], [ ], [B1, C1, E1], [3,60], [#qty("310", "s")],
     [A2], [3,80], [#qty("290", "s")], [ ], [B2, C2, D1, E2], [4,10], [#qty("270", "s")],
@@ -1018,7 +1006,7 @@ n#sub[O] numero degli occupanti che impiegano tale via d'esodo orizzontale, nell
     )[I valori delle larghezze unitarie sono espressi in mm/persona ed assicurano una durata dell'attesa in coda, per gli occupanti che impiegano la specifica via d'esodo, non superiore a~Δt#sub[coda]. \ [1] Per occupanti prevalentemente in piedi e densità d'affollamento~>~0,7~p/m2.],
   ),
   caption: [Larghezze unitarie per vie d'esodo orizzontali],
-) <ref_s04_reftable26>
+) <tab_s04_calcolo_larghezza_minima_vie_d_esodo_orizzontali_1>
 
 
 #figure(
@@ -1041,14 +1029,14 @@ n#sub[O] numero degli occupanti che impiegano tale via d'esodo orizzontale, nell
     )[L'_affollamento dell'ambito servito_ corrisponde al totale degli occupanti che impiegano ciascuna delle vie d'esodo che si dipartono da tale ambito.],
   ),
   caption: [Larghezze minime per vie d'esodo orizzontali],
-) <ref_s04_reftable27>
+) <tab_s04_calcolo_larghezza_minima_vie_d_esodo_orizzontali_2>
 
 ==== Calcolo della larghezza minima delle vie d'esodo verticali <ch_esodo_calcolo_della_larghezza_minima_delle_vie_desodo_verticali>
 
 + In funzione della modalità d'esodo adottata (@ch_esodo_premessa), la larghezza minima~L#sub[v] della via d'esodo verticale (es.~scala,~...), che consente il regolare esodo degli occupanti che la impiegano, è calcolata come specificato in @ch_esodo_calcolo_in_caso_di_esodo_simultaneo o~@ch_esodo_calcolo_in_caso_di_esodo_per_fasi.
-+ La larghezza L#sub[V] può essere suddivisa tra più percorsi. Al fine di limitare la probabilità che si sviluppi _sovraffollamento localizzato_, in particolare in caso di affollamenti o densità di affollamento significativi oppure laddove gli occupanti si distribuiscano in modo imprevisto, la larghezza di ciascun percorso deve rispettare i criteri di @ref_s04_reftable31, oppure essere oggetto di specifica valutazione del rischio.
++ La larghezza L#sub[V] può essere suddivisa tra più percorsi. Al fine di limitare la probabilità che si sviluppi _sovraffollamento localizzato_, in particolare in caso di affollamenti o densità di affollamento significativi oppure laddove gli occupanti si distribuiscano in modo imprevisto, la larghezza di ciascun percorso deve rispettare i criteri di @tab_s04_calcolo_caso_esodo_fasi_4, oppure essere oggetto di specifica valutazione del rischio.
 
-#nota[Si riportano esempi in @ref_s04_reftable33.]
+#nota[Si riportano esempi in @tab_s04_scale_marciapiedi_mobili_impiegati_moto_2.]
 
 ===== Calcolo in caso di esodo simultaneo <ch_esodo_calcolo_in_caso_di_esodo_simultaneo>
 
@@ -1057,13 +1045,13 @@ n#sub[O] numero degli occupanti che impiegano tale via d'esodo orizzontale, nell
 
 $
   L_(V) = L_(U) dot n_(V)
-$ <ref_s04_reftext1>
+$ <equ_calcolo_caso_esodo_simultaneo>
 
 con:
 
 L#sub[V] larghezza minima della via d'esodo verticale [mm]
 
-L#sub[U] _larghezza unitaria_ determinata da @ref_s04_reftable28 in funzione del profilo di rischio #Rvita di riferimento e del numero totale dei piani serviti dalla via d'esodo verticale [mm/persona]
+L#sub[U] _larghezza unitaria_ determinata da @tab_s04_calcolo_caso_esodo_fasi_1 in funzione del profilo di rischio #Rvita di riferimento e del numero totale dei piani serviti dalla via d'esodo verticale [mm/persona]
 
 n#sub[V] numero totale degli occupanti che impiegano tale via d'esodo verticale, provenienti da tutti i piani serviti, nelle condizioni d'esodo più gravose (@ch_esodo_verifica_di_ridondanza_delle_vie_desodo).
 
@@ -1074,13 +1062,13 @@ n#sub[V] numero totale degli occupanti che impiegano tale via d'esodo verticale,
 
 $
   L_(V) = L_(U) dot n_(V)
-$ <ref_s04_reftext2>
+$ <equ_calcolo_caso_esodo_fasi>
 
 con:
 
 L#sub[V] larghezza minima della via d'esodo verticale [mm]
 
-L#sub[U] _larghezza unitaria_ determinata da @ref_s04_reftable28 in funzione del profilo di rischio #Rvita di riferimento ed imponendo pari a~2 il numero totale dei piani serviti dalla via d'esodo verticale [mm/persona]
+L#sub[U] _larghezza unitaria_ determinata da @tab_s04_calcolo_caso_esodo_fasi_1 in funzione del profilo di rischio #Rvita di riferimento ed imponendo pari a~2 il numero totale dei piani serviti dalla via d'esodo verticale [mm/persona]
 
 n#sub[V] numero totale degli occupanti che impiegano tale via d'esodo verticale, provenienti da due dei piani serviti, considerando i due piani, anche non consecutivi, aventi maggiore affollamento, nelle condizioni d'esodo più gravose (@ch_esodo_verifica_di_ridondanza_delle_vie_desodo).
 
@@ -1121,7 +1109,18 @@ n#sub[V] numero totale degli occupanti che impiegano tale via d'esodo verticale,
     [A1], [4,00], [3,60], [3,25], [3,00], [2,75], [2,55], [2,40], [2,25], [2,10], [2,00], [#qty("330", "s")],
     [B1, C1, E1], [4,25], [3,80], [3,40], [3,10], [2,85], [2,65], [2,45], [2,30], [2,15], [2,05], [#qty("310", "s")],
     [A2], [4,55], [4,00], [3,60], [3,25], [3,00], [2,75], [2,55], [2,40], [2,25], [2,10], [#qty("290", "s")],
-    [B2, C2, D1, E2], [4,90], [4,30], [3,80], [3,45], [3,15], [2,90], [2,65], [2,50], [2,30], [2,15], [#qty("270", "s")],
+    [B2, C2, D1, E2],
+    [4,90],
+    [4,30],
+    [3,80],
+    [3,45],
+    [3,15],
+    [2,90],
+    [2,65],
+    [2,50],
+    [2,30],
+    [2,15],
+    [#qty("270", "s")],
     [A3], [5,50], [4,75], [4,20], [3,75], [3,35], [3,10], [2,85], [2,60], [2,45], [2,30], [#qty("240", "s")],
     [B1 [1], B2 [1], B3, \ C3, D2, E3],
     [7,30],
@@ -1138,10 +1137,10 @@ n#sub[V] numero totale degli occupanti che impiegano tale via d'esodo verticale,
     [A4], [14,60], [11,40], [9,35], [7,95], [6,90], [6,10], [5,45], [4,95], [4,50], [4,15], [#qty("90", "s")],
     table.cell(
       colspan: 12,
-    )[I valori delle larghezze unitarie sono espressi in mm/persona ed assicurano una durata dell'attesa in coda, per gli occupanti che impiegano la specifica via d'esodo, non superiore a~Δt#sub[coda]. \ I valori delle larghezze unitarie devono essere incrementati per le _scale_ secondo le indicazioni di @ref_s04_reftable29, oppure per le _rampe_ secondo le indicazioni di @ref_s04_reftable30. \ [F] Impiegato anche nell'esodo _per fasi_ \ _[1]_ _Per_ _occupanti prevalentemente in piedi_ _e densità d'affollamento~>~0,7~p/m2._],
+    )[I valori delle larghezze unitarie sono espressi in mm/persona ed assicurano una durata dell'attesa in coda, per gli occupanti che impiegano la specifica via d'esodo, non superiore a~Δt#sub[coda]. \ I valori delle larghezze unitarie devono essere incrementati per le _scale_ secondo le indicazioni di @tab_s04_calcolo_caso_esodo_fasi_2, oppure per le _rampe_ secondo le indicazioni di @tab_s04_calcolo_caso_esodo_fasi_3. \ [F] Impiegato anche nell'esodo _per fasi_ \ _[1]_ _Per_ _occupanti prevalentemente in piedi_ _e densità d'affollamento~>~0,7~p/m2._],
   ),
   caption: [Larghezze unitarie per vie di esodo verticali],
-) <ref_s04_reftable28>
+) <tab_s04_calcolo_caso_esodo_fasi_1>
 
 
 #figure(
@@ -1149,7 +1148,11 @@ n#sub[V] numero totale degli occupanti che impiegano tale via d'esodo verticale,
     columns: (1fr, 1fr, 1fr, 1fr),
     align: (left + horizon, left + horizon, left + horizon, left + horizon),
     table.header(
-      th([Alzata gradini], rowspan: 2), th([Pedata gradini], colspan: 3), th[p ≥~#qty("30", "cm")], th[#qty("25", "cm") ≤ p <~#qty("30", "cm")],
+      th([Alzata gradini], rowspan: 2),
+      th([Pedata gradini], colspan: 3),
+      th[p ≥~#qty("30", "cm")],
+      th[#qty("25", "cm") ≤ p <~#qty("30", "cm")],
+
       th[#qty("22", "cm") ≤ p <~#qty("25", "cm")],
     ),
     [a ≤~#qty("17", "cm")], [#qty("0", "%")], [+#qty("10", "%")], [+#qty("25", "%") [1]],
@@ -1161,7 +1164,7 @@ n#sub[V] numero totale degli occupanti che impiegano tale via d'esodo verticale,
     )[Non sono ammessi gradini con pedata <~#qty("22", "cm") o alzata >~#qty("22", "cm"), salvo da locali ove vi sia esclusiva presenza di personale specificatamente formato, oppure occasionale e di breve durata di un numero limitato di occupanti. \ Sono ammessi gradini a ventaglio; pedata ed alzata sono misurate a #qty("300", "mm") dal lato interno della scala. \ [1] Queste combinazioni sono ammesse solo a seguito di specifica valutazione del rischio.],
   ),
   caption: [Incremento larghezza unitaria delle scale d'esodo in relazione ai gradini],
-) <ref_s04_reftable29>
+) <tab_s04_calcolo_caso_esodo_fasi_2>
 
 
 #figure(
@@ -1174,7 +1177,7 @@ n#sub[V] numero totale degli occupanti che impiegano tale via d'esodo verticale,
     table.cell(colspan: 3)[[1] Queste combinazioni sono ammesse solo a seguito di specifica valutazione del rischio.],
   ),
   caption: [Incremento larghezza unitaria delle rampe d'esodo in relazione alla pendenza],
-) <ref_s04_reftable30>
+) <tab_s04_calcolo_caso_esodo_fasi_3>
 
 
 #figure(
@@ -1193,7 +1196,7 @@ n#sub[V] numero totale degli occupanti che impiegano tale via d'esodo verticale,
     )[L'_affollamento dell'ambito servito_ corrisponde al totale degli occupanti che impiegano ciascuna delle vie d'esodo che si dipartono da tale ambito.],
   ),
   caption: [Larghezze minime per vie d'esodo verticali],
-) <ref_s04_reftable31>
+) <tab_s04_calcolo_caso_esodo_fasi_4>
 
 ==== Calcolo della larghezza minima delle uscite finali <ch_esodo_calcolo_della_larghezza_minima_delle_uscite_finali>
 
@@ -1201,30 +1204,30 @@ n#sub[V] numero totale degli occupanti che impiegano tale via d'esodo verticale,
 
 $
   L_F = sum_(i) L_(O,i) + sum_(j) L_(V,j)
-$ <ref_s04_reftext3>
+$
 
 con:
 
 L#sub[F ]larghezza minima dell'uscita finale [mm]
 
-L#sub[O,i] larghezza della i-esima via d'esodo orizzontale che adduce all'uscita finale, come calcolata con l'@ref_s04_reftext0 [mm]
+L#sub[O,i] larghezza della i-esima via d'esodo orizzontale che adduce all'uscita finale, come calcolata con l'@equ_calcolo_larghezza_minima_vie_d_esodo_orizzontali [mm]
 
-L#sub[V,j ]larghezza della j-esima via d'esodo verticale che adduce all'uscita finale, come calcolata con @ref_s04_reftext1 o~@ref_s04_reftext2, rispettivamente in caso di _esodo simultaneo_ o _per fasi_ [mm]
+L#sub[V,j ]larghezza della j-esima via d'esodo verticale che adduce all'uscita finale, come calcolata con @equ_calcolo_caso_esodo_simultaneo o~@equ_calcolo_caso_esodo_fasi, rispettivamente in caso di _esodo simultaneo_ o _per fasi_ [mm]
 
-+ La larghezza L#sub[F] può essere suddivisa tra più percorsi. La larghezza di ciascun percorso deve rispettare i criteri di @ref_s04_reftable27.
-+ La _convergenza_ dei flussi di occupanti dalle vie d'esodo orizzontali e verticali verso l'uscita finale non deve essere ostacolata (es.~da arredi fissi o mobili,~...). \ A tal fine, qualora _almeno due_ delle vie d'esodo convergenti verso la stessa uscita finale siano impiegate da più di 50~occupanti ciascuna, la distanza misurata in pianta tra l'uscita finale e lo sbarco di tutte le vie d'esodo ad essa convergenti deve essere ≥~#qty("2", "m"), come mostrato nell'@ref_s04_refillustration4.
++ La larghezza L#sub[F] può essere suddivisa tra più percorsi. La larghezza di ciascun percorso deve rispettare i criteri di @tab_s04_calcolo_larghezza_minima_vie_d_esodo_orizzontali_2.
++ La _convergenza_ dei flussi di occupanti dalle vie d'esodo orizzontali e verticali verso l'uscita finale non deve essere ostacolata (es.~da arredi fissi o mobili,~...). \ A tal fine, qualora _almeno due_ delle vie d'esodo convergenti verso la stessa uscita finale siano impiegate da più di 50~occupanti ciascuna, la distanza misurata in pianta tra l'uscita finale e lo sbarco di tutte le vie d'esodo ad essa convergenti deve essere ≥~#qty("2", "m"), come mostrato nell'@fig_esempio_flussi_convergenti_verso_uscita_finale.
 
 #figure(
-  image("assets/s04-illustration-05.png", width: 100%),
+  image("fig/fig_esempio_flussi_convergenti_verso_uscita_finale.png", width: 100%),
   caption: [Esempio di flussi convergenti (merging flows) verso uscita finale],
-) <ref_s04_refillustration4>
+) <fig_esempio_flussi_convergenti_verso_uscita_finale>
 
 
 ==== Calcolo della larghezza minima per scale e marciapiedi mobili d'esodo <ch_esodo_calcolo_della_larghezza_minima_per_scale_e_marciapiedi_mobili_desodo>
 
 #nota[Le scale ed i marciapiedi mobili devono rispettare i requisiti essenziali di salute e di sicurezza previsti all'allegato~I della direttiva~2006/42/CE del 17 maggio 2006. \ In quanto parte di vie d'esodo, scale e marciapiedi mobili d'esodo devono essere considerati in tutte le verifiche di cui al presente paragrafo anche se impiegate in moto (es.~verifica di ridondanza, lunghezze d'esodo,~...).]
 
-===== Scale e marciapiedi mobili mantenuti in posizione <ch_esodo_scale_e_marciapiedi_mobili_mantenuti_in_posizione>
+===== Scale e marciapiedi mobili mantenuti in posizione
 
 + La larghezza minima di scale e marciapiedi mobili d'esodo _mantenuti in posizione_ durante l'emergenza (@ch_esodo_scale_e_marciapiedi_mobili_desodo) è calcolata come previsto per le vie d'esodo orizzontali (@ch_esodo_calcolo_della_larghezza_minima_delle_vie_desodo_orizzontali) o verticali (@ch_esodo_calcolo_della_larghezza_minima_delle_vie_desodo_verticali), in funzione della loro pendenza.
 
@@ -1234,10 +1237,10 @@ L#sub[V,j ]larghezza della j-esima via d'esodo verticale che adduce all'uscita f
   + si determina la _capacità di trasporto teorica_ (es.~secondo norma EN~115-1) e la si riduce del #qty("50", "%");
   + si determina il tempo, dalla ricezione dell'allarme, necessario per l'eventuale inversione del moto nel senso dell'esodo;
   + si somma il tempo necessario al trasporto degli occupanti che impiegano tale via d'esodo con il tempo per l'inversione del moto, ottenendo la durata massima dell'attesa in coda per gli occupanti;
-  + se il tempo così calcolato è inferiore ai valori~Δt#sub[coda] di @ref_s04_reftable26 ed~@ref_s04_reftable28, in funzione del profilo di rischio #Rvita di riferimento, allora l'uso per l'esodo degli occupanti della scala o del marciapiede mobile è verificato.
+  + se il tempo così calcolato è inferiore ai valori~Δt#sub[coda] di @tab_s04_calcolo_larghezza_minima_vie_d_esodo_orizzontali_1 ed~@tab_s04_calcolo_caso_esodo_fasi_1, in funzione del profilo di rischio #Rvita di riferimento, allora l'uso per l'esodo degli occupanti della scala o del marciapiede mobile è verificato.
 
 
-#nota[Si riporta un esempio di calcolo in @ref_s04_reftable34.]
+#nota[Si riporta un esempio di calcolo in @tab_s04_scale_marciapiedi_mobili_impiegati_moto_3.]
 
 + La _larghezza del gradino o segmento_ di scale e marciapiedi mobili d'esodo deve essere ≥~#qty("800", "mm").
 
@@ -1260,7 +1263,7 @@ L#sub[V,j ]larghezza della j-esima via d'esodo verticale che adduce all'uscita f
     )[Impiegando le condizioni più gravose, si calcolano le larghezze minime (@ch_esodo_larghezza_delle_vie_desodo), ad esempio: \ L#sub[O] = 390~p · #qty("4,10", "mm")/p = #qty("1599", "mm") ≥ #qty("1000", "mm") (affollamento ambito: 210~p +180~p = 390~p) \ L#sub[O] = 210~p · #qty("4,10", "mm")/p = #qty("861", "mm") < #qty("900", "mm") (affollamento ambito: 210~p) \ ... \ Si verifica quindi la superficie lorda minima del luogo sicuro (@ch_esodo_luogo_sicuro): S = 390~p · #qty("0,70", "m^2")/p= #qty("273", "m^2") \ Infine si determina il senso ed i dispositivi di apertura delle porte manuali (@ch_esodo_porte_ad_apertura_manuale).],
   ),
   caption: [Esempio di dimensionamento delle vie d'esodo orizzontali],
-) <ref_s04_reftable32>
+) <tab_s04_scale_marciapiedi_mobili_impiegati_moto_1>
 
 
 #figure(
@@ -1281,7 +1284,7 @@ L#sub[V,j ]larghezza della j-esima via d'esodo verticale che adduce all'uscita f
     )[Impiegando le condizioni più gravose, si calcolano le larghezze minime (@ch_esodo_larghezza_delle_vie_desodo), ad esempio: \ L#sub[O] = 260~p · #qty("3,80", "mm")/p = #qty("988", "mm") ≥ #qty("900", "mm") (affollamento ambito: 260~p) \ L#sub[O] = 200~p · #qty("3,80", "mm")/p = #qty("760", "mm") < #qty("900", "mm") (affollamento ambito: 200~p) \ Scala 3: L#sub[V] = 60~p · #qty("4,55", "mm")/p = #qty("273", "mm") < #qty("900", "mm") (1 piano, affollamento ambito: 60~p) \ Scale 1 e 2: L#sub[V] = (260~p +200~p) · #qty("4,00", "mm")/p = #qty("1840", "mm") ≥ #qty("1000", "mm") (2 piani, affollamento ambito: 460~p) \ Uscite finali: L#sub[F] = #qty("1840", "mm") + #qty("760", "mm") = #qty("2600", "mm") ≥ #qty("1000", "mm") (affollamento ambito: 660~p) \ Si verifica quindi la superficie lorda minima dei luoghi sicuri (@ch_esodo_luogo_sicuro): S = 660~p · #qty("0,70", "m^2")/p = #qty("462", "m^2") \ Infine si determina il senso ed i dispositivi di apertura delle porte manuali (@ch_esodo_porte_ad_apertura_manuale).],
   ),
   caption: [Esempio di dimensionamento delle vie d'esodo orizzontali e verticali],
-) <ref_s04_reftable33>
+) <tab_s04_scale_marciapiedi_mobili_impiegati_moto_2>
 
 
 #figure(
@@ -1291,10 +1294,10 @@ L#sub[V,j ]larghezza della j-esima via d'esodo verticale che adduce all'uscita f
     table.header(th[ ], th[A2200pA2A2]),
     table.cell(
       colspan: 2,
-    )[Si intende impiegare una scala mobile ed una scala ordinaria per l'esodo di 200~occupanti da un compartimento. \ Per la verifica di ridondanza~(@ch_esodo_verifica_di_ridondanza_delle_vie_desodo), nelle condizioni più gravose, ciascuna scala può essere impiegata da tutti i 200~occupanti. \ La scala mobile ha larghezza pari a #qty("1000", "mm"), superiore al minimo ammesso pari a #qty("800", "mm"). La sua velocità nominale è pari a #qty("0,65", "m/s"), quindi ha una _capacità di trasporto teorica_ pari a 2~persone/s, secondo norma EN~115-1. Si supponga che, dalla ricezione dell'allarme, il tempo per completare l'inversione del moto nel senso dell'esodo sia pari a #qty("30", "s"). \ Secondo @ch_esodo_scale_e_marciapiedi_mobili_impiegati_in_moto, il tempo di attesa in coda alla scala mobile per gli occupanti vale: \ 200~p~:~(2~p/s · #qty("50", "%")) +~#qty("30", "s") = #qty("230", "s") \ Se #Rvita per il compartimento è pari ad A2, da @ref_s04_reftable28 si ottiene Δt#sub[coda]~=~#qty("290", "s"), che è superiore al tempo di~#qty("230", "s") di calcolo. \ Quindi è ammesso impiegare tale scala mobile per l'esodo. \ Per la scala ordinaria e per le uscite finali vale: \ L#sub[V] = L#sub[F] = 200~p · #qty("4,55", "mm")/p = #qty("910", "mm") ≥ #qty("900", "mm") (1 piano, affollamento ambito: 200~p)],
+    )[Si intende impiegare una scala mobile ed una scala ordinaria per l'esodo di 200~occupanti da un compartimento. \ Per la verifica di ridondanza~(@ch_esodo_verifica_di_ridondanza_delle_vie_desodo), nelle condizioni più gravose, ciascuna scala può essere impiegata da tutti i 200~occupanti. \ La scala mobile ha larghezza pari a #qty("1000", "mm"), superiore al minimo ammesso pari a #qty("800", "mm"). La sua velocità nominale è pari a #qty("0,65", "m/s"), quindi ha una _capacità di trasporto teorica_ pari a 2~persone/s, secondo norma EN~115-1. Si supponga che, dalla ricezione dell'allarme, il tempo per completare l'inversione del moto nel senso dell'esodo sia pari a #qty("30", "s"). \ Secondo @ch_esodo_scale_e_marciapiedi_mobili_impiegati_in_moto, il tempo di attesa in coda alla scala mobile per gli occupanti vale: \ 200~p~:~(2~p/s · #qty("50", "%")) +~#qty("30", "s") = #qty("230", "s") \ Se #Rvita per il compartimento è pari ad A2, da @tab_s04_calcolo_caso_esodo_fasi_1 si ottiene Δt#sub[coda]~=~#qty("290", "s"), che è superiore al tempo di~#qty("230", "s") di calcolo. \ Quindi è ammesso impiegare tale scala mobile per l'esodo. \ Per la scala ordinaria e per le uscite finali vale: \ L#sub[V] = L#sub[F] = 200~p · #qty("4,55", "mm")/p = #qty("910", "mm") ≥ #qty("900", "mm") (1 piano, affollamento ambito: 200~p)],
   ),
   caption: [Esempio di dimensionamento di scala mobile d'esodo],
-) <ref_s04_reftable34>
+) <tab_s04_scale_marciapiedi_mobili_impiegati_moto_3>
 
 === Eliminazione o superamento delle barriere architettoniche per l'esodo <ch_esodo_eliminazione_o_superamento_delle_barriere_architettoniche_per_lesodo>
 
@@ -1317,11 +1320,11 @@ L#sub[V,j ]larghezza della j-esima via d'esodo verticale che adduce all'uscita f
 
 ==== Spazio calmo <ch_esodo_spazio_calmo>
 
-#nota[La definizione di _spazio calmo_ è reperibile in @ch_definizioni. Si riporta un esempio nell'@ref_s04_refillustration5.]
+#nota[La definizione di _spazio calmo_ è reperibile in @ch_definizioni. Si riporta un esempio nell'@fig_esempio_spazio_calmo_secondo_norma_iso_21542.]
 
 + Al fine di consentire agli occupanti di attendere e ricevere assistenza, lo spazio calmo deve:
   + essere contiguo e comunicante con una via d'esodo o in essa inserito, senza costituire intralcio all'esodo;
-  + avere dimensioni tali da poter ospitare tutti gli occupanti del piano che ne abbiano necessità, nel rispetto delle superfici minime per occupante di @ref_s04_reftable35.
+  + avere dimensioni tali da poter ospitare tutti gli occupanti del piano che ne abbiano necessità, nel rispetto delle superfici minime per occupante di @tab_s04_esodo_orizzontale_progressivo_1.
 
 + In ciascuno spazio calmo devono essere presenti:
   + un sistema di comunicazione bidirezionale per permettere agli occupanti di segnalare la loro presenza e richiedere assistenza ai soccorritori;
@@ -1332,14 +1335,14 @@ L#sub[V,j ]larghezza della j-esima via d'esodo verticale che adduce all'uscita f
 + eventuali attrezzature da impiegare per l'assistenza (es.~sedia o barella di evacuazione,~...);
 + indicazioni sui comportamenti da tenere in attesa dell'arrivo dell'assistenza dei soccorritori.
 
-+ Lo spazio calmo deve essere contrassegnato con segnale UNI EN ISO~7010-E024, esemplificato in @ref_s04_reftable7.
++ Lo spazio calmo deve essere contrassegnato con segnale UNI EN ISO~7010-E024, esemplificato in @tab_segnaletica_d_esodo_orientamento.
 
 ==== Esodo orizzontale progressivo <ch_esodo_esodo_orizzontale_progressivo>
 
-#nota[La definizione di _esodo orizzontale progressivo_ si trova in @ch_definizioni. Si riportano esempi in @ref_s04_reftable36.]
+#nota[La definizione di _esodo orizzontale progressivo_ si trova in @ch_definizioni. Si riportano esempi in @tab_s04_esodo_orizzontale_progressivo_2.]
 
 + Al fine di consentire l'esodo orizzontale progressivo, il piano dell'attività deve essere suddiviso in almeno due compartimenti. Ciascun compartimento deve:
-  + poter contenere in emergenza, oltre ai suoi normali occupanti, il massimo numero di occupanti che lo impiegano per l'esodo orizzontale progressivo, secondo le superfici minime per occupante di @ref_s04_reftable35;
+  + poter contenere in emergenza, oltre ai suoi normali occupanti, il massimo numero di occupanti che lo impiegano per l'esodo orizzontale progressivo, secondo le superfici minime per occupante di @tab_s04_esodo_orizzontale_progressivo_1;
   + avere vie d'esodo adeguate ad evacuare il numero dei suoi occupanti, maggiorato del #qty("50", "%") del massimo numero di occupanti che lo impiegano per l'esodo orizzontale progressivo;
   + avere almeno due vie d'esodo indipendenti verso distinti compartimenti adiacenti, oppure una via d'esodo _a prova di fumo_ con caratteristiche di _filtro_.
 
@@ -1360,7 +1363,7 @@ L#sub[V,j ]larghezza della j-esima via d'esodo verticale che adduce all'uscita f
     )[Alla superficie minima destinata agli occupanti devono essere aggiunti gli spazi di manovra necessari per l'utilizzo di eventuali ausili per il movimento (es.~letto, sedia a ruote,~...).],
   ),
   caption: [Superfici minime per occupante],
-) <ref_s04_reftable35>
+) <tab_s04_esodo_orizzontale_progressivo_1>
 
 
 #figure(
@@ -1368,28 +1371,28 @@ L#sub[V,j ]larghezza della j-esima via d'esodo verticale che adduce all'uscita f
     columns: (1fr, 1fr),
     align: (left + horizon, left + horizon),
     table.header(
-      th[#image("assets/s04-table-37-diagrams.png", width: 100%)],
+      th[#image("fig/tab_s04_esodo_orizzontale_progressivo_2_1.png", width: 100%)],
       th[Ciascuno dei compartimenti~1 e~2 ha due vie d'esodo indipendenti, quindi si può effettuare esodo orizzontale progressivo. Non sono richiesti requisiti aggiuntivi per le scale.],
     ),
     [ ],
     [Il compartimento~1 ha due vie d'esodo indipendenti. Il compartimento~2 ha una sola via d'esodo in _corridoio cieco_. Si può effettuare esodo orizzontale progressivo solo se la scala~2 è a _prova di fumo_ ed ha caratteristiche di _filtro_.],
   ),
   caption: [Esempi di esodo orizzontale progressivo],
-) <ref_s04_reftable36>
+) <tab_s04_esodo_orizzontale_progressivo_2>
 
 #figure(
-  image("assets/s04-illustration-06.png", width: 100%),
+  image("fig/fig_esempio_spazio_calmo_secondo_norma_iso_21542.png", width: 100%),
   caption: [Esempio di spazio calmo (area of rescue assistance) secondo norma ISO 21542],
-) <ref_s04_refillustration5>
+) <fig_esempio_spazio_calmo_secondo_norma_iso_21542>
 
 === Requisiti antincendio aggiuntivi per l'esodo <ch_esodo_requisiti_antincendio_aggiuntivi_per_lesodo>
 
 + In relazione alla presenza di _requisiti antincendio aggiuntivi_, è possibile modificare alcune delle misure indicate nel presente capitolo come di seguito specificato.
-+ È possibile incrementare la massima _lunghezza d'esodo_~L#sub[es] di @ref_s04_reftable24 come segue:
++ È possibile incrementare la massima _lunghezza d'esodo_~L#sub[es] di @tab_s04_lunghezze_d_esodo_1 come segue:
 
 $
   L_("es",d) = (1 + delta_(m)) dot L_("es")
-$ <ref_s04_reftext4>
+$
 
 con:
 
@@ -1397,11 +1400,11 @@ L#sub[es,d] max lunghezza d'esodo di progetto [m]
 
 δ#sub[m] fattore calcolato secondo comma~4.
 
-+ È possibile incrementare la massima _lunghezza di corridoio cieco_~L#sub[cc] di @ref_s04_reftable17 come segue:
++ È possibile incrementare la massima _lunghezza di corridoio cieco_~L#sub[cc] di @tab_s04_corridoi_ciechi_1 come segue:
 
 $
   L_("cc",d) = (1 + delta_(m)) dot L_("cc")
-$ <ref_s04_reftext5>
+$
 
 con:
 
@@ -1413,15 +1416,15 @@ L#sub[cc,d] max lunghezza corridoio cieco di progetto [m]
 
 $
   delta_m = sum_(i) delta_(m,i)
-$ <ref_s04_reftext6>
+$
 
 con:
 
-δ#sub[m,i] fattore relativo a _requisito antincendio aggiuntivo_ di @ref_s04_reftable37
+δ#sub[m,i] fattore relativo a _requisito antincendio aggiuntivo_ di @tab_requisiti_antincendio_aggiuntivi_l_esodo
 
 In nessun caso δ#sub[m] può superare la massima variazione ammessa pari al #qty("36", "%").
 
-+ Per i compartimenti con profilo di rischio #Rvita pari ad A4 non è ammesso effettuare alcuna variazione dei valori di @ref_s04_reftable17 e~@ref_s04_reftable24.
++ Per i compartimenti con profilo di rischio #Rvita pari ad A4 non è ammesso effettuare alcuna variazione dei valori di @tab_s04_corridoi_ciechi_1 e~@tab_s04_lunghezze_d_esodo_1.
 
 
 #figure(
@@ -1446,7 +1449,7 @@ In nessun caso δ#sub[m] può superare la massima variazione ammessa pari al #qt
     table.cell(colspan: 3)[[1] Qualora la via d'esodo serva più locali, si assume la minore tra le altezze medie.],
   ),
   caption: [Parametri per la definizione dei fattori δ#sub[m,i]],
-) <ref_s04_reftable37>
+) <tab_requisiti_antincendio_aggiuntivi_l_esodo>
 
 === Esodo per attività all'aperto <ch_esodo_esodo_per_attivit_allaperto>
 
@@ -1458,22 +1461,22 @@ In nessun caso δ#sub[m] può superare la massima variazione ammessa pari al #qt
 
 + I _requisiti antincendio aggiuntivi_ di @ch_esodo_requisiti_antincendio_aggiuntivi_per_lesodo non sono applicabili.
 
-==== Progettazione del sistema d'esodo all'aperto <ch_esodo_progettazione_del_sistema_desodo_allaperto>
+==== Progettazione del sistema d'esodo all'aperto
 
-===== Corridoi ciechi <ch_esodo_corridoi_ciechi_2>
+===== Corridoi ciechi
 
-+ I massimi affollamenti e le massime lunghezze di corridoio cieco~L#sub[cc] di @ref_s04_reftable17 sono raddoppiati.
++ I massimi affollamenti e le massime lunghezze di corridoio cieco~L#sub[cc] di @tab_s04_corridoi_ciechi_1 sono raddoppiati.
 
-===== Lunghezze d'esodo <ch_esodo_lunghezze_desodo_2>
+===== Lunghezze d'esodo
 
 + La verifica delle lunghezze d'esodo~L#sub[es] di @ch_esodo_lunghezze_desodo può essere omessa.
 
-===== Larghezza delle vie d'esodo <ch_esodo_larghezza_delle_vie_desodo_2>
+===== Larghezza delle vie d'esodo
 
-+ @ref_s04_reftable26, relativa a "_#ref(<ref_s04_reftable26>)_", è _sostituita_ da @ref_s04_reftable38.
-+ @ref_s04_reftable28, relativa a "_#ref(<ref_s04_reftable28>)_", è _sostituita_ da @ref_s04_reftable39.
++ @tab_s04_calcolo_larghezza_minima_vie_d_esodo_orizzontali_1, relativa a "_#ref(<tab_s04_calcolo_larghezza_minima_vie_d_esodo_orizzontali_1>)_", è _sostituita_ da @tab_s04_eliminazione_o_superamento_barriere_architettoniche_l_esodo_all_1.
++ @tab_s04_calcolo_caso_esodo_fasi_1, relativa a "_#ref(<tab_s04_calcolo_caso_esodo_fasi_1>)_", è _sostituita_ da @tab_s04_eliminazione_o_superamento_barriere_architettoniche_l_esodo_all_2.
 
-==== Eliminazione o superamento delle barriere architettoniche \ per l'esodo all'aperto <ch_esodo_eliminazione_o_superamento_delle_barriere_architettonicheper_lesodo_allaperto>
+==== Eliminazione o superamento delle barriere architettoniche \ per l'esodo all'aperto
 
 + È possibile impiegare come _spazio calmo_ uno _spazio_ _a cielo libero_ con caratteristiche pari a quelle del _luogo sicuro_~(@ch_esodo_luogo_sicuro), chiaramente delimitato e contiguo ad una via d'esodo, a tal scopo esclusivamente destinato e facilmente raggiungibile dai soccorritori.
 + È possibile effettuare _esodo orizzontale progressivo_ verso _spazio_ _a cielo libero_ con caratteristiche pari a quelle del _luogo sicuro_~(@ch_esodo_luogo_sicuro), chiaramente delimitato e contiguo ad una via d'esodo, a tal scopo esclusivamente destinato e facilmente raggiungibile dai soccorritori.
@@ -1492,7 +1495,7 @@ In nessun caso δ#sub[m] può superare la massima variazione ammessa pari al #qt
     )[I valori delle larghezze unitarie sono espressi in mm/persona ed assicurano una durata dell'attesa in coda, per gli occupanti che impiegano la specifica via d'esodo, non superiore a~Δt#sub[coda].],
   ),
   caption: [Larghezze unitarie per vie d'esodo orizzontali da attività all'aperto],
-) <ref_s04_reftable38>
+) <tab_s04_eliminazione_o_superamento_barriere_architettoniche_l_esodo_all_1>
 
 
 #figure(
@@ -1529,14 +1532,25 @@ In nessun caso δ#sub[m] può superare la massima variazione ammessa pari al #qt
       th[>~9],
     ),
     [A1, A2], [2,20], [2,10], [1,95], [1,85], [1,75], [1,70], [1,60], [1,55], [1,50], [1,40], [#qty("600", "s")],
-    [B1, B2, C1, E1, E2], [2,85], [2,65], [2,45], [2,30], [2,15], [2,05], [1,95], [1,85], [1,75], [1,65], [#qty("460", "s")],
+    [B1, B2, C1, E1, E2],
+    [2,85],
+    [2,65],
+    [2,45],
+    [2,30],
+    [2,15],
+    [2,05],
+    [1,95],
+    [1,85],
+    [1,75],
+    [1,65],
+    [#qty("460", "s")],
     [Altri casi], [4,40], [4,05], [3,75], [3,50], [3,30], [3,10], [2,95], [2,75], [2,65], [2,50], [#qty("300", "s")],
     table.cell(
       colspan: 12,
-    )[I valori delle larghezze unitarie sono espressi in mm/persona ed assicurano una durata dell'attesa in coda, per gli occupanti che impiegano la specifica via d'esodo, non superiore a~Δt#sub[coda]. \ I valori delle larghezze unitarie devono essere incrementati per le _scale_ secondo le indicazioni di @ref_s04_reftable29, oppure per le _rampe_ secondo le indicazioni di @ref_s04_reftable30.],
+    )[I valori delle larghezze unitarie sono espressi in mm/persona ed assicurano una durata dell'attesa in coda, per gli occupanti che impiegano la specifica via d'esodo, non superiore a~Δt#sub[coda]. \ I valori delle larghezze unitarie devono essere incrementati per le _scale_ secondo le indicazioni di @tab_s04_calcolo_caso_esodo_fasi_2, oppure per le _rampe_ secondo le indicazioni di @tab_s04_calcolo_caso_esodo_fasi_3.],
   ),
   caption: [Larghezze unitarie per vie d'esodo verticali da attività all'aperto],
-) <ref_s04_reftable39>
+) <tab_s04_eliminazione_o_superamento_barriere_architettoniche_l_esodo_all_2>
 
 === Riferimenti <ch_esodo_riferimenti>
 

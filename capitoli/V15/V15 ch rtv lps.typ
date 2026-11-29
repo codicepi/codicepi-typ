@@ -1,8 +1,8 @@
 #import "../../codicepi-template.typ": nota, qty, tf, th
 
-== Attività di intrattenimento e di spettacolo \ a carattere pubblico <ch_rtv_lps>
+== Attività di intrattenimento e di spettacolo \ a carattere pubblico
 
-=== Campo di applicazione <ch_locali_di_pubblico_spettacolo_campo_di_applicazione>
+=== Campo di applicazione
 
 + La presente regola tecnica verticale reca disposizioni di prevenzione incendi riguardanti le attività di intrattenimento e di spettacolo in genere, a carattere pubblico, svolte al chiuso o all'aperto, anche a carattere temporaneo.
 + Sono esclusi dal campo di applicazione della regola tecnica:
@@ -13,7 +13,7 @@
 
 + attrazioni di spettacolo viaggiante di cui alla legge 18 marzo 1968 n.~337, per cui si applica la normativa vigente.
 
-=== Definizioni <ch_locali_di_pubblico_spettacolo_definizioni>
+=== Definizioni
 
 + Attività di intrattenimento e di spettacolo: attività destinate a intrattenimenti e attrazioni a carattere pubblico soggette alla disciplina del regio decreto~18~giugno~1931 n.~773.
 
@@ -32,7 +32,7 @@
 
 + Deposito di servizio alla scena: locale destinato agli scenari e le attrezzature per lo spettacolo in programmazione.
 
-=== Classificazioni <ch_locali_di_pubblico_spettacolo_classificazioni>
+=== Classificazioni
 
 + Ai fini della presente regola tecnica, le attività sono classificate come segue:
   + in relazione al _numero di_ _occupanti_ n:
@@ -57,7 +57,7 @@
 
   #strong[HD]: tutti gli altri casi non rientranti nella classificazione precedente.
 
-#nota[Si evidenzia che @ref_v15_reftable1 può essere utilizzata per le limitazioni delle quote dei piani accessibili al pubblico. \ Per ambiti con più piani (es.~tribune, gradinate,~...), si considera la quota più sfavorevole dei piani accessibili al pubblico.]
+#nota[Si evidenzia che @tab_v15_compartimentazione_1 può essere utilizzata per le limitazioni delle quote dei piani accessibili al pubblico. \ Per ambiti con più piani (es.~tribune, gradinate,~...), si considera la quota più sfavorevole dei piani accessibili al pubblico.]
 
 + Le aree dell'attività sono classificate come segue:
 
@@ -90,7 +90,7 @@
 + Sono considerate aree a rischio specifico (capitolo~V.1) almeno le seguenti aree: TK1, TM2 e TM3.
 + È ammessa la classificazione in relazione al numero degli occupanti della singola sala dell'attività, quando le sale ed i relativi ambiti (es.~foyer, connettivi,~...) siano funzionalmente indipendenti, compartimentati ed abbiano sistemi d'esodo indipendenti.
 
-=== Valutazione del rischio di incendio <ch_locali_di_pubblico_spettacolo_valutazione_del_rischio_di_incendio>
+=== Valutazione del rischio di incendio
 
 + La progettazione della sicurezza antincendio deve essere effettuata applicando la metodologia di cui al capitolo~G.2.
 
@@ -100,13 +100,13 @@
 + L'impiego di articoli pirotecnici, fiamme libere, sostanze o miscele pericolose, armi scenografiche deve essere oggetto di specifica valutazione del rischio ed autorizzato secondo le procedure di legge.
 + Gli allestimenti e gli impianti temporanei, privi di normativa di riferimento, devono essere oggetto di specifica valutazione del rischio.
 
-=== Strategia antincendio <ch_locali_di_pubblico_spettacolo_strategia_antincendio>
+=== Strategia antincendio
 
 + Devono essere applicate tutte le misure antincendio della regola tecnica orizzontale, attribuendo i livelli di prestazione secondo i criteri in esse definiti, fermo restando quanto indicato al successivo comma~3.
 + Devono essere applicate le prescrizioni del capitolo~V.1 in merito alle aree a rischio specifico e le prescrizioni delle altre regole tecniche verticali, ove pertinenti.
 + Nei paragrafi che seguono sono riportate le indicazioni complementari o sostitutive delle soluzioni conformi previste dai corrispondenti livelli di prestazione della RTO.
 
-==== Reazione al fuoco <ch_locali_di_pubblico_spettacolo_reazione_al_fuoco>
+==== Reazione al fuoco
 
 + Nelle vie d'esodo verticali, nei passaggi di comunicazione delle vie d'esodo orizzontali (es.~corridoi, atri, spazi calmi, filtri, ...) devono essere impiegati materiali appartenenti almeno al gruppo GM2 di reazione al fuoco (capitolo~S.1).
 + Nelle sale delle aree TO1:
@@ -121,9 +121,9 @@
 
 #nota[Come specificato nel capitolo~S.2, le _strutture vulnerabili in_ _condizioni d'incendio_ sono ad esempio: tensostrutture, tunnel mobili, strutture a tenda,~...]
 
-==== Resistenza al fuoco <ch_locali_di_pubblico_spettacolo_resistenza_al_fuoco>
+==== Resistenza al fuoco
 
-+ La classe di resistenza al fuoco dei compartimenti (capitolo~S.2) non può essere inferiore a quanto previsto in @ref_v15_reftable0.
++ La classe di resistenza al fuoco dei compartimenti (capitolo~S.2) non può essere inferiore a quanto previsto in @tab_v15_resistenza_fuoco.
 + Le indicazioni del precedente comma~1 non si applicano alle _strutture vulnerabili in_ _condizioni d'incendio_ con carico di incendio specifico di progetto~qf,d~≤~#qty("200", "MJ/m^2").
 
 #nota[Come previsto al capitolo~S.2, anche per le strutture vulnerabili in condizioni d'incendio non separate dalle opere da costruzione, il valore del carico d'incendio specifico~qf può essere riferito all'effettiva distribuzione dello stesso.]
@@ -144,12 +144,12 @@
     )[[1] Per le attività che occupano un unico piano a quota compresa fra #qty("-1", "m") e +#qty("1", "m"), in opere da costruzione destinate esclusivamente a tali attività e compartimentate rispetto ad altre opere da costruzione, senza comunicazioni, si applica la classe minima di resistenza al fuoco indicata nel capitolo~S.2.],
   ),
   caption: [Classe di resistenza al fuoco],
-) <ref_v15_reftable0>
+) <tab_v15_resistenza_fuoco>
 
-==== Compartimentazione <ch_locali_di_pubblico_spettacolo_compartimentazione>
+==== Compartimentazione
 
-+ Le aree TO1, TA1 devono rispettare le quote di piano, le limitazioni e le misure antincendio di @ref_v15_reftable1.
-+ Le aree dell'attività devono avere le caratteristiche di compartimentazione (capitolo~S.3) previste in @ref_v15_reftable2.
++ Le aree TO1, TA1 devono rispettare le quote di piano, le limitazioni e le misure antincendio di @tab_v15_compartimentazione_1.
++ Le aree dell'attività devono avere le caratteristiche di compartimentazione (capitolo~S.3) previste in @tab_v15_compartimentazione_2.
 + Per ciascuna sala:
   + non si applicano i limiti della massima superficie lorda dei compartimenti del capitolo~S.3;
   + è ammessa la compartimentazione multipiano del capitolo~S.3 indipendentemente dalle quote dei piani accessibili al pubblico.
@@ -185,7 +185,7 @@
     )[[1] Nel caso di un solo piano interrato è ammesso che h arrivi fino a #qty("-7,5", "m"). \\ [2] Per le singole sale di superficie~≤~#qty("600", "m^2") è ammesso il livello di prestazione~II con aperture di smaltimento di tipo SEb o SEc. \\ [3] Nel limite massimo di due piani interrati.],
   ),
   caption: [Quote di piano, limitazioni e misure antincendio delle aree TO1 e TA1],
-) <ref_v15_reftable1>
+) <tab_v15_compartimentazione_1>
 
 
 #figure(
@@ -207,9 +207,9 @@
     )[[1] Nessun requisito per il boccascena. \\ [2] Nessun requisito per i locali guardaroba permanentemente presidiati. \\ [3] Di tipo a prova di fumo se ubicati a quota~\<~#qty("-1", "m").],
   ),
   caption: [Compartimentazione],
-) <ref_v15_reftable2>
+) <tab_v15_compartimentazione_2>
 
-==== Esodo <ch_locali_di_pubblico_spettacolo_esodo>
+==== Esodo
 
 + Il sistema d'esodo delle aree TO1 e TO2:
   + non può prevedere tornelli;
@@ -218,16 +218,16 @@
 
 #nota[L'affollamento complessivo è calcolato con riferimento alle densità di affollamento ed ai criteri del capitolo~S.4 per ciascun ambito oppure impiegando soluzioni alternative o in deroga.]
 
-==== Gestione della sicurezza antincendio <ch_locali_di_pubblico_spettacolo_gestione_della_sicurezza_antincendio>
+==== Gestione della sicurezza antincendio
 
 + La GSA in esercizio deve prevedere la _verifica_ delle condizioni di sicurezza prima dell'apertura al pubblico dell'attività e la successiva _sorveglianza_ _durante l'esercizio_, con particolare riguardo ai locali e alle vie d'esodo, ai sistemi di protezione attiva ed agli impianti rilevanti ai fini della sicurezza antincendio.
 + Nelle attività di tipo OC+HC, OC+HD o OD il centro di gestione delle emergenze deve essere ubicato in apposito locale ad uso esclusivo (capitolo~S.5).
 
-==== Controllo dell'incendio <ch_locali_di_pubblico_spettacolo_controllo_dellincendio>
+==== Controllo dell'incendio
 
-+ Le attività devono essere dotate di misure di controllo dell'incendio (capitolo~S.6) conformi ai livelli di prestazione previsti in @ref_v15_reftable3.
-+ Ai fini della eventuale applicazione della norma UNI~10779, nella progettazione delle reti di idranti, devono essere adottati i parametri minimi riportati in @ref_v15_reftable4.
-+ Per la progettazione dell'eventuale impianto automatico di controllo o estinzione dell'incendio di tipo sprinkler, secondo la norma UNI EN~12845, devono essere adottati i parametri riportati in @ref_v15_reftable5.
++ Le attività devono essere dotate di misure di controllo dell'incendio (capitolo~S.6) conformi ai livelli di prestazione previsti in @tab_v15_controllo_incendio_1.
++ Ai fini della eventuale applicazione della norma UNI~10779, nella progettazione delle reti di idranti, devono essere adottati i parametri minimi riportati in @tab_v15_controllo_incendio_2.
++ Per la progettazione dell'eventuale impianto automatico di controllo o estinzione dell'incendio di tipo sprinkler, secondo la norma UNI EN~12845, devono essere adottati i parametri riportati in @tab_v15_controllo_incendio_3.
 
 
 #figure(
@@ -249,7 +249,7 @@
     )[[1] Livello di prestazione~III per i compartimenti delle attività con carico d'incendio specifico qf~\>~#qty("600", "MJ/m^2"). \\ [2] Livello di prestazione riferito alle _attività soggette_. \\ [3] Livello di prestazione~IV con carico d'incendio specifico qf~\>~#qty("900", "MJ/m^2"), oppure con carico d'incendio specifico qf~\>~#qty("600", "MJ/m^2") se ubicate in opere da costruzione con presenza di altre attività (fabbricato o edificio di tipo misto).],
   ),
   caption: [Livelli di prestazione per controllo dell'incendio],
-) <ref_v15_reftable3>
+) <tab_v15_controllo_incendio_1>
 
 
 #figure(
@@ -273,7 +273,7 @@
     [OD], [Qualsiasi], [Sì],
   ),
   caption: [Parametri progettuali per la rete idranti secondo UNI 10779 e caratteristiche minime dell'alimentazione idrica secondo UNI EN 12845],
-) <ref_v15_reftable4>
+) <tab_v15_controllo_incendio_2>
 
 
 #figure(
@@ -288,15 +288,15 @@
     )[[1] Se presenti aree TK1 di superficie \>~#qty("150", "m^2"), si indica l'alimentazione idrica di tipo singolo superiore],
   ),
   caption: [Parametri progettuali per gli impianti sprinkler e caratteristiche minime dell'alimentazione idrica secondo UNI EN 12845],
-) <ref_v15_reftable5>
+) <tab_v15_controllo_incendio_3>
 
-==== Rivelazione ed allarme <ch_locali_di_pubblico_spettacolo_rivelazione_ed_allarme>
+==== Rivelazione ed allarme
 
-+ Le attività devono essere dotate di misure di rivelazione ed allarme (capitolo~S.7) secondo i livelli di prestazione di cui a @ref_v15_reftable6.
++ Le attività devono essere dotate di misure di rivelazione ed allarme (capitolo~S.7) secondo i livelli di prestazione di cui a @tab_v15_rivelazione_allarme_1.
 
 #nota[Ad esempio, sono ammesse soluzioni alternative alla funzione A degli IRAI (impianti di rivelazione e allarme automatici dell'incendio) nelle sale con impieghi di effetti scenici che possano comportare falsi allarmi, ad esempio: discoteche, teatri, complessi multifunzionali,~...]
 
-+ Deve essere previsto il sistema EVAC per le aree dell'attività riportate in @ref_v15_reftable7.
++ Deve essere previsto il sistema EVAC per le aree dell'attività riportate in @tab_v15_rivelazione_allarme_2.
 
 
 #figure(
@@ -312,7 +312,7 @@
     )[[1] Attività non soggette, costituite da un'unica sala che si sviluppa al solo piano di riferimento, con uscite dirette su luogo sicuro, prive di aree TA1, TA3, TK1, TK2, TM1, TM2, TM3, TT1 o TT2.],
   ),
   caption: [Livelli di prestazione per rivelazione ed allarme],
-) <ref_v15_reftable6>
+) <tab_v15_rivelazione_allarme_1>
 
 
 #figure(
@@ -328,11 +328,11 @@
     )[[1] Per attività con densità d'affollamento~≤~0,7~pp/m2, costituite da un'unica sala che si sviluppa al solo piano di riferimento, con uscite dirette su luogo sicuro, prive di aree TA1, TA3, TK1, TK2, TM1, TM2, TM3, TT1 o TT2 è possibile omettere il sistema EVAC. \\ [2] Nelle attività con aree accessibili al pubblico esclusivamente all'aperto è possibile omettere i requisiti di resistenza al fuoco dei componenti del sistema EVAC.],
   ),
   caption: [Aree di installazione del sistema EVAC],
-) <ref_v15_reftable7>
+) <tab_v15_rivelazione_allarme_2>
 
-==== Controllo di fumi e calore <ch_locali_di_pubblico_spettacolo_controllo_di_fumi_e_calore>
+==== Controllo di fumi e calore
 
-+ Le aree TO1 delle attività devono essere dotate di misure di controllo fumi e calore (capitolo~S.8) secondo i livelli di prestazione di @ref_v15_reftable8.
++ Le aree TO1 delle attività devono essere dotate di misure di controllo fumi e calore (capitolo~S.8) secondo i livelli di prestazione di @tab_v15_controllo_fumi_calore.
 + Le indicazioni del precedente comma~1 non si applicano alle attività svolte in _strutture vulnerabili in_ _condizioni d'incendio_.
 + Nelle aree TK2 deve essere installato un sistema di evacuazione di fumi e calore (SEFC), proteggendo le aree limitrofe (es.~platea, servizi, foyer,~...) tramite _compartimenti a soffitto_ appositamente dimensionati, ad esempio secondo le norme~UNI~9494.
 
@@ -349,14 +349,14 @@
     )[[1] Per i teatri con scena integrata è richiesto il livello di prestazione~III. \\ [2] Per le singole sale di superficie~≤~#qty("600", "m^2") è ammesso il livello di prestazione~II con aperture di smaltimento di tipo SEb o SEc.],
   ),
   caption: [Livelli di prestazione per il controllo fumi e calore],
-) <ref_v15_reftable8>
+) <tab_v15_controllo_fumi_calore>
 
-==== Sicurezza impianti tecnologici <ch_locali_di_pubblico_spettacolo_sicurezza_impianti_tecnologici>
+==== Sicurezza impianti tecnologici
 
 + I gas refrigeranti degli impianti centralizzati di climatizzazione e condizionamento (capitolo~S.10), inseriti in aree TO1 e TA1, devono essere classificati A1 o A2L secondo ISO 817.
 + Gli impianti di produzione calore alimentati a combustibili solidi, liquidi o gassosi di potenza~≤~#qty("35", "kW") devono essere ubicati all'esterno delle attività oppure in compartimenti di classe di resistenza al fuoco~≥~30.
 + Gli _impianti temporanei_ non devono costituire causa di inciampo negli ambiti aperti al pubblico. Devono essere realizzati tenendo conto delle prevedibili sollecitazioni ambientali, con particolare riferimento al rischio di danneggiamento meccanico. Prima del loro utilizzo, devono essere sottoposti a verifica secondo le norme tecniche di riferimento.
 
-==== Altre indicazioni <ch_locali_di_pubblico_spettacolo_altre_indicazioni>
+==== Altre indicazioni
 
 + È vietato l'impiego di apparecchi riscaldanti con resistenza elettrica in vista.

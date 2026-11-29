@@ -1,14 +1,14 @@
 #import "../../codicepi-template.typ": nota, qf, qty, tf, th
 
-== Uffici <ch_rtv_uffici>
+== Uffici
 
-=== Campo di applicazione <ch_uffici_campo_di_applicazione>
+=== Campo di applicazione
 
 + La presente regola tecnica verticale reca disposizioni di prevenzione incendi riguardanti attività di ufficio con oltre 300~occupanti.
 
 #nota[Include le aree destinate ad attività non strettamente riconducibili all'ufficio stesso, ma in ogni caso funzionali e compatibili con tale destinazione d'uso quali ad esempio: pubblici esercizi per la somministrazione di alimenti e bevande, agenzie di servizi, aree commerciali di modeste superfici con quantitativi di materiali combustibili non significativi, ...]
 
-=== Classificazioni <ch_uffici_classificazioni>
+=== Classificazioni
 
 + Ai fini della presente regola tecnica, gli uffici sono classificati come segue:
   + in relazione al numero degli _occupanti_ n:
@@ -45,25 +45,25 @@
 
 + Sono considerate aree a rischio specifico (@ch_aree_a_rischio_specifico) almeno le seguenti aree: aree~TK.
 
-=== Valutazione del rischio di incendio <ch_uffici_valutazione_del_rischio_di_incendio>
+=== Valutazione del rischio di incendio
 
 + La progettazione della sicurezza antincendio deve essere effettuata attuando la metodologia di cui a @ch_progettazione.
 + I profili di rischio sono determinati secondo la metodologia di cui a @ch_profili_di_rischio.
 
-=== Strategia antincendio <ch_uffici_strategia_antincendio>
+=== Strategia antincendio
 
 + Devono essere applicate tutte le misure antincendio della _regola tecnica orizzontale_ attribuendo i livelli di prestazione secondo i criteri in esse definiti, fermo restando quanto indicato al successivo comma~3.
 + Devono essere applicate le prescrizioni di @ch_aree_a_rischio_specifico in merito alle aree a rischio specifico e le prescrizioni delle altre _regole tecniche verticali_, ove pertinenti.
 + Nei paragrafi che seguono sono riportate indicazioni complementari o sostitutive delle _soluzioni conformi_ previste dai corrispondenti livelli di prestazione della~RTO.
 
-==== Reazione al fuoco <ch_uffici_reazione_al_fuoco>
+==== Reazione al fuoco
 
 + Nelle vie d'esodo verticali, _percorsi d'esodo_ (es.~corridoi, atri, filtri,~...) e _spazi calmi_ devono essere impiegati materiali appartenenti almeno al gruppo~GM2 di reazione al fuoco (@ch_reazione_al_fuoco).
 + Negli ambienti del comma~1 è ammesso l'impiego di materiali appartenenti al gruppo~GM3 di reazione al fuoco (@ch_reazione_al_fuoco) con l'incremento di un livello di prestazione delle misure richieste per il controllo dell'incendio (@ch_controllo_incendio) e per la rivelazione ed allarme (@ch_irai).
 
-==== Resistenza al fuoco <ch_uffici_resistenza_al_fuoco>
+==== Resistenza al fuoco
 
-+ La classe di resistenza al fuoco dei compartimenti (@ch_resistenza_al_fuoco) non può essere inferiore a quanto previsto in @ref_v04_reftable0.
++ La classe di resistenza al fuoco dei compartimenti (@ch_resistenza_al_fuoco) non può essere inferiore a quanto previsto in @tab_v04_resistenza_fuoco.
 + Qualora l'attività occupi un unico piano a quota ≥~#qty("-1", "m") e \<~#qty("1", "m"), in opera da costruzione destinata esclusivamente a tale attività e compartimentata rispetto ad altre opere da costruzione, e tutte le aree~TA e TO dispongano di vie d'esodo che non attraversino altre aree è ammessa la classe~15 di resistenza al fuoco (@ch_resistenza_al_fuoco).
 
 
@@ -79,13 +79,13 @@
     [Interrati], table.cell(colspan: 4)[60], [90],
   ),
   caption: [Classe di resistenza la fuoco],
-) <ref_v04_reftable0>
+) <tab_v04_resistenza_fuoco>
 
-==== Compartimentazione <ch_uffici_compartimentazione>
+==== Compartimentazione
 
 + Le aree di tipo~TA, TO devono essere ubicate a quota di piano ≥~#qty("-5", "m").
 + Le aree di tipo~TA e TO con controllo dell'incendio (@ch_controllo_incendio) di livello di prestazione~IV e con vie di esodo verticali protette possono essere ubicate a quote ≥~#qty("-10", "m").
-+ Le aree dell'attività devono avere le caratteristiche di compartimentazione (@ch_compartimentazione) previste in @ref_v04_reftable1.
++ Le aree dell'attività devono avere le caratteristiche di compartimentazione (@ch_compartimentazione) previste in @tab_v04_compartimentazione.
 + Gli uffici afferenti a responsabili dell'attività diversi possono essere ubicati all'interno dello stesso compartimento, avere comunicazioni dirette (@ch_compartimentazione) e sistema d'esodo comune.
 
 
@@ -108,17 +108,17 @@
     )[[1] Di tipo protetto, se ubicate a quota ≥~#qty("-5", "m"); in caso l'area TK sia ubicata a quota \<~#qty("-5", "m"), il resto dell'attività deve essere a prova di fumo proveniente dall'area TK.],
   ),
   caption: [Compartimentazione],
-) <ref_v04_reftable1>
+) <tab_v04_compartimentazione>
 
-==== Gestione della sicurezza antincendio <ch_uffici_gestione_della_sicurezza_antincendio>
+==== Gestione della sicurezza antincendio
 
 + Per gli uffici non aperti al pubblico afferenti a responsabili dell'attività diversi, con sistema di esodo comune, deve essere previsto l'incremento di un livello di prestazione della misura gestionale della sicurezza antincendio (@ch_gestione_sicurezza).
 
-==== Controllo dell'incendio <ch_uffici_controllo_dellincendio>
+==== Controllo dell'incendio
 
-+ Le aree dell'attività devono essere dotate di misure di controllo dell'incendio (@ch_controllo_incendio) secondo i livelli di prestazione previsti in @ref_v04_reftable2.
-+ Ai fini della eventuale applicazione della norma UNI~10779, devono essere adottati i parametri riportati in @ref_v04_reftable3.
-+ Per la progettazione dell'eventuale impianto automatico di controllo o estinzione dell'incendio di tipo sprinkler secondo norma UNI EN~12845 devono essere adottati i parametri riportati in @ref_v04_reftable4.
++ Le aree dell'attività devono essere dotate di misure di controllo dell'incendio (@ch_controllo_incendio) secondo i livelli di prestazione previsti in @tab_v04_controllo_incendio_1.
++ Ai fini della eventuale applicazione della norma UNI~10779, devono essere adottati i parametri riportati in @tab_v04_controllo_incendio_2.
++ Per la progettazione dell'eventuale impianto automatico di controllo o estinzione dell'incendio di tipo sprinkler secondo norma UNI EN~12845 devono essere adottati i parametri riportati in @tab_v04_controllo_incendio_3.
 
 
 #figure(
@@ -137,7 +137,7 @@
     )[[1] Livello di prestazione~IV qualora ubicati a quota \<~#qty("-10", "m") o di superficie~\>~#qty("50", "m^2").],
   ),
   caption: [Livelli di prestazione per controllo dell'incendio],
-) <ref_v04_reftable2>
+) <tab_v04_controllo_incendio_1>
 
 
 #figure(
@@ -153,7 +153,7 @@
     )[[1] Non richiesta per attività classificate HA. \\ [2] Per le eventuali aree TK presenti nella attività classificate HA, è richiesto almeno il livello di pericolosità 1. \\ [3] È consentita alimentazione promiscua secondo UNI 10779.],
   ),
   caption: [Parametri progettuali per rete idranti secondo UNI 10779 e caratteristiche minime alimentazione idrica UNI~EN 12845],
-) <ref_v04_reftable3>
+) <tab_v04_controllo_incendio_2>
 
 
 #figure(
@@ -167,11 +167,11 @@
     )[[1] Per le eventuali aree TK inserite in attività OA, OB, alimentazione idrica di tipo singolo.],
   ),
   caption: [Parametri progettuali impianto sprinkler e caratteristiche minime alimentazione idrica secondo UNI EN 12845],
-) <ref_v04_reftable4>
+) <tab_v04_controllo_incendio_3>
 
-==== Rivelazione ed allarme <ch_uffici_rivelazione_ed_allarme>
+==== Rivelazione ed allarme
 
-+ L'attività deve essere dotata di misure di rivelazione ed allarme (@ch_irai) secondo i livelli di prestazione di cui a @ref_v04_reftable5.
++ L'attività deve essere dotata di misure di rivelazione ed allarme (@ch_irai) secondo i livelli di prestazione di cui a @tab_v04_rivelazione_allarme.
 + Per il livello di prestazione~IV deve essere previsto il sistema EVAC esteso almeno alle aree TA e TO.
 
 
@@ -191,8 +191,8 @@
     )[[1] Se presenti, le aree TM, TK, TT devono essere sorvegliate da rilevazione automatica d'incendio (funzione~A, @ch_irai). \\ [2] Incremento di un livello di prestazione per attività aperte al pubblico.],
   ),
   caption: [Livelli di prestazione per rivelazione ed allarme],
-) <ref_v04_reftable5>
+) <tab_v04_rivelazione_allarme>
 
-==== Sicurezza degli impianti tecnologici e di servizio <ch_uffici_sicurezza_degli_impianti_tecnologici_e_di_servizio>
+==== Sicurezza degli impianti tecnologici e di servizio
 
 + I gas refrigeranti negli impianti di climatizzazione e condizionamento (@ch_sicurezza_impianti) inseriti in aree TA o TO devono essere classificati A1 o A2L secondo ISO~817.

@@ -1,11 +1,11 @@
 #import "../../codicepi-template.typ": (
-  Rambiente, Rbeni, Rvita, nota, qf, qty, ta-criteri-attribuzione, ta-livelli-prestazione, ta-soluzioni-alternative, tf,
-  th,
+  Rambiente, Rbeni, Rvita, nota, qf, qty, tab-criteri-attribuzione, tab-livelli-prestazione, tab-soluzioni-alternative,
+  tf, th,
 )
 
 == Controllo dell'incendio <ch_controllo_incendio>
 
-=== Premessa <ch_controllo_dellincendio_premessa>
+=== Premessa
 
 + La presente misura antincendio ha come scopo l'individuazione dei presidi antincendio da installare nell'attività per:
   + la protezione nei confronti di un _principio di incendio_;
@@ -13,12 +13,12 @@
   + la protezione mediante completa _estinzione_ di un incendio.
 + I presidi antincendio considerati sono gli estintori d'incendio ed i seguenti sistemi di protezione attiva contro l'incendio, di seguito denominati _impianti_: la rete di idranti, gli impianti manuali o automatici di inibizione controllo o di estinzione, ad acqua e ad altri agenti estinguenti.
 
-=== Livelli di prestazione <ch_controllo_dellincendio_livelli_di_prestazione>
+=== Livelli di prestazione
 
-+ @ref_s06_reftable0 riporta i livelli di prestazione attribuibili agli _ambiti_ dell'attività per la presente misura antincendio.
++ @tab_s06_livelli_prestazione riporta i livelli di prestazione attribuibili agli _ambiti_ dell'attività per la presente misura antincendio.
 
 
-#ta-livelli-prestazione(
+#tab-livelli-prestazione(
   [I],
   [Nessun requisito],
   [II],
@@ -30,14 +30,14 @@
   [V],
   [Inibizione, controllo o estinzione dell'incendio con sistemi automatici estesi a tutta l'attività],
   caption: [Livelli di prestazione],
-) <ref_s06_reftable0>
+) <tab_s06_livelli_prestazione>
 
-=== Criteri di attribuzione dei livelli di prestazione <ch_controllo_dellincendio_criteri_di_attribuzione_dei_livelli_di_prestazione>
+=== Criteri di attribuzione dei livelli di prestazione
 
-+ @ref_s06_reftable1 riporta i criteri _generalmente accettati_ per l'attribuzione dei singoli livelli di prestazione.
++ @tab_s06_criteri_attribuzione_livelli_prestazione riporta i criteri _generalmente accettati_ per l'attribuzione dei singoli livelli di prestazione.
 
 
-#ta-criteri-attribuzione(
+#tab-criteri-attribuzione(
   [I],
   [Non ammesso nelle attività soggette],
   [II],
@@ -51,9 +51,9 @@
   [V],
   [Su specifica richiesta del committente, previsti da capitolati tecnici di progetto, richiesti dalla autorità competente per costruzioni destinate ad attività di particolare importanza, previsti da regola tecnica verticale.],
   caption: [Criteri di attribuzione dei livelli di prestazione],
-) <ref_s06_reftable1>
+) <tab_s06_criteri_attribuzione_livelli_prestazione>
 
-=== Soluzioni progettuali <ch_controllo_dellincendio_soluzioni_progettuali>
+=== Soluzioni progettuali
 
 #nota[Il livello di prestazione~I della presente misura antincendio non richiede l'applicazione di soluzioni progettuali.]
 
@@ -62,45 +62,45 @@
   + si dimensiona la protezione dell'intera attività o di suoi ambiti con uno o più approcci di cui a @ch_controllo_dellincendio_estintori_dincendio, @ch_controllo_dellincendio_estintori_dincendio_carrellati, @ch_controllo_dellincendio_reti_di_idranti e~@ch_controllo_dellincendio_sistemi_automatici_di_inibizione_controllo_o_estinzione_dellincendio.
 + Devono essere rispettate le indicazioni di @ch_controllo_dellincendio_indicazioni_complementari ed~@ch_controllo_dellincendio_segnaletica in merito alle indicazioni complementari ed alla segnaletica.
 
-==== Soluzioni conformi per il livello di prestazione II <ch_controllo_dellincendio_soluzioni_conformi_per_il_livello_di_prestazione_ii>
+==== Soluzioni conformi per il livello di prestazione II
 
 + Devono essere installati estintori d'incendio a protezione dell'_intera attività_, secondo le indicazioni di @ch_controllo_dellincendio_estintori_dincendio ed, eventualmente, @ch_controllo_dellincendio_estintori_dincendio_carrellati.
 
-==== Soluzioni conformi per il livello di prestazione III <ch_controllo_dellincendio_soluzioni_conformi_per_il_livello_di_prestazione_iii>
+==== Soluzioni conformi per il livello di prestazione III
 
 + Devono essere rispettate le prescrizioni del livello di prestazione~II.
 + Deve essere installata una _rete idranti_ (RI) a protezione dell'_intera attività_ o di _singoli compartimenti_ in relazione alle risultanze della valutazione del rischio, secondo le indicazioni di @ch_controllo_dellincendio_reti_di_idranti.
 
-==== Soluzioni conformi per il livello di prestazione IV <ch_controllo_dellincendio_soluzioni_conformi_per_il_livello_di_prestazione_iv>
+==== Soluzioni conformi per il livello di prestazione IV
 
 + Devono essere rispettate le prescrizioni del livello di prestazione~III.
 + Deve essere previsto un sistema automatico di inibizione, controllo o estinzione dell'incendio a protezione di _ambiti dell'attività_ in relazione alle risultanze della valutazione del rischio, secondo le indicazioni di @ch_controllo_dellincendio_sistemi_automatici_di_inibizione_controllo_o_estinzione_dellincendio per sistemi sprinkler o altre tipologie impiantistiche.
 
-==== Soluzioni conformi per il livello di prestazione V <ch_controllo_dellincendio_soluzioni_conformi_per_il_livello_di_prestazione_v>
+==== Soluzioni conformi per il livello di prestazione V
 
 + Devono essere rispettate le prescrizioni del livello di prestazione~IV.
 + Il sistema automatico di inibizione, controllo o estinzione dell'incendio deve essere esteso a protezione dell'_intera attività_.
 
-==== Soluzioni alternative <ch_controllo_dellincendio_soluzioni_alternative>
+==== Soluzioni alternative
 
 + Sono ammesse _soluzioni alternative_ per tutti i livelli di prestazione.
 + Al fine di dimostrare il raggiungimento del _livello di prestazione_, il progettista deve impiegare uno dei metodi di @ch_progettazione_metodi.
-+ In @ref_s06_reftable2 sono riportate alcune modalità _generalmente accettate_ per la progettazione di soluzioni alternative. Il progettista può comunque impiegare modalità diverse da quelle elencate.
++ In @tab_s06_soluzioni_alternative sono riportate alcune modalità _generalmente accettate_ per la progettazione di soluzioni alternative. Il progettista può comunque impiegare modalità diverse da quelle elencate.
 
 
-#ta-soluzioni-alternative(
+#tab-soluzioni-alternative(
   [Reti di idranti (@ch_controllo_dellincendio_reti_di_idranti)],
   [Si descriva come gli incendi, specifici dell'ambito considerato, possano essere controllati manualmente, impiegando altre soluzioni impiantistiche o altre procedure operative.],
 
   [Sistemi automatici di inibizione, controllo o estinzione dell'incendio (@ch_controllo_dellincendio_sistemi_automatici_di_inibizione_controllo_o_estinzione_dellincendio)],
   [Si descriva come gli incendi, specifici dell'ambito considerato, possano essere inibiti, controllati o estinti automaticamente, impiegando altre soluzioni impiantistiche o altre procedure operative. \\ Ad esempio, qualora si abbia una configurazione non prevista dalla norma UNI EN~12845, il progettista può ricorrere alla NFPA~13.],
   caption: [Modalità progettuali per soluzioni alternative],
-) <ref_s06_reftable2>
+) <tab_s06_soluzioni_alternative>
 
 === Classificazione dei fuochi e degli agenti estinguenti <ch_controllo_dellincendio_classificazione_dei_fuochi_e_degli_agenti_estinguenti>
 
-+ Ai fini della selezione degli agenti estinguenti, i fuochi sono classificati come indicato in @ref_s06_reftable3. Questa classificazione è definita secondo la natura del combustibile e non prevede una classe particolare per gli incendi in presenza di un rischio dovuto all'elettricità.
-+ @ref_s06_reftable3 riporta anche alcuni estinguenti idonei per ciascuna classe di incendio.
++ Ai fini della selezione degli agenti estinguenti, i fuochi sono classificati come indicato in @tab_classificazione_fuochi_agenti_estinguenti. Questa classificazione è definita secondo la natura del combustibile e non prevede una classe particolare per gli incendi in presenza di un rischio dovuto all'elettricità.
++ @tab_classificazione_fuochi_agenti_estinguenti riporta anche alcuni estinguenti idonei per ciascuna classe di incendio.
 + Le classi di fuoco estinguibili dai dispositivi sono sempre indicate con appropriati _pittogrammi_ definiti dalla regola dell'arte.
 + Nel caso di fuochi coinvolgenti impianti o apparecchiature elettriche sotto tensione, la scelta di estinguenti o mezzi di lotta contro l'incendio, deve essere effettuata a seguito di valutazione del rischio di elettrocuzione cui potrebbe essere sottoposto l'utilizzatore durante le operazioni di estinzione. La possibilità di utilizzare mezzi manuali di lotta all'incendio sulle apparecchiature elettriche sotto tensione, compresi i limiti di impiego, devono essere chiaramente indicati sulla etichettatura del mezzo manuale individuato.
 
@@ -131,11 +131,11 @@
     [Gli estinguenti per fuochi di classe~F spengono principalmente per azione chimica intervenendo sui prodotti intermedi della combustione di olii vegetali o animali. Gli estintori idonei per la classe~F hanno superato positivamente la prova dielettrica. L'utilizzo di estintori a polvere e di estintori a biossido di carbonio contro fuochi di classe~F è considerato pericoloso.],
   ),
   caption: [Classi dei fuochi secondo la norma europea EN~2 ed agenti estinguenti],
-) <ref_s06_reftable3>
+) <tab_classificazione_fuochi_agenti_estinguenti>
 
 === Estintori d'incendio <ch_controllo_dellincendio_estintori_dincendio>
 
-==== Caratteristiche <ch_controllo_dellincendio_caratteristiche>
+==== Caratteristiche
 
 + L'estintore è un presidio di base complementare alle altre misure di protezione attiva e di sicurezza in caso d'incendio.
 + La capacità estinguente di un estintore, determinata sperimentalmente, ne indica la prestazione antincendio convenzionale.
@@ -148,10 +148,10 @@
 
 + Gli estintori a polvere e gli estintori a biossido di carbonio (CO#sub[2]) sono considerati idonei per l'intervento sui solventi polari.
 
-==== Progettazione <ch_controllo_dellincendio_progettazione>
+==== Progettazione
 
 + La tipologia degli estintori installati deve essere selezionata sulla base della valutazione del rischio e, in particolare:
-  + in riferimento alle classi di fuoco di cui a @ref_s06_reftable3 (es.~estintori per classe A, estintori polivalenti per classi AB, estintori per la classe F,~...);
+  + in riferimento alle classi di fuoco di cui a @tab_classificazione_fuochi_agenti_estinguenti (es.~estintori per classe A, estintori polivalenti per classi AB, estintori per la classe F,~...);
   + tenendo conto degli effetti causati sugli occupanti dall'erogazione dell'agente estinguente e, qualora richiesto, anche degli effetti causati sui beni protetti (ad esempio apparecchiature elettromedicali, dispositivi elettronici, libri antichi o opere d'arte, beni tutelati,~...).
   + nei luoghi chiusi, nei confronti dei principi di incendio di classe~A o classe~B, è opportuno l'utilizzo di estintori a base d'acqua (estintori idrici).
 
@@ -171,11 +171,11 @@
 
 + Negli ambiti protetti con sistema automatico di inibizione, controllo o estinzione dell'incendio in cui sia prevista esclusivamente presenza occasionale e di breve durata di personale addetto (es.~magazzini automatizzati,~...), è necessario prevedere estintori esclusivamente in prossimità degli accessi a tali ambiti.
 
-===== Estintori di classe A <ch_controllo_dellincendio_estintori_di_classe_a>
+===== Estintori di classe A
 
 + Il numero, la capacità estinguente e la posizione degli estintori di classe A sono determinati nel rispetto delle prescrizioni indicate nei seguenti punti.
 + La protezione con estintori di classe~A deve essere estesa all'intera attività.
-+ In ciascun piano, soppalco o compartimento, in funzione del profilo di rischio~#Rvita di riferimento, deve essere installato un numero di estintori di classe~A nel rispetto della distanza massima di raggiungimento indicata in @ref_s06_reftable4.
++ In ciascun piano, soppalco o compartimento, in funzione del profilo di rischio~#Rvita di riferimento, deve essere installato un numero di estintori di classe~A nel rispetto della distanza massima di raggiungimento indicata in @tab_estintori_classe.
 + Deve essere installato almeno un estintore di classe~A per piano, soppalco o compartimento.
 
 
@@ -194,16 +194,16 @@
     [A4, B3, C3, E3], [#qty("20", "m")], [27 A],
   ),
   caption: [Criteri per l'installazione degli estintori di classe~A],
-) <ref_s06_reftable4>
+) <tab_estintori_classe>
 
-===== Estintori di classe~B <ch_controllo_dellincendio_estintori_di_classe_b>
+===== Estintori di classe~B
 
 + Il numero, la capacità estinguente e la posizione degli estintori di classe~B sono determinati nel rispetto delle prescrizioni indicate nei seguenti punti.
 + La protezione con estintori di classe~B può essere limitata ai compartimenti ove tale tipo di rischio è presente.
-+ La capacità estinguente ed il numero degli estintori di classe~B è determinata in funzione della quantità di liquidi infiammabili stoccati o in lavorazione in ciascun piano, soppalco o compartimento come indicato in @ref_s06_reftable5
++ La capacità estinguente ed il numero degli estintori di classe~B è determinata in funzione della quantità di liquidi infiammabili stoccati o in lavorazione in ciascun piano, soppalco o compartimento come indicato in @tab_estintori_classe_b
 + Gli estintori devono essere idoneamente posizionati a distanza ≤~#qty("15", "m") dalle sorgenti di rischio.
 + Laddove fosse necessaria un'elevata capacità estinguente, si possono impiegare anche estintori carrellati secondo le indicazioni di @ch_controllo_dellincendio_estintori_dincendio_carrellati.
-+ Nel caso di piani, soppalchi o compartimenti nei quali non siano presenti liquidi infiammabili stoccati o in lavorazione, ma dove è possibile prevedere un principio di incendio di classe~B dovuto a solidi liquefattibili (es.~cera, paraffina, materiale plastico liquefacibile,~...), gli estintori installati per il principio di incendio di classe~A secondo @ref_s06_reftable4 devono possedere ciascuno anche una capacità estinguente non inferiore alla classe 89~B.
++ Nel caso di piani, soppalchi o compartimenti nei quali non siano presenti liquidi infiammabili stoccati o in lavorazione, ma dove è possibile prevedere un principio di incendio di classe~B dovuto a solidi liquefattibili (es.~cera, paraffina, materiale plastico liquefacibile,~...), gli estintori installati per il principio di incendio di classe~A secondo @tab_estintori_classe devono possedere ciascuno anche una capacità estinguente non inferiore alla classe 89~B.
 
 #nota[I materiali plastici che bruciando formano braci sono classificati fuochi di classe~A]
 
@@ -231,11 +231,11 @@
     )[[1] Il numero deve essere determinato sulla base della valutazione del rischio, tenendo conto della quantità e della tipologia di liquido infiammabile stoccato o in lavorazione, della geometria dei contenitori e della superficie esposta; in queste circostanze è preferibile prevedere anche l'installazione di estintori carrellati.],
   ),
   caption: [Criterio per l'installazione degli estintori di classe~B],
-) <ref_s06_reftable5>
+) <tab_estintori_classe_b>
 
-===== Estintori di classe~F <ch_controllo_dellincendio_estintori_di_classe_f>
+===== Estintori di classe~F
 
-+ Gli estintori di classe~F devono essere installati negli ambiti dell'attività nel rispetto dei requisiti minimi di cui a @ref_s06_reftable6.
++ Gli estintori di classe~F devono essere installati negli ambiti dell'attività nel rispetto dei requisiti minimi di cui a @tab_estintori_classe_f.
 
 #nota[Per la protezione della apparecchiature di cottura si può fare riferimento anche alla norma UNI~11198 "_Impianti di estinzione che utilizzano agenti estinguenti liquidi per la protezione antincendio nelle cucine di ristorazione - Proprietà fisiche, progettazione dell'impianto e metodi di prova - Requisiti generali_".]
 
@@ -263,11 +263,11 @@
     )[[1] Superficie lorda in pianta delle sole aree delle apparecchiature di cottura contenenti olii vegetali o animali],
   ),
   caption: [Requisiti estintori per classe di incendio~F],
-) <ref_s06_reftable6>
+) <tab_estintori_classe_f>
 
-===== Estintori per altri fuochi o per rischi specifici <ch_controllo_dellincendio_estintori_per_altri_fuochi_o_per_rischi_specifici>
+===== Estintori per altri fuochi o per rischi specifici
 
-+ Estintori per altri fuochi o rischi specifici devono essere installati nell'attività sulla base della valutazione del rischio di incendio e nel rispetto dei requisiti minimi di cui a @ref_s06_reftable7.
++ Estintori per altri fuochi o rischi specifici devono essere installati nell'attività sulla base della valutazione del rischio di incendio e nel rispetto dei requisiti minimi di cui a @tab_estintori_altri_fuochi_o_rischi_specifici.
 
 
 #figure(
@@ -288,15 +288,15 @@
     )[[1] Gli estintori per fuochi di classe~D non sono idonei per altre classi di fuoco. \\ [2] Gli estintori portatili conformi alla norma EN~3-7 con agente estinguente privo di conducibilità elettrica (es.~polvere, anidride carbonica,~...) sono idonei all'utilizzo su impianti e apparecchiature elettriche sino a #qty("1000", "V") ed alla distanza di #qty("1", "m"). Gli estintori a base d'acqua conformi alla norma EN~3-7 devono superare la prova dielettrica per poter essere utilizzati su impianti ed apparecchiature elettriche sino a #qty("1000", "V") e alla distanza di #qty("1", "m").],
   ),
   caption: [Requisiti estintori per altri fuochi o rischi specifici],
-) <ref_s06_reftable7>
+) <tab_estintori_altri_fuochi_o_rischi_specifici>
 
 === Estintori d'incendio carrellati <ch_controllo_dellincendio_estintori_dincendio_carrellati>
 
 + Gli estintori carrellati sono utilizzabili in aree ampie, prive di ostacoli alla movimentazione, in assenza di scalini e senza percorsi vincolati. Generalmente gli estintori carrellati vengono impiegati negli ambiti ove risulti necessario fronteggiare principi di incendio dovuti a fuochi di classe~B (es.~raffinerie, depositi o stabilimenti di lavorazione di olii minerali,~...).
 + Nell'attività dotata di estintore carrellato devono essere disponibili almeno due operatori antincendio addestrati all'utilizzo.
 + La capacità estinguente di fuochi di classe~B degli estintori carrellati è riportata:
-  + in @ref_s06_reftable8 con riferimento all'indice di classificazione secondo noma UNI~9492:1989;
-  + in @ref_s06_reftable9 con riferimento ai tipi di focolari, secondo la norma UNI~EN~1866-1.
+  + in @tab_s06_estintori_d_incendio_carrellati_1 con riferimento all'indice di classificazione secondo noma UNI~9492:1989;
+  + in @tab_s06_estintori_d_incendio_carrellati_2 con riferimento ai tipi di focolari, secondo la norma UNI~EN~1866-1.
 
 
 #figure(
@@ -317,7 +317,7 @@
     [6], [144 B], [ ], [1], [233 B],
   ),
   caption: [Indice di classificazione e capacità estinguente per gli estintori carrellati],
-) <ref_s06_reftable8>
+) <tab_s06_estintori_d_incendio_carrellati_1>
 
 
 #figure(
@@ -331,11 +331,11 @@
     [IV B], [1], [4],
   ),
   caption: [Tipi dei focolari e capacità estinguente per gli estintori carrellati],
-) <ref_s06_reftable9>
+) <tab_s06_estintori_d_incendio_carrellati_2>
 
 === Reti di idranti <ch_controllo_dellincendio_reti_di_idranti>
 
-==== Caratteristiche <ch_controllo_dellincendio_caratteristiche_2>
+==== Caratteristiche
 
 + La _rete di idranti_ (RI) è costituita da un sistema di tubazioni per l'alimentazione idrica di uno o più apparecchi di erogazione. Le RI si distinguono in:
   + RI ordinarie destinate alla protezione di attività ubicate all'interno di opere da costruzione;
@@ -344,7 +344,7 @@
 + Le RI non devono essere installate nelle aree in cui il contatto con acqua possa costituire pericolo o presentare controindicazioni.
 + Nel caso in cui la RI sia utilizzata insieme ad altri sistemi antincendio di protezione attiva (es.~sprinkler,~...) deve essere garantito il corretto funzionamento (es.~contemporaneità,~...) di tutti i sistemi di protezione presenti.
 
-==== Progettazione <ch_controllo_dellincendio_progettazione_2>
+==== Progettazione
 
 + La RI progettata, installata ed esercita secondo la norma UNI~10779 è considerata soluzione conforme.
 + I livelli di pericolosità, le tipologie di protezione (protezione interna o protezione esterna) e le caratteristiche dell'alimentazione idrica della RI sono stabiliti dal progettista sulla base della valutazione del rischio di incendio.
@@ -361,14 +361,14 @@
 
 === Sistemi automatici di inibizione, controllo o estinzione dell'incendio <ch_controllo_dellincendio_sistemi_automatici_di_inibizione_controllo_o_estinzione_dellincendio>
 
-==== Caratteristiche generali <ch_controllo_dellincendio_caratteristiche_generali>
+==== Caratteristiche generali
 
 + Tra i sistemi automatici di controllo o estinzione dell'incendio si annoverano quelli che basano il loro funzionamento su agenti estinguenti di tipo gassoso, ad aerosol, a polvere, a schiuma o ad acqua nebulizzata o frazionata, a diluvio.
 
 Fra i sistemi automatici di inibizione dell'incendio rientrano gli impianti a deplezione (riduzione della concentrazione) di ossigeno.
 + Nella scelta delle tipologie impiantistiche si deve tener conto dell'eventuale incompatibilità degli agenti estinguenti con il materiale presente nell'attività, nonché degli effetti della scarica dell'estinguente sugli occupanti eventualmente presenti.
 
-===== Caratteristiche dei sistemi sprinkler <ch_controllo_dellincendio_caratteristiche_dei_sistemi_sprinkler>
+===== Caratteristiche dei sistemi sprinkler
 
 + I _sistemi sprinkler_ (SPK) sono impianti antincendio automatici in grado di erogare acqua secondo appropriate configurazioni. Essi sono progettati per rilevare la presenza di un incendio ed estinguerlo nello stadio iniziale, oppure per tenere sotto controllo l'incendio così che l'estinzione possa essere completata con altri mezzi.
 + Gli SPK comprendono i seguenti componenti principali: alimentazione idrica; rete di tubazioni fisse, principali e terminali; stazione di controllo e allarme; valvole; erogatori sprinkler.
@@ -379,10 +379,10 @@ Fra i sistemi automatici di inibizione dell'incendio rientrano gli impianti a de
 + Gli SPK non devono essere installati nelle aree in cui il contatto con acqua possa costituire pericolo o presentare controindicazioni.
 + La presenza di uno SPK non esclude l'eventuale necessità di altri mezzi o sistemi di controllo o estinzione degli incendi. In caso di contemporanea presenza di SPK e sistemi di protezione diversi (es.~RI, sistemi per il controllo di fumo e calore,~...) deve essere garantito il corretto funzionamento di tutti i sistemi di protezione presenti, evitando interferenze sia nell'attivazione dell'impianto che in quella di controllo o estinzione dell'incendio.
 
-==== Progettazione <ch_controllo_dellincendio_progettazione_3>
+==== Progettazione
 
 + La scelta della tipologia del sistema automatico di inibizione, controllo o estinzione, in relazione ad estinguente, efficacia della protezione e sicurezza degli occupanti, deve essere effettuata sulla base della valutazione del rischio incendio dell'attività.
-+ Ai fini della definizione di soluzioni conformi per la progettazione dei sistemi di inibizione, controllo o estinzione degli incendi, si applicano le norme elencate in @ref_s06_reftable10.
++ Ai fini della definizione di soluzioni conformi per la progettazione dei sistemi di inibizione, controllo o estinzione degli incendi, si applicano le norme elencate in @tab_progettazione.
 + Nella progettazione del sistema si deve prendere in considerazione qualunque eventuale pericolo per gli occupanti dovuto dalla scarica degli agenti estinguenti.
 
 #nota[Si deve evitare l'esposizione non necessaria degli occupanti agli agenti estinguenti del sistema. Le precauzioni di sicurezza richieste non devono riguardare anche gli effetti tossicologici o fisiologici associati ai prodotti della combustione causati dall'incendio.]
@@ -416,7 +416,7 @@ Fra i sistemi automatici di inibizione dell'incendio rientrano gli impianti a de
     [Sistemi a riduzione di ossigeno - Progettazione, installazione, pianificazione e manutenzione],
   ),
   caption: [Principali norme, TS e TR di riferimento per i sistemi di inibizione, controllo o estinzione dell'incendi],
-) <ref_s06_reftable10>
+) <tab_progettazione>
 
 === Indicazioni complementari <ch_controllo_dellincendio_indicazioni_complementari>
 
@@ -438,7 +438,7 @@ Fra i sistemi automatici di inibizione dell'incendio rientrano gli impianti a de
   + BS 5306-0 "_Fire protection installations and equipment on premises. Guide for selection of installed systems and other fire equipment_";
   + Australian Standard AS 2444 "_Portable fire extinguishers and fire blankets Selection and location_";
   + International Fire Code, 2018 edition, Chapter 9 "_Fire Protection and Life Safety Systems;_
-  +  "_The SFPE Handbook of fire protection engineering_", 5#super[th] edition, SFPE/NFPA, 2016:
+  + "_The SFPE Handbook of fire protection engineering_", 5#super[th] edition, SFPE/NFPA, 2016:
     + Chapter~42 "_Automatic Sprinkler System Calculations_",
     + Chapter~44 "_Clean Agent Total Flooding Fire Extinguishing Systems_",
     + Chapter~45 "_Carbon Dioxide Systems_",

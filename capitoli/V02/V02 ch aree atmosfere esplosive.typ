@@ -2,7 +2,7 @@
 
 == Aree a rischio per atmosfere esplosive <ch_aree_atmosfere_esplosive>
 
-=== Campo di applicazione <ch_aree_a_rischio_per_atmosfere_esplosive_campo_di_applicazione>
+=== Campo di applicazione
 
 + La presente regola tecnica verticale tratta i criteri di valutazione e riduzione del rischio per atmosfere esplosive nelle attività soggette.
 + Negli ambiti delle attività in cui sono presenti _sostanze infiammabili_ allo stato di gas, vapori, nebbie o _polveri_ _combustibili_ in deposito, in ciclo di lavorazione o di trasformazione, in sistemi di trasposto, manipolazione o movimentazione, deve essere valutato il rischio per atmosfere esplosive, individuando le misure tecniche necessarie al conseguimento dei seguenti obiettivi, in ordine di priorità decrescente:
@@ -28,7 +28,7 @@ Ove non fosse possibile prevenire la formazione di atmosfere esplosive o elimina
 + valutazione dell'entità degli _effetti_ prevedibili di un'esplosione;
 + quantificazione del livello di _protezione._
 
-==== Individuazione delle condizioni generali di pericolo di esplosione <ch_aree_a_rischio_per_atmosfere_esplosive_individuazione_delle_condizioni_generali_di_pericolo_di_esplosione>
+==== Individuazione delle condizioni generali di pericolo di esplosione
 
 + L'individuazione delle condizioni generali di pericolo di esplosione comporta lo studio degli ambiti pericolosi dell'attività, delle apparecchiature e degli impianti di processo e tecnologici presenti, considerando anche l'organizzazione del lavoro e le funzioni svolte negli ambiti oggetto di valutazione.
 + Le analisi da condurre sulle apparecchiature e sugli impianti di processo e tecnologici devono essere mirate all'individuazione:
@@ -39,16 +39,16 @@ Ove non fosse possibile prevenire la formazione di atmosfere esplosive o elimina
     + alle norme applicabili;
     + alle istruzioni dei fabbricanti.
 
-==== Identificazione delle caratteristiche \\ delle sostanze infiammabili o polveri combustibili <ch_aree_a_rischio_per_atmosfere_esplosive_identificazione_delle_caratteristichedelle_sostanze_infiammabili_o_polveri_combustibili>
+==== Identificazione delle caratteristiche \\ delle sostanze infiammabili o polveri combustibili
 
 + Per le sostanze infiammabili e le polveri combustibili devono essere individuate le caratteristiche chimico-fisiche pertinenti all'esplosione, in tutte le condizioni ambientali significative e le caratteristiche dei sistemi di trattamento, di deposito o di stoccaggio previsti.
 
-==== Classificazione delle zone con pericolo di esplosione <ch_aree_a_rischio_per_atmosfere_esplosive_classificazione_delle_zone_con_pericolo_di_esplosione>
+==== Classificazione delle zone con pericolo di esplosione
 
 + Le attività, dove vengono lavorate o depositate sostanze infiammabili o polveri combustibili, devono essere progettate, realizzate, esercite e manutenute in modo da ridurre al minimo le emissioni di sostanze infiammabili e le conseguenti estensioni delle aree interessate dal rilascio, con riferimento a _frequenza_ o _probabilità di accadimento, durata_ e_ quantità_ delle emissioni.
-+ Gli ambiti a rischio di esplosione devono essere ripartiti in zone in base alla probabilità di presenza dell'atmosfera esplosiva così come definito in @ref_v02_reftable0. L'individuazione delle zone pericolose e della relativa probabilità di accadimento deve essere condotta secondo le norme applicabili.
-+ La suddivisione in zone dei luoghi con pericolo di esplosione può essere effettuata anche attraverso l'utilizzo di codici di calcolo riconosciuti che consentano una classificazione secondo @ref_v02_reftable0.
-+ Ai fini della rispondenza alle indicazioni di @ref_v02_reftable0, la classificazione delle zone dovrebbe essere basata sui ratei di guasto delle sorgenti di emissione e dei sistemi di controllo ambientale (es.~ventilazione, aspirazione, pressurizzazione,~...).
++ Gli ambiti a rischio di esplosione devono essere ripartiti in zone in base alla probabilità di presenza dell'atmosfera esplosiva così come definito in @tab_classificazione_zone_pericolo_esplosione. L'individuazione delle zone pericolose e della relativa probabilità di accadimento deve essere condotta secondo le norme applicabili.
++ La suddivisione in zone dei luoghi con pericolo di esplosione può essere effettuata anche attraverso l'utilizzo di codici di calcolo riconosciuti che consentano una classificazione secondo @tab_classificazione_zone_pericolo_esplosione.
++ Ai fini della rispondenza alle indicazioni di @tab_classificazione_zone_pericolo_esplosione, la classificazione delle zone dovrebbe essere basata sui ratei di guasto delle sorgenti di emissione e dei sistemi di controllo ambientale (es.~ventilazione, aspirazione, pressurizzazione,~...).
 
 
 #figure(
@@ -90,12 +90,12 @@ Ove non fosse possibile prevenire la formazione di atmosfere esplosive o elimina
     )[[1] Probabilità P di presenza su base annua [eventi/anno] \\ [2] Durata D di presenza ATEX su base annua [ore/anno]],
   ),
   caption: [Classificazione delle zone con presenza di atmosfera esplosiva.],
-) <ref_v02_reftable0>
+) <tab_classificazione_zone_pericolo_esplosione>
 
-==== Identificazione dei potenziali pericoli di innesco <ch_aree_a_rischio_per_atmosfere_esplosive_identificazione_dei_potenziali_pericoli_di_innesco>
+==== Identificazione dei potenziali pericoli di innesco
 
 + I pericoli di innesco sono strettamente legati alla presenza di _sorgenti di accensione_ ed alle _proprietà di accensione_ delle miscele potenzialmente esplosive.
-+ Un elenco di possibili sorgenti di accensione da ricercare nelle apparecchiature, negli impianti di processo e negli impianti tecnologici e di servizio è indicato in @ref_v02_reftable1.
++ Un elenco di possibili sorgenti di accensione da ricercare nelle apparecchiature, negli impianti di processo e negli impianti tecnologici e di servizio è indicato in @tab_identificazione_potenziali_pericoli_innesco.
 + L'accensione di un'atmosfera esplosiva è strettamente dipendente dalla possibilità con cui le sorgenti di accensione si manifestano e diventano efficaci, a contatto con la miscela esplosiva. A tale fine, le sorgenti di accensione possono essere così classificate:
   + sorgenti di accensione che possono manifestarsi _continuamente o frequentemente_, in genere presenti durante le normali operazioni;
   + sorgenti di accensione che possono manifestarsi in circostanze _rare_, in genere a seguito di malfunzionamenti prevedibili;
@@ -104,7 +104,7 @@ Ove non fosse possibile prevenire la formazione di atmosfere esplosive o elimina
   + sorgenti di accensione che possono manifestarsi durante il _normale funzionamento_;
   + sorgenti di accensione che possono manifestarsi unicamente a seguito di _malfunzionamenti previsti_;
   + sorgenti di accensione che possono manifestarsi unicamente a seguito di _malfunzionamenti rari_.
-+ Essendo necessario assicurare un livello di protezione adeguato, in nessuna delle zone pericolose di @ref_v02_reftable0 (0/20, 1/21, 2/22) sono consentite sorgenti d'accensione frequenti o continue.
++ Essendo necessario assicurare un livello di protezione adeguato, in nessuna delle zone pericolose di @tab_classificazione_zone_pericolo_esplosione (0/20, 1/21, 2/22) sono consentite sorgenti d'accensione frequenti o continue.
 
 #nota[Possono essere considerati come riferimento i valori di probabilità delle sorgenti di accensione riportati nella tabella~C10 della norma~EI~15:2015 "_Model code of safe practice Part 15: Area classification for installations handling flammable fluids_".]
 
@@ -128,9 +128,9 @@ Ove non fosse possibile prevenire la formazione di atmosfere esplosive o elimina
     [Reazioni esotermiche],
   ),
   caption: [Sorgenti di accensione tratte dalla norma UNI EN~1127-1],
-) <ref_v02_reftable1>
+) <tab_identificazione_potenziali_pericoli_innesco>
 
-==== Valutazione dell'entità degli effetti prevedibili di un'esplosione <ch_aree_a_rischio_per_atmosfere_esplosive_valutazione_dellentit_degli_effetti_prevedibili_di_unesplosione>
+==== Valutazione dell'entità degli effetti prevedibili di un'esplosione
 
 + Ai fini della valutazione degli effetti prevedibili di un'esplosione è necessario tener conto delle conseguenze sugli eventuali occupanti esposti, sulle strutture e sugli impianti dei seguenti _effetti fisici_ di un'esplosione:
   + fiamme e gas caldi;
@@ -151,7 +151,7 @@ Ove non fosse possibile prevenire la formazione di atmosfere esplosive o elimina
 + Per la _eventuale_ determinazione delle sovrappressioni che si sviluppano nelle esplosioni possono essere utilizzate formulazioni semplificate presenti in normativa o espressioni empiriche che collegano fra loro le grandezze più significative di una esplosione. I modelli empirici semplificati di calcolo maggiormente utilizzati sono il TNT equivalente, il TNO Multienergy ed il CCPS QRA.
 + Oltre ai metodi empirici ed ai modelli semplificati, per la stima delle sovrappressioni che si sviluppano a seguito di esplosioni, si può ricorrere a codici di calcolo riconosciuti.
 
-==== Quantificazione del livello di protezione <ch_aree_a_rischio_per_atmosfere_esplosive_quantificazione_del_livello_di_protezione>
+==== Quantificazione del livello di protezione
 
 + In generale, il livello di protezione contro le esplosioni è considerato adeguato quando si deve verificare il fallimento di tre _mezzi di protezione_ indipendenti affinché un'atmosfera esplosiva possa essere innescata da una sorgente di accensione efficace.
 
@@ -160,9 +160,9 @@ Ove non fosse possibile prevenire la formazione di atmosfere esplosive o elimina
 === Misure di prevenzione, protezione e gestionali <ch_aree_a_rischio_per_atmosfere_esplosive_misure_di_prevenzione_protezione_e_gestionali>
 
 + Le misure che possono essere adottate contro il rischio di esplosione per il conseguimento del livello di protezione stabilito, si distinguono in:
-  + misure di _prevenzione_, che riguardano la riduzione delle probabilità di presenza ed innesco di una miscela esplosiva, riportate in @ref_v02_reftable2;
-  + misure di _protezione_, che comportano la mitigazione degli effetti di un'esplosione entro limiti accettabili, riportate in @ref_v02_reftable3;
-  + misure _gestionali_, che prevedono la riduzione del rischio di esplosione mediante adozione di procedure di corretta organizzazione delle lavorazioni e dei processi produttivi, riportate in @ref_v02_reftable4.
+  + misure di _prevenzione_, che riguardano la riduzione delle probabilità di presenza ed innesco di una miscela esplosiva, riportate in @tab_v02_misure_prevenzione_protezione_gestionali_1;
+  + misure di _protezione_, che comportano la mitigazione degli effetti di un'esplosione entro limiti accettabili, riportate in @tab_v02_misure_prevenzione_protezione_gestionali_2;
+  + misure _gestionali_, che prevedono la riduzione del rischio di esplosione mediante adozione di procedure di corretta organizzazione delle lavorazioni e dei processi produttivi, riportate in @tab_v02_misure_prevenzione_protezione_gestionali_3.
 + Le misure di prevenzione e gestionali sono sempre da preferire alle misure di protezione; si deve ricorrere alle misure di protezione quando non è possibile ricondurre il livello di rischio ad un livello accettabile con la sola applicazione di misure di prevenzione e gestionali.
 + Le attività con presenza di rischio derivante da atmosfere esplosive devono disporre della documentazione tecnica attestante l'idoneità dei prodotti ed impianti installati per lo specifico uso nel luogo di impiego, in conformità anche del gruppo e della categoria, nonché di tutte le indicazioni fornite dal fabbricante e necessarie per il funzionamento sicuro degli stessi.
 
@@ -175,7 +175,7 @@ Ove non fosse possibile prevenire la formazione di atmosfere esplosive o elimina
     [Riduzione del numero di sorgenti di emissione presenti sui sistemi di contenimento, della probabilità di rilascio in ambiente o della durata del rilascio di sostanze infiammabili. \\ Realizzazione di sistemi di dispersione, diluizione o bonifica dei rilasci di sostanze infiammabili in ambiente in modo da conseguire uno dei seguenti obiettivi: \\ ● mantenere la concentrazione delle miscele potenzialmente esplosive al di fuori dei limiti di esplosività; \\ ● ridurre l'estensione dell'atmosfera pericolosa a volumi trascurabili, secondo le norme applicabili, ai fini delle conseguenze in caso di accensione; \\ ● confinare l'atmosfera pericolosa in aree dove non sono presenti sorgenti di accensione efficaci. \\ Installazione di impianti di rivelazione sostanze infiammabili per: \\ ● attivazione delle misure di messa in sicurezza delle sorgenti di emissione e delle sorgenti d'accensione; \\ ● evacuazione delle persone preventivamente all'accensione dell'atmosfera esplosiva. \\ Installazione all'interno delle zone con pericolo di esplosione di impianti, attrezzature e relativi sistemi di connessione non in grado di provocarne l'accensione. \\ Installazione di impianti di rivelazione delle sorgenti d'accensione (es.~scintille, superfici calde,~...). \\ Installazione di sistemi di inertizzazione delle apparecchiature in modo da ridurre la concentrazione di ossigeno al di sotto della concentrazione limite (LOC). \\ Installazione di prodotti conformi alla legislazione comunitaria sui luoghi con pericolo di esplosione.],
   ),
   caption: [Misure di prevenzione],
-) <ref_v02_reftable2>
+) <tab_v02_misure_prevenzione_protezione_gestionali_1>
 
 
 #figure(
@@ -186,7 +186,7 @@ Ove non fosse possibile prevenire la formazione di atmosfere esplosive o elimina
     [Installazione di sistemi di mitigazione degli effetti di un'esplosione per ridurre al minimo i rischi rappresentati per gli occupanti dalle conseguenze fisiche di un'esplosione, scelti tra i seguenti: \\ ● sistemi di protezione mediante sfogo dell'esplosione di gas; \\ ● sistemi di protezione mediante sfogo dell'esplosione di polveri; \\ ● sistemi di isolamento dell'esplosione; \\ ● sistemi di soppressione dell'esplosione; \\ ● apparecchi resistenti alle esplosioni. \\ Adozione di un layout dell'opera da costruzione e degli impianti con l'obiettivo di ridurre il numero di occupanti esposti agli effetti di un'esplosione (es.~sovrappressione, calore, proiezione di frammenti,~...), installando le lavorazioni pericolose: \\ ● all'esterno dei fabbricati occupati dalle persone, opportunamente schermate o distanziate; \\ ● all'interno di fabbricati dove è prevista solo la presenza occasionale e di breve durata di occupanti; \\ ● in locali dotati di misure (es.~impianto di rivelazione di sostanze infiammabili,~...) tali da consentire agli occupanti di raggiungere un luogo sicuro ai fini dell'esplosione prima dell'accensione; \\ ● all'interno di opere da costruzione resistenti alle esplosioni, in posizione opportunamente schermata rispetto alle postazioni fisse di lavoro.],
   ),
   caption: [Misure di protezione],
-) <ref_v02_reftable3>
+) <tab_v02_misure_prevenzione_protezione_gestionali_2>
 
 
 #figure(
@@ -197,9 +197,9 @@ Ove non fosse possibile prevenire la formazione di atmosfere esplosive o elimina
     [Formazione professionale dei lavoratori addetti ai luoghi dove possono formarsi atmosfere esplosive in materia di protezione contro le esplosioni. \\ Predisposizione di permessi di lavoro per le attività pericolose e per le attività che possono diventare pericolose quando interferiscono con altre operazioni di lavoro. \\ Assegnazione ai lavoratori addetti di attrezzature portatili e di indumenti di lavoro non in grado di innescare un'atmosfera esplosiva. \\ Assegnazione ai lavoratori addetti di attrezzature portatili per la rivelazione di atmosfere esplosive. \\ Predisposizione di specifiche procedure di lavoro e di comportamento per i lavoratori addetti. \\ Segnalazione dei pericoli di formazione di atmosfere esplosive. \\ Adozione di procedure specifiche in caso di emergenza per la messa in sicurezza delle sorgenti di emissione e delle sorgenti di accensione. \\ Attuazione di verifiche di sicurezza (verifica iniziale, controllo periodico e manutenzione) degli impianti e delle attrezzature installate nei luoghi di lavoro con aree in cui possano formarsi atmosfere esplosive, nel rispetto delle norme applicabili.],
   ),
   caption: [Misure gestionali],
-) <ref_v02_reftable4>
+) <tab_v02_misure_prevenzione_protezione_gestionali_3>
 
-==== Prodotti <ch_aree_a_rischio_per_atmosfere_esplosive_prodotti>
+==== Prodotti
 
 + I prodotti possono essere utilizzati o essere messi in servizio in un'atmosfera esplosiva solamente dopo aver verificato la compatibilità della zona nella quale sono chiamati a svolgere la propria funzione.
 
@@ -214,7 +214,7 @@ Tali prodotti devono essere rispondenti alla direttiva ATEX di prodotto, che pre
   + _Categoria 3 - livello di protezione normale_.
 
   I mezzi di protezione garantiscono il livello di protezione richiesto a funzionamento normale.
-+ @ref_v02_reftable5 riporta la compatibilità dei prodotti con le zone classificate per la presenza di atmosfere esplosive.
++ @tab_prodotti riporta la compatibilità dei prodotti con le zone classificate per la presenza di atmosfere esplosive.
 
 
 #figure(
@@ -231,15 +231,15 @@ Tali prodotti devono essere rispondenti alla direttiva ATEX di prodotto, che pre
     table.cell(colspan: 3)[[1] G per _gas_ e D per _dust_ (polvere)],
   ),
   caption: [Compatibilità dei prodotti per la presenza di atmosfere esplosive],
-) <ref_v02_reftable5>
+) <tab_prodotti>
 
-==== Impianti <ch_aree_a_rischio_per_atmosfere_esplosive_impianti>
+==== Impianti
 
 + Per _impianti_ si intendono le attrezzature, i sistemi e i relativi dispositivi di collegamento che non sono _prodotti_ ai sensi della direttiva ATEX, qualora rappresentino un pericolo di accensione o di emissione di sostanze infiammabili.
 + Gli impianti e tutti i loro dispositivi di collegamento possono essere utilizzati o essere messi in servizio in un'atmosfera esplosiva solamente dopo aver verificato la compatibilità della zona nella quale sono chiamati a svolgere la propria funzione.
 + Il livello di sicurezza degli impianti deve essere conforme alle indicazioni contenute nelle norme scelte per la progettazione e realizzazione. Per impianti privi di norme con tale finalità possono essere utilizzate tecniche di analisi di affidabilità quali _Failure Mode and Effect Analysis_ (FMEA, EN~60812), _Fault tree_ _analysis_ (FTA, EN~61025), _Markov_ (EN~61165) o mediante applicazione della progettazione basata sulla sicurezza funzionale (IEC~61511 "_Functional safety - Safety instrumented systems for the process industry sector_").
 
-==== Opere da costruzione progettate per resistere alle esplosioni <ch_aree_a_rischio_per_atmosfere_esplosive_opere_da_costruzione_progettate_per_resistere_alle_esplosioni>
+==== Opere da costruzione progettate per resistere alle esplosioni
 
 + In generale, le opere da costruzione possono essere progettate in modo tale da limitare gli effetti di esplosioni all'interno delle stesse o nei confronti di costruzioni limitrofe.
 + Le strategie di progettazione strutturale dipendono dagli obiettivi di sicurezza prefissati:
@@ -253,7 +253,7 @@ Tali prodotti devono essere rispondenti alla direttiva ATEX di prodotto, che pre
   + modellazione degli effetti dell'esplosione, quantificazione delle azioni;
   + analisi strutturale;
   + progettazione costruttiva e verifica.
-+ La _modellazione degli effetti dell'esplosione_ è condotta con riferimento agli effetti provocati ed alle relative conseguenze così come indicato in @ref_v02_reftable6, tratta dalle NTC e dal NAD della norma UNI EN~1991-1-7.
++ La _modellazione degli effetti dell'esplosione_ è condotta con riferimento agli effetti provocati ed alle relative conseguenze così come indicato in @tab_opere_costruzione_progettate_resistere_esplosioni, tratta dalle NTC e dal NAD della norma UNI EN~1991-1-7.
 + Ai fini della _quantificazione delle azioni_ agenti sulle strutture in caso di esplosione, deve essere impiegata la combinazione di carico per azioni eccezionali di cui alle NTC tenendo presente che:
   + per le opere da costruzione con rischio di esplosione con effetti di categoria~1 (ricadenti quindi nella classe di conseguenza CC1), non vanno considerate le azioni derivanti da esplosione;
   + per le opere da costruzione con rischio di esplosione con effetti di categoria~2 (ricadenti quindi nelle classi di conseguenza CC2), la quantificazione delle azioni si effettua con riferimento a:
@@ -293,9 +293,9 @@ Tali prodotti devono essere rispondenti alla direttiva ATEX di prodotto, che pre
     [● Opere da costruzione con funzioni pubbliche o strategiche impostanti, anche con riferimento alla gestione della protezione civile in caso di calamità. \\ ● Industrie con attività particolarmente pericolose per l'ambiente. \\ ● Ponti e reti ferroviarie di importanza critica per il mantenimento delle vie di comunicazione.],
   ),
   caption: [Classificazione delle azioni dovute alle esplosioni (NTC) e delle relative classi di conseguenze (NAD EN~1991-1-7)],
-) <ref_v02_reftable6>
+) <tab_opere_costruzione_progettate_resistere_esplosioni>
 
-=== Riferimenti <ch_aree_a_rischio_per_atmosfere_esplosive_riferimenti>
+=== Riferimenti
 
 + Decreto legislativo n.~81 del 9 aprile 2008 _ "Testo unico sulla salute e sicurezza sul lavoro"._
 + Decreto legislativo n.~85 del 19 maggio 2016 "_Attuazione della direttiva 2014/34/UE concernente l'armonizzazione delle legislazioni degli Stati membri relative agli apparecchi e sistemi di protezione destinati ad essere utilizzati in atmosfera potenzialmente esplosiva_"

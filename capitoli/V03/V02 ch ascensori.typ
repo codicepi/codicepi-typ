@@ -2,7 +2,7 @@
 
 == Vani degli ascensori <ch_ascensori>
 
-=== Campo di applicazione <ch_vani_degli_ascensori_campo_di_applicazione>
+=== Campo di applicazione
 
 + La presente regola tecnica verticale ha per scopo l'emanazione di disposizioni di prevenzione incendi riguardanti i vani degli _ascensori per trasporto di persone e merci_ installati nelle attività soggette.
 + Per _vani degli ascensori_ devono intendersi:
@@ -11,7 +11,7 @@
   + i vani di corsa;
   + le aree di lavoro destinate agli impianti di sollevamento.
 
-=== Classificazioni <ch_vani_degli_ascensori_classificazioni>
+=== Classificazioni
 
 + I vani degli ascensori sono classificati come segue:
 
@@ -25,11 +25,11 @@
 
   #strong[SE]: vani per ascensori di soccorso.
 
-=== Strategia antincendio <ch_vani_degli_ascensori_strategia_antincendio>
+=== Strategia antincendio
 
 + Devono essere applicate le prescrizioni del presente capitolo, senza determinare profili di rischio.
 
-==== Prescrizioni comuni <ch_vani_degli_ascensori_prescrizioni_comuni>
+==== Prescrizioni comuni
 
 + Devono essere costituiti da materiale appartenente al gruppo GM0 di reazione al fuoco (@ch_reazione_al_fuoco):
   + le pareti, le porte ed i portelli di accesso;
@@ -43,19 +43,19 @@
 + In caso di incendio, è vietato l'utilizzo degli ascensori non specificatamente progettati a tale fine. Tali ascensori devono essere contrassegnati da appositi segnali conformi alla regola dell'arte e facilmente visibili a tutti i piani.
 + In prossimità dell'accesso degli spazi o locale del macchinario, ove presente, deve essere posizionato un estintore secondo i criteri previsti a @ch_controllo_incendio.
 
-==== Prescrizioni per il tipo SB <ch_vani_degli_ascensori_prescrizioni_per_il_tipo_sb>
+==== Prescrizioni per il tipo SB
 
 + Il vano degli ascensori di tipo SB deve essere di tipo protetto o essere inserito in vano scale protetto.
 + La classe di resistenza al fuoco deve essere corrispondente a quella dei compartimenti serviti e comunque ≥~30.
 + Le pareti, il pavimento ed il tetto della cabina devono essere costituiti da materiali appartenenti al gruppo GM2 di reazione al fuoco come definito in @ch_reazione_al_fuoco.
 + Per i vani degli ascensori deve essere soddisfatto il livello di prestazione II della misura controllo di fumi e calore (@ch_sefc).
 
-==== Prescrizioni per il tipo SC <ch_vani_degli_ascensori_prescrizioni_per_il_tipo_sc>
+==== Prescrizioni per il tipo SC
 
 + Devono essere rispettate le prescrizioni di cui per il tipo SB.
 + Il vano degli ascensori di tipo SC deve essere di tipo _a prova di fumo proveniente dall'attività_ o essere inserito in vano scale _a prova di fumo proveniente dall'attività_.
 
-==== Prescrizioni per il tipo SD <ch_vani_degli_ascensori_prescrizioni_per_il_tipo_sd>
+==== Prescrizioni per il tipo SD
 
 + Devono essere rispettate le prescrizioni di cui per il tipo SC.
 + L'ascensore dovrebbe essere realizzato in conformità alla norma UNI EN~81-72.
@@ -67,7 +67,7 @@
 + Lo sbarco dell'ascensore al piano di riferimento deve immettere su luogo sicuro direttamente o mediante percorso protetto.
 + Le pareti, il pavimento ed il tetto della cabina devono essere realizzati con materiale non combustibile.
 
-==== Prescrizioni per il tipo SE <ch_vani_degli_ascensori_prescrizioni_per_il_tipo_se>
+==== Prescrizioni per il tipo SE
 
 + Devono essere rispettate tutte le prescrizioni di cui per il tipo SD.
 + Gli atri protetti degli ascensori di soccorso devono essere indipendenti dal sistema delle vie d'esodo dell'attività, per evitare interferenze tra l'opera dei Vigili del fuoco e l'esodo.

@@ -1,12 +1,12 @@
 #import "../../codicepi-template.typ": nota, qty, tf, th
 
-== Autorimesse <ch_rtv_autorimesse>
+== Autorimesse
 
-=== Campo di applicazione <ch_autorimesse_campo_di_applicazione>
+=== Campo di applicazione
 
 + La presente regola tecnica verticale reca disposizioni di prevenzione incendi riguardanti autorimesse di superficie complessiva superiore a #qty("300", "m^2").
 
-=== Definizioni <ch_autorimesse_definizioni>
+=== Definizioni
 
 + Autorimessa: area coperta, con servizi annessi e pertinenze, destinata al ricovero, alla sosta ed alla manovra di veicoli. Non sono considerate autorimesse le aree coperte destinate al ricovero, alla sosta ed alla manovra di veicoli in cui:
   + ciascun posto auto sia accessibile direttamente da spazio scoperto con un percorso massimo inferiore a due volte l'altezza del piano di parcamento (es.~box a schiera,~piccole tettoie,~...);
@@ -27,7 +27,7 @@
 + Autosilo: compartimento destinato al ricovero, alla sosta ed alla manovra di veicoli, esclusivamente a mezzo di sistemi automatizzati.
 + Montauto: apparecchio elevatore destinato alla movimentazione dei veicoli da e verso l'autorimessa.
 
-=== Classificazioni <ch_autorimesse_classificazioni>
+=== Classificazioni
 
 + Ai fini della presente regola tecnica, le autorimesse sono classificate come segue:
   + in relazione alle caratteristiche prevalenti degli occupanti:
@@ -81,14 +81,14 @@
 
 
 
-=== Valutazione del rischio di incendio <ch_autorimesse_valutazione_del_rischio_di_incendio>
+=== Valutazione del rischio di incendio
 
 + La progettazione della sicurezza antincendio deve essere effettuata attuando la metodologia di cui a @ch_progettazione.
 + Tutti i riferimenti della RTO alla quota #qty("-5", "m") devono intendersi sostituiti dal riferimento alla quota~#qty("-6", "m") qualora i piani di parcamento siano limitati a due.
 + I profili di rischio sono determinati secondo la metodologia di cui a @ch_profili_di_rischio.
 + Le aree TZ sono trattate in base a specifica valutazione del rischio.
 
-=== Strategia antincendio <ch_autorimesse_strategia_antincendio>
+=== Strategia antincendio
 
 + Devono essere applicate tutte le misure antincendio della regola tecnica orizzontale attribuendo i livelli di prestazione secondo i criteri in esse definiti, fermo restando quanto indicato al successivo punto~4.
 + Devono essere applicate le prescrizioni di @ch_aree_a_rischio_specifico in merito alle aree a rischio specifico e le prescrizioni delle altre regole tecniche verticali, ove pertinenti.
@@ -98,7 +98,7 @@
 
 + Nei paragrafi che seguono sono riportate le indicazioni complementari o sostitutive delle soluzioni conformi previste dai corrispondenti livelli di prestazione della RTO. Sono inoltre riportati gli scenari di progetto da impiegare per le soluzioni alternative di resistenza al fuoco nei casi specifici indicati.
 
-==== Reazione al fuoco <ch_autorimesse_reazione_al_fuoco>
+==== Reazione al fuoco
 
 + Nelle aree TA non è ammesso il livello di prestazione~I (@ch_reazione_al_fuoco) ad eccezione delle pavimentazioni.
 
@@ -106,8 +106,8 @@
 
 ==== Resistenza al fuoco <ch_autorimesse_resistenza_al_fuoco>
 
-+ La classe di resistenza al fuoco (@ch_resistenza_al_fuoco) non può essere inferiore a quanto previsto in @ref_v06_reftable0.
-+ Per autorimesse isolate possono non essere rispettati i valori minimi previsti in @ref_v06_reftable0.
++ La classe di resistenza al fuoco (@ch_resistenza_al_fuoco) non può essere inferiore a quanto previsto in @tab_v06_resistenza_fuoco.
++ Per autorimesse isolate possono non essere rispettati i valori minimi previsti in @tab_v06_resistenza_fuoco.
 
 
 #figure(
@@ -127,12 +127,12 @@
     )[[1] Classe 60 in caso di altezza antincendi dell'opera da costruzione di cui fa parte l'autorimessa \>~#qty("24", "m") \\ [2] Classe 90 in caso di altezza antincendi dell'opera da costruzione di cui fa parte l'autorimessa \>~#qty("24", "m")],
   ),
   caption: [Classi minime di resistenza al fuoco per autorimesse non isolate],
-) <ref_v06_reftable0>
+) <tab_v06_resistenza_fuoco>
 
-==== Compartimentazione <ch_autorimesse_compartimentazione>
+==== Compartimentazione
 
 + I locali TM1, TM2, TT e SC costituiscono compartimento distinto ad eccezione delle aree TM1 inserite in compartimenti SA, AB, HB.
-+ Le comunicazioni con l'autorimessa sono disciplinate come indicato in @ref_v06_reftable1.
++ Le comunicazioni con l'autorimessa sono disciplinate come indicato in @tab_v06_compartimentazione.
 
 
 #figure(
@@ -172,13 +172,13 @@
     )[[1] Solo se l'area TM1 è inserita in compartimento distinto. \\ [2] In caso di altezza antincendi dell'opera da costruzione di cui fa parte l'autorimessa ≤~#qty("24", "m"). \\ [3] Il requisito Sa per le porte non è richiesto. \\ [4] Via d'esodo a prova di fumo proveniente dall'autorimessa. \\ [5] Per autorimesse AA la comunicazione può avvenire mediante porta E~30.],
   ),
   caption: [Caratteristiche minime delle comunicazioni tra compartimenti],
-) <ref_v06_reftable1>
+) <tab_v06_compartimentazione>
 
-==== Esodo <ch_autorimesse_esodo>
+==== Esodo
 
 + Nei compartimenti SC non è ammessa presenza di occupanti, ad esclusione di quella occasionale e di breve durata di personale addetto.
 
-==== Gestione della sicurezza antincendio <ch_autorimesse_gestione_della_sicurezza_antincendio>
+==== Gestione della sicurezza antincendio
 
 + Nelle autorimesse è vietato:
   + fumare;
@@ -204,10 +204,10 @@
   + in presenza di montauto, esporre all'esterno dell'autorimessa, in prossimità del vano di caricamento, il regolamento per l'utilizzazione dell'impianto con le limitazioni e le prescrizioni di esercizio.
 + Nelle autorimesse deve essere predisposta idonea segnaletica riferita agli specifici divieti ed obblighi da osservare.
 
-==== Controllo dell'incendio <ch_autorimesse_controllo_dellincendio>
+==== Controllo dell'incendio
 
-+ L'attività deve essere dotata di misure di controllo dell'incendio (@ch_controllo_incendio) secondo i livelli di prestazione previsti in @ref_v06_reftable2 per ciascun compartimento.
-+ Ai fini della eventuale applicazione della norma UNI~10779, devono essere adottati i parametri di progettazione minimi riportati in @ref_v06_reftable3.
++ L'attività deve essere dotata di misure di controllo dell'incendio (@ch_controllo_incendio) secondo i livelli di prestazione previsti in @tab_v06_controllo_incendio_1 per ciascun compartimento.
++ Ai fini della eventuale applicazione della norma UNI~10779, devono essere adottati i parametri di progettazione minimi riportati in @tab_v06_controllo_incendio_2.
 + Per la progettazione dell'eventuale impianto automatico di controllo o estinzione dell'incendio di tipo sprinkler secondo norma UNI EN~12845, l'alimentazione idrica deve essere almeno di tipo singolo superiore.
 
 
@@ -255,7 +255,7 @@
     table.cell(colspan: 10)[[1] Incremento di un livello di prestazione per autorimesse chiuse.],
   ),
   caption: [Livelli di prestazione per il controllo dell'incendio],
-) <ref_v06_reftable2>
+) <tab_v06_controllo_incendio_1>
 
 
 #figure(
@@ -283,7 +283,7 @@
     )[[1] Per le autorimesse SA è ammessa l'alimentazione promiscua. \\ [2] Per le autorimesse SA è ammessa l'alimentazione singola. \\ [3] Protezione esterna non richiesta se si adotta livello di pericolosità~3. \\ [4] Protezione esterna non richiesta per autorimesse isolate e completamente interrate se si adotta livello di pericolosità~3.],
   ),
   caption: [Parametri progettuali per la rete idranti secondo UNI 10779],
-) <ref_v06_reftable3>
+) <tab_v06_controllo_incendio_2>
 
 ==== Controllo di fumi e calore <ch_autorimesse_controllo_di_fumi_e_calore>
 
@@ -293,7 +293,7 @@
 + Se previsto, si considera soluzione conforme uno SVOF progettato ed installato in conformità al Technical Specification prCEN/TS 12101-11 o equivalente.
 + In presenza di box auto privi di aperture di smaltimento, gli eventuali serramenti devono essere provvisti di aperture in alto e in basso di superficie utile complessiva non inferiore a 1/100 della superficie lorda in pianta del box.
 
-==== Sicurezza impianti tecnologici e di servizio <ch_autorimesse_sicurezza_impianti_tecnologici_e_di_servizio>
+==== Sicurezza impianti tecnologici e di servizio
 
 + Se l'accesso avviene tramite montauto, l'autorimessa deve essere dotata di rivelazione ed allarme di livello di prestazione~III. La funzione secondaria~G dell'IRAI deve essere tale da comandare il riallineamento in sicurezza del montauto al piano.
 
@@ -310,22 +310,22 @@
 
 #nota[Ad esempio il progettista tiene conto dei tempi aggiuntivi di allarme, pre-movimento e movimento degli occupanti in relazione almeno agli scenari di incendio interno o esterno al montauto.]
 
-=== Metodi <ch_autorimesse_metodi>
+=== Metodi
 
-==== Scenari per la verifica della capacità portante in caso di incendio <ch_autorimesse_scenari_per_la_verifica_della_capacit_portante_in_caso_di_incendio>
+==== Scenari per la verifica della capacità portante in caso di incendio
 
 + Ai fini dell'applicazione dei metodi dell'ingegneria della sicurezza antincendio, possono essere adottate le indicazioni di seguito riportate.
 + Possono essere impiegati gli scenari d'incendio di progetto (@ch_fse_scenari) descritti nel presente paragrafo per le autorimesse aventi le seguenti caratteristiche:
   + autorimesse aperte le cui aperture di smaltimento costituiscano almeno il~#qty("50", "%") della superficie complessiva della facciata su cui sono attestate;
   + autorimesse con compartimenti fuori terra organizzate senza box auto.
-+ Per la definizione degli incendi naturali di progetto, si considerano le curve RHR(t) di cui a @ref_v06_reftable4, @ref_v06_reftable5, @ref_v06_reftable6 in cui il tempo è riferito all'istante d'innesco del veicolo.
++ Per la definizione degli incendi naturali di progetto, si considerano le curve RHR(t) di cui a @tab_v06_scenari_verifica_capacita_portante_caso_incendio_1, @tab_v06_scenari_verifica_capacita_portante_caso_incendio_2, @tab_v06_scenari_verifica_capacita_portante_caso_incendio_3 in cui il tempo è riferito all'istante d'innesco del veicolo.
 + Con riferimento alla disposizione tipica di parcheggio all'interno di un'autorimessa, il tempo di propagazione dell'incendio da un veicolo al veicolo adiacente può essere assunto pari a #qty("12", "min").
-+ Gli scenari di incendio di progetto da impiegare (@ref_v06_refillustration0) sono i seguenti:
++ Gli scenari di incendio di progetto da impiegare (@fig_schematizzazione_scenari_incendio_progetto) sono i seguenti:
   + scenario S1: caratterizzato dall'incendio di un autoveicolo commerciale in corrispondenza della mezzeria della trave o del solaio;
   + scenario S2: caratterizzato dalla propagazione simmetrica dell'incendio a partire dall'autoveicolo centrale con un tempo di ritardo dell'innesco pari a #qty("12", "min"), coinvolgendo complessivamente 7~veicoli. Tra questi deve essere prevista la presenza di un autoveicolo commerciale posto al centro, quindi incendiato per primo, o di fianco al primo autoveicolo innescato;
   + scenario S3: caratterizzato dall'incendio di 4~veicoli posti intorno ad una colonna. L'incendio si avvia da uno di essi, dopo #qty("12", "min") si propaga a 2~veicoli, dopo ulteriori #qty("12", "min") si propaga all'ultimo veicolo; uno dei veicoli deve essere un autoveicolo commerciale.
 + Gli scenari descritti sono adattati caso per caso in relazione ad eventuali conformazioni particolari del piano di parcamento.
-+ Nell'@ref_v06_refillustration1 si riportano a titolo esemplificativo le curve RHR(t) nel caso dello scenario di incendio di progetto S3, supponendo che il secondo veicolo ad incendiarsi sia un autoveicolo commerciale.
++ Nell'@fig_curve_rhr_scenario_s3 si riportano a titolo esemplificativo le curve RHR(t) nel caso dello scenario di incendio di progetto S3, supponendo che il secondo veicolo ad incendiarsi sia un autoveicolo commerciale.
 + Nel caso di adozione di modelli di incendio numerici semplificati dell'Eurocodice UNI EN 1991-1-2 rappresentativi di incendi localizzati, gli stessi vanno applicati con le seguenti prescrizioni, in assenza di indicazioni più precise:
 
 #nota[Ad esempio, un utile riferimento di dettaglio è costituito dal metodo LOCAFI.]
@@ -333,7 +333,7 @@
 +   + per la determinazione della temperatura di una colonna ci si riferisce cautelativamente al riscaldamento della trave posta sulla sua sommità;
   + per gli scenari~S2 ed S3, nel caso di modello di incendio localizzato con fiamma non impattante il soffitto, la definizione del flusso termico necessaria per il modello di riscaldamento degli elementi strutturali è condotta cautelativamente con riferimento all'incendio con fiamma impattante il soffitto.
 + In caso di presenza di sistemi di controllo dell'incendio di tipo automatico, all'istante tx di entrata in funzione dell'impianto automatico (@ch_fse_scenari):
-  + le curve di progetto di cui a @ref_v06_reftable4, @ref_v06_reftable6 possono essere ridotte fino al #qty("50", "%") della potenza termica indicata, mantenendo l'analogo andamento temporale;
+  + le curve di progetto di cui a @tab_v06_scenari_verifica_capacita_portante_caso_incendio_1, @tab_v06_scenari_verifica_capacita_portante_caso_incendio_3 possono essere ridotte fino al #qty("50", "%") della potenza termica indicata, mantenendo l'analogo andamento temporale;
   + può essere escluso l'effetto di propagazione dell'incendio ad altri autoveicoli.
 
 #nota[A differenza degli incendi di materiali in deposito, la carrozzeria degli autoveicoli influenza l'efficacia dei sistemi automatici di controllo dell'incendio; pertanto la curva di rilascio della potenza termica non può essere limitata al valore raggiunto dall'incendio all'istante tx di attivazione degli stessi sistemi ma si possono comunque ridurre percentualmente i valori della potenza termica rilasciata, conservandone lo stesso andamento nel tempo. Utili riferimenti sono acquisibili dalla norma prEN~12101-11.]
@@ -359,7 +359,7 @@
     [RHR(t) [kW]], [0], [1400], [1400], [5500], [8300], [4500], [1000], [0],
   ),
   caption: [Curva RHR(t) per autoveicolo (primo innesco; carico di incendio pari a #qty("6789", "MJ"))],
-) <ref_v06_reftable4>
+) <tab_v06_scenari_verifica_capacita_portante_caso_incendio_1>
 
 
 #figure(
@@ -380,7 +380,7 @@
     [RHR(t) [kW]], [0], [2400], [2400], [5500], [8300], [4500], [1000], [0],
   ),
   caption: [Curva RHR(t) per autoveicolo (propagazione al successivo veicolo; carico di incendio pari a #qty("6747", "MJ"))],
-) <ref_v06_reftable5>
+) <tab_v06_scenari_verifica_capacita_portante_caso_incendio_2>
 
 
 #figure(
@@ -391,25 +391,25 @@
     [RHR(t) [kW]], [0], [18000], [18000], [0],
   ),
   caption: [Curva RHR(t) per autoveicolo commerciale (primo innesco e propagazione al successivo veicolo; carico di incendio pari a #qty("18900", "MJ"))],
-) <ref_v06_reftable6>
+) <tab_v06_scenari_verifica_capacita_portante_caso_incendio_3>
 
 #figure(
   grid(
     columns: 3,
     gutter: 0.4em,
-    image("assets/v06-01-1.png", width: 100%),
-    image("assets/v06-01-2.png", width: 100%),
-    image("assets/v06-01-3.png", width: 100%),
+    image("fig/fig_schematizzazione_scenari_incendio_progetto_1.png", width: 100%),
+    image("fig/fig_schematizzazione_scenari_incendio_progetto_2.png", width: 100%),
+    image("fig/fig_schematizzazione_scenari_incendio_progetto_3.png", width: 100%),
   ),
   caption: [Schematizzazione degli scenari di incendio di progetto],
-) <ref_v06_refillustration0>
+) <fig_schematizzazione_scenari_incendio_progetto>
 
 #figure(
-  image("assets/v06-02-rhr-s3.png", width: 100%),
+  image("fig/fig_curve_rhr_scenario_s3.png", width: 100%),
   caption: [Curve RHR(t) per lo scenario S3],
-) <ref_v06_refillustration1>
+) <fig_curve_rhr_scenario_s3>
 
-=== Riferimenti <ch_autorimesse_a21riferimenti>
+=== Riferimenti
 
 + Si indicano i seguenti riferimenti bibliografici in merito al controllo di fumi e calore nelle autorimesse:
   + prCEN/TR 12101-11 "_Smoke and heat control systems. Part 11: Indoor vehicle parks_";

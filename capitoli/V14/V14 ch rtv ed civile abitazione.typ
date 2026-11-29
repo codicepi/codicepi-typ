@@ -1,14 +1,14 @@
 #import "../../codicepi-template.typ": nota, qty, tf, th
 
-== Edifici di civile abitazione <ch_rtv_ed_civile_abitazione>
+== Edifici di civile abitazione
 
-=== Campo di applicazione <ch_edifici_di_civile_abitazione_campo_di_applicazione>
+=== Campo di applicazione
 
 + La presente regola tecnica verticale reca disposizioni di prevenzione incendi riguardanti gli edifici destinati prevalentemente a civile abitazione di altezza antincendio \>~#qty("24", "m").
 
 #nota[Ad esempio, edifici destinati prevalentemente ad abitazione includenti anche attività artigiane o commerciali, magazzini, attività professionali, uffici,~...]
 
-=== Classificazioni <ch_edifici_di_civile_abitazione_classificazioni>
+=== Classificazioni
 
 + Ai fini della presente regola tecnica, gli edifici di civile abitazione sono classificati come segue, in relazione alla massima quota dei piani h:
 
@@ -37,28 +37,28 @@ TT: locali tecnici rilevanti ai fini della sicurezza antincendio;
 
 TZ: altre aree.
 
-=== Valutazione del rischio di incendio <ch_edifici_di_civile_abitazione_valutazione_del_rischio_di_incendio>
+=== Valutazione del rischio di incendio
 
 + La progettazione della sicurezza antincendio deve essere effettuata attuando la metodologia di cui al capitolo~G.2.
 + I profili di rischio sono determinati secondo la metodologia di cui al capitolo~G.3.
 
-=== Strategia antincendio <ch_edifici_di_civile_abitazione_strategia_antincendio>
+=== Strategia antincendio
 
 + Devono essere applicate tutte le misure antincendio della regola tecnica orizzontale attribuendo i livelli di prestazione secondo i criteri in esse definiti, fermo restando quanto indicato al successivo comma~4.
 + Devono essere applicate le prescrizioni del capitolo~V.1 in merito alle aree a rischio specifico e le prescrizioni delle altre regole tecniche verticali, ove pertinenti.
 + Devono essere applicate le prescrizioni del capitolo~V.13 in merito alle chiusure d'ambito degli edifici civili.
 + Nei paragrafi che seguono sono riportate indicazioni complementari o sostitutive delle soluzioni conformi previste dai corrispondenti livelli di prestazione della RTO.
 
-==== Reazione al fuoco <ch_edifici_di_civile_abitazione_reazione_al_fuoco>
+==== Reazione al fuoco
 
 + Nelle aree TA non sono richiesti requisiti minimi di reazione al fuoco.
 + Nelle vie d'esodo verticali, percorsi d'esodo (corridoi, atri, filtri,~...) e spazi calmi devono essere impiegati materiali appartenenti almeno al gruppo~GM2 di reazione al fuoco (capitolo~S.1).
 + Nelle vie d'esodo verticali, percorsi d'esodo (corridoi, atri, filtri,~...) e spazi calmi degli edifici di tipo~HE ed~HF devono essere impiegati materiali appartenenti almeno al gruppo~GM1 di reazione al fuoco (capitolo~S.1).
 + Ad esclusione degli edifici di tipo~HE ed~HF, è ammesso l'impiego di materiali appartenenti al gruppo~GM3 di reazione al fuoco (capitolo~S.1) nei percorsi d'esodo degli edifici ove il livello di prestazione per la rivelazione ed allarme (capitolo~S.7) sia incrementato di almeno un livello rispetto a quanto prescritto.
 
-==== Resistenza al fuoco <ch_edifici_di_civile_abitazione_resistenza_al_fuoco>
+==== Resistenza al fuoco
 
-+ La classe di resistenza al fuoco dei compartimenti (capitolo~S.2) non può essere comunque inferiore a quanto previsto in @ref_v14_reftable0.
++ La classe di resistenza al fuoco dei compartimenti (capitolo~S.2) non può essere comunque inferiore a quanto previsto in @tab_v14_resistenza_fuoco.
 
 
 #figure(
@@ -73,13 +73,13 @@ TZ: altre aree.
     [Interrati], table.cell(colspan: 3)[60], [90],
   ),
   caption: [Classe di resistenza la fuoco],
-) <ref_v14_reftable0>
+) <tab_v14_resistenza_fuoco>
 
-==== Compartimentazione <ch_edifici_di_civile_abitazione_compartimentazione>
+==== Compartimentazione
 
 + Sono ammessi compartimenti multipiano per piani con quota \>~#qty("-5", "m") e ≤~#qty("12", "m").
 + Sono ammessi compartimenti multipiano per piani con quota \>~#qty("12", "m") e ≤~#qty("32", "m") con massimo dislivello fra i piani ≤~#qty("7", "m").
-+ Le aree dell'attività devono avere le caratteristiche di compartimentazione (capitolo~S.3) previste in @ref_v14_reftable1.
++ Le aree dell'attività devono avere le caratteristiche di compartimentazione (capitolo~S.3) previste in @tab_v14_compartimentazione.
 
 #nota[Come previsto ai capitoli~S.3 e~V.3, deve essere posta particolare attenzione al mantenimento della continuità della compartimentazione, ad esempio in corrispondenza dei varchi di vani ascensori, cavedi impianti, scale di servizio,~...]
 
@@ -97,9 +97,9 @@ TZ: altre aree.
     [TZ], table.cell(colspan: 4)[Secondo risultanze della valutazione del rischio],
   ),
   caption: [Compartimentazione],
-) <ref_v14_reftable1>
+) <tab_v14_compartimentazione>
 
-==== Esodo <ch_edifici_di_civile_abitazione_esodo>
+==== Esodo
 
 + Oltre a quanto previsto nel capitolo~S.4, l'affollamento massimo di ciascun locale può essere determinato anche in relazione ad altre disposizioni legislative e regolamentari in merito a requisiti igienico-sanitari dei locali di abitazione.
 + Per piani a quota \>~#qty("32", "m") o \<~#qty("-5", "m") devono essere previste due vie di esodo indipendenti.
@@ -107,11 +107,11 @@ TZ: altre aree.
 
 #nota[Ad esempio, se un edificio è servito da una sola scala d'esodo, questa deve rispettare le condizioni previste per il corridoio cieco (capitolo~S.4). Qualora non siano rispettate tali condizioni, si rammenta la possibilità di ricorrere a _soluzioni alternative_, ad esempio prevedendo scale d'esodo a prova di fumo, nonché rilevazione ed allarme.]
 
-==== Gestione della sicurezza antincendio <ch_edifici_di_civile_abitazione_gestione_della_sicurezza_antincendio>
+==== Gestione della sicurezza antincendio
 
 + Devono essere adottate almeno le misure indicate nel presente paragrafo, in sostituzione delle soluzioni conformi previste al capitolo~S.5 per tutti i livelli di prestazione.
 
-===== Compiti e funzioni <ch_edifici_di_civile_abitazione_compiti_e_funzioni>
+===== Compiti e funzioni
 
 + Il responsabile dell'attività organizza la GSA tramite:
   + adozione e verifica periodica delle misure antincendio preventive di cui a @ch_edifici_di_civile_abitazione_misure_preventive;
@@ -148,7 +148,7 @@ TZ: altre aree.
   + gestione dei lavori di manutenzione, valutazione dei relativi rischi aggiuntivi e di interferenza, con particolare riguardo a lavorazioni pericolose ai fini dell'incendio (es.~lavori a caldo,~...), temporanea disattivazione di impianti di sicurezza, temporanea sospensione della continuità della compartimentazione, impiego delle sostanze o miscele pericolose (es.~solventi, colle,~...);
   + valutazione dei rischi di incendio in caso di modifiche all'attività (es.~alle strutture, alle finiture, al rivestimento delle facciate, all'isolamento termico e acustico e agli impianti,~...).
 
-===== Pianificazione d'emergenza <ch_edifici_di_civile_abitazione_pianificazione_demergenza>
+===== Pianificazione d'emergenza
 
 + La pianificazione d'emergenza deve riguardare almeno:
   + le istruzioni per la chiamata di soccorso, comprensive delle informazioni da fornire per consentire un efficace soccorso;
@@ -160,7 +160,7 @@ TZ: altre aree.
   + il divieto di rientrare nell'edificio fino al termine dell'emergenza.
 + Per gli edifici di tipo~HF, la pianificazione d'emergenza deve prevedere le procedure di attivazione e funzionamento del centro di gestione dell'emergenza.
 
-===== Preparazione all'emergenza in attività caratterizzate da promiscuità strutturale, impiantistica, dei sistemi di vie d'esodo <ch_edifici_di_civile_abitazione_preparazione_allemergenza_in_attivit_caratterizzate_da_promiscuit_strutturale_impiantistica_dei_sistemi_di_vie_desodo>
+===== Preparazione all'emergenza in attività caratterizzate da promiscuità strutturale, impiantistica, dei sistemi di vie d'esodo
 
 + Qualora attività caratterizzate da promiscuità strutturale, impiantistica, o dei sistemi di vie d'esodo siano esercite da responsabili dell'attività diversi, le pianificazioni d'emergenza delle singole attività devono tenere conto di eventuali interferenze o relazioni con le attività limitrofe.
 + Deve essere prevista una pianificazione d'emergenza di sito in cui siano descritte le procedure di risposta all'emergenza per le parti comuni e per le eventuali interferenze tra le attività ai fini della sicurezza antincendio.
@@ -175,13 +175,13 @@ TZ: altre aree.
   + centrali di controllo degli impianti di protezione attiva o ripetizione dei segnali d'allarme.
 + Il centro di gestione delle emergenze deve essere chiaramente individuato da apposita segnaletica di sicurezza.
 
-==== Controllo dell'incendio <ch_edifici_di_civile_abitazione_controllo_dellincendio>
+==== Controllo dell'incendio
 
-+ In relazione al tipo di aree presenti, l'attività, ad esclusione delle aree~TA, deve essere dotata di misure di controllo dell'incendio (capitolo~S.6) secondo i livelli di prestazione di cui a @ref_v14_reftable2.
++ In relazione al tipo di aree presenti, l'attività, ad esclusione delle aree~TA, deve essere dotata di misure di controllo dell'incendio (capitolo~S.6) secondo i livelli di prestazione di cui a @tab_v14_controllo_incendio_1.
 
 #nota[Per consentire la pronta estinzione di piccoli focolai domestici può essere consigliato agli occupanti di installare coperte antincendio, ad esempio del tipo UNI EN~1869.]
 
-+ Per la progettazione della rete idranti, se riferite alla norma UNI~10779 e UNI~EN~12845, devono essere adottati i parametri riportati in @ref_v14_reftable3.
++ Per la progettazione della rete idranti, se riferite alla norma UNI~10779 e UNI~EN~12845, devono essere adottati i parametri riportati in @tab_v14_controllo_incendio_2.
 
 
 #figure(
@@ -197,7 +197,7 @@ TZ: altre aree.
     [TZ], table.cell(colspan: 4)[Secondo risultanze della valutazione del rischio],
   ),
   caption: [Livello di prestazione per controllo dell'incendio],
-) <ref_v14_reftable2>
+) <tab_v14_controllo_incendio_1>
 
 
 #figure(
@@ -212,11 +212,11 @@ TZ: altre aree.
     table.cell(colspan: 4)[[1] È consentita l'alimentazione promiscua secondo UNI 10779.],
   ),
   caption: [Parametri progettuali per rete idranti secondo UNI 10779 e UNI EN 12845],
-) <ref_v14_reftable3>
+) <tab_v14_controllo_incendio_2>
 
-==== Rivelazione ed allarme <ch_edifici_di_civile_abitazione_rivelazione_ed_allarme>
+==== Rivelazione ed allarme
 
-+ Le aree dell'attività devono essere dotate di misure di rivelazione ed allarme (capitolo~S.7) secondo i livelli di prestazione di cui a @ref_v14_reftable4.
++ Le aree dell'attività devono essere dotate di misure di rivelazione ed allarme (capitolo~S.7) secondo i livelli di prestazione di cui a @tab_v14_rivelazione_allarme.
 + Per gli edifici di tipo~HF deve essere previsto anche il sistema EVAC (capitolo~S.7).
 + Nelle aree~TA degli edifici di tipo~HE ed~HF, ove non presente IRAI, devono essere previsti _rivelatori autonomi di fumo con avvisatore acustico_.
 
@@ -238,13 +238,13 @@ TZ: altre aree.
     table.cell(colspan: 5)[[1] Rivelatori autonomi di fumo con avvisatore acustico],
   ),
   caption: [Livello di prestazione per rivelazione ed allarme],
-) <ref_v14_reftable4>
+) <tab_v14_rivelazione_allarme>
 
-==== Operatività antincendio <ch_edifici_di_civile_abitazione_operativit_antincendio>
+==== Operatività antincendio
 
 + Per edifici di tipo~HE, HF, deve essere previsto il livello di prestazione~IV per l'operatività antincendio (capitolo~S.9).
 
-==== Sicurezza degli impianti tecnologici e di servizio <ch_edifici_di_civile_abitazione_sicurezza_degli_impianti_tecnologici_e_di_servizio>
+==== Sicurezza degli impianti tecnologici e di servizio
 
 + Le canne fumarie devono essere dotate di adeguato isolamento termico o distanza di separazione da elementi combustibili negli attraversamenti al fine di non costituire causa d'incendio.
 

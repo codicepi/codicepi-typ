@@ -1,12 +1,12 @@
 #import "../../codicepi-template.typ": nota, qf, qty, tf, th
 
-== Attività ricettive turistico-alberghiere <ch_rtv_alberghi>
+== Attività ricettive turistico-alberghiere
 
-=== Campo di applicazione <ch_alberghi_campo_di_applicazione>
+=== Campo di applicazione
 
 + La presente regola tecnica verticale reca disposizioni di prevenzione incendi riguardanti attività ricettive turistico-alberghiere con oltre 25 posti letto: alberghi, pensioni, motel, villaggi albergo, residenze turistico-alberghiere, studentati, alloggi agrituristici, ostelli per la gioventù, bed & breakfast, dormitori, case per ferie.
 
-=== Classificazioni <ch_alberghi_classificazioni>
+=== Classificazioni
 
 + Ai fini della presente regola tecnica, le attività ricettive sono classificate come segue:
   + in relazione al numero dei _posti letto_ p:
@@ -51,12 +51,12 @@ TO: locali con affollamento \>~100 persone;
 
 + Sono considerate aree a rischio specifico (@ch_aree_a_rischio_specifico) almeno le seguenti aree: aree TK e TZ quali lavanderie, stirerie, locali di cottura, locali con apparecchiature che utilizzano fiamme libere.
 
-=== Valutazione del rischio di incendio <ch_alberghi_valutazione_del_rischio_di_incendio>
+=== Valutazione del rischio di incendio
 
 + La progettazione della sicurezza antincendio deve essere effettuata attuando la metodologia di cui a @ch_progettazione.
 + I profili di rischio sono determinati secondo la metodologia di cui a @ch_profili_di_rischio.
 
-=== Strategia antincendio <ch_alberghi_strategia_antincendio>
+=== Strategia antincendio
 
 + Devono essere applicate tutte le misure antincendio della _regola tecnica orizzontale_ attribuendo i livelli di prestazione secondo i criteri in esse definiti, fermo restando quanto indicato al successivo comma~3.
 + Devono essere applicate le prescrizioni di @ch_aree_a_rischio_specifico in merito alle aree a rischio specifico e le prescrizioni delle altre _regole tecniche verticali_, ove pertinenti.
@@ -71,7 +71,7 @@ TO: locali con affollamento \>~100 persone;
 
 ==== Resistenza al fuoco <ch_alberghi_resistenza_al_fuoco>
 
-+ La classe di resistenza al fuoco dei compartimenti (@ch_resistenza_al_fuoco) non può essere inferiore a quanto previsto in @ref_v05_reftable0.
++ La classe di resistenza al fuoco dei compartimenti (@ch_resistenza_al_fuoco) non può essere inferiore a quanto previsto in @tab_v05_resistenza_fuoco.
 + Qualora l'attività occupi un unico piano a quota ≥~#qty("-1", "m") e \<~#qty("1", "m"), in opera da costruzione destinata esclusivamente a tale attività e compartimentata rispetto ad altre opere da costruzione, e tutte le aree TB, TC e~TO dispongano di vie d'esodo che non attraversino altre aree è ammessa la classe~15 di resistenza al fuoco (@ch_resistenza_al_fuoco).
 
 
@@ -87,9 +87,9 @@ TO: locali con affollamento \>~100 persone;
     [Interrati], table.cell(colspan: 4)[60], [90],
   ),
   caption: [Classe di resistenza la fuoco],
-) <ref_v05_reftable0>
+) <tab_v05_resistenza_fuoco>
 
-==== Compartimentazione <ch_alberghi_compartimentazione>
+==== Compartimentazione
 
 + I piani delle aree di tipo TC e~TO devono essere ubicati a quota ≥~#qty("-5", "m"). Fanno eccezione i successivi commi~2 e~3.
 + I locali delle aree TC, con piani a quota \<~#qty("-1", "m"), devono essere compartimentati con classe di resistenza al fuoco determinata secondo @ch_resistenza_al_fuoco, comunque~≥~30 e con chiusure dei vani di comunicazione almeno E~30-S#sub[a].
@@ -98,7 +98,7 @@ TO: locali con affollamento \>~100 persone;
   + dotate di vie di esodo verticali almeno di tipo protetto;
   + dotate di controllo dell'incendio (@ch_controllo_incendio) di livello di prestazione~IV;
   + dotate di rivelazione ed allarme (@ch_irai) di livello di prestazione~IV con sistema EVAC.
-+ Le aree dell'attività devono avere le caratteristiche di compartimentazione (@ch_compartimentazione) previste in @ref_v05_reftable1.
++ Le aree dell'attività devono avere le caratteristiche di compartimentazione (@ch_compartimentazione) previste in @tab_v05_compartimentazione.
 
 
 #figure(
@@ -120,21 +120,21 @@ TO: locali con affollamento \>~100 persone;
     )[[1] Di tipo protetto e chiusure con requisiti~S#sub[a], se ubicate a quota ≥~#qty("-5", "m"); in caso l'area TK sia ubicata a quota \ \<~#qty("-5", "m"), il resto dell'attività deve essere a prova di fumo proveniente dall'area TK. \\ [2] I locali destinati a lavanderia, stireria e locali cottura almeno di tipo protetto],
   ),
   caption: [Compartimentazione],
-) <ref_v05_reftable1>
+) <tab_v05_compartimentazione>
 
-==== Esodo <ch_alberghi_esodo>
+==== Esodo
 
 + Per le camere o gli appartamenti per ospiti con affollamento ≤~10~occupanti si applicano le specifiche disposizioni relative alle larghezze delle vie d'esodo previste a @ch_esodo.
 
-==== Gestione della sicurezza antincendio <ch_alberghi_gestione_della_sicurezza_antincendio>
+==== Gestione della sicurezza antincendio
 
 + All'interno di ciascuna camera, devono essere esposte planimetrie esplicative del sistema d'esodo e dell'ubicazione delle attrezzature antincendio, istruzioni multilingue sul comportamento degli occupanti in caso di emergenza.
 
-==== Controllo dell'incendio <ch_alberghi_controllo_dellincendio>
+==== Controllo dell'incendio
 
-+ In relazione al tipo di aree presenti, l'attività deve essere dotata di misure di controllo dell'incendio (@ch_controllo_incendio) secondo i livelli di prestazione previsti in @ref_v05_reftable2.
-+ Ai fini della eventuale applicazione della norma UNI~10779, devono essere adottati i parametri riportati in @ref_v05_reftable3.
-+ Per la progettazione dell'eventuale impianto automatico di controllo o estinzione dell'incendio di tipo sprinkler secondo norma UNI EN~12845 devono essere adottati i parametri riportati in @ref_v05_reftable4.
++ In relazione al tipo di aree presenti, l'attività deve essere dotata di misure di controllo dell'incendio (@ch_controllo_incendio) secondo i livelli di prestazione previsti in @tab_v05_controllo_incendio_1.
++ Ai fini della eventuale applicazione della norma UNI~10779, devono essere adottati i parametri riportati in @tab_v05_controllo_incendio_2.
++ Per la progettazione dell'eventuale impianto automatico di controllo o estinzione dell'incendio di tipo sprinkler secondo norma UNI EN~12845 devono essere adottati i parametri riportati in @tab_v05_controllo_incendio_3.
 
 
 #figure(
@@ -163,7 +163,7 @@ TO: locali con affollamento \>~100 persone;
     )[[1] Livello di prestazione IV, qualora ubicati a quota \<~#qty("-10", "m") o di superficie lorda~\>~#qty("50", "m^2")],
   ),
   caption: [Livelli di prestazione per controllo dell'incendio],
-) <ref_v05_reftable2>
+) <tab_v05_controllo_incendio_1>
 
 
 #figure(
@@ -186,7 +186,7 @@ TO: locali con affollamento \>~100 persone;
     )[[1] Per attività PA+HB, PB+HB e PC+HA e per le eventuali aree TK che ricadono in attività PA+HA, PA+HB, PB+HB, PC+HA, l'alimentazione idrica può essere di tipo promiscuo ed il livello di pericolosità può essere assunto pari~ad~1.],
   ),
   caption: [Parametri progettuali per rete idranti secondo UNI 10779 e caratteristiche minime alimentazione idrica UNI EN~12845],
-) <ref_v05_reftable3>
+) <tab_v05_controllo_incendio_2>
 
 
 #figure(
@@ -202,11 +202,11 @@ TO: locali con affollamento \>~100 persone;
     )[[1] Per le eventuali aree TK inserite in attività HA, HB, HC, alimentazione idrica di tipo singolo.],
   ),
   caption: [Parametri progettuali impianto sprinkler e caratteristiche minime alimentazione idrica secondo UNI EN~12845],
-) <ref_v05_reftable4>
+) <tab_v05_controllo_incendio_3>
 
-==== Rivelazione ed allarme <ch_alberghi_rivelazione_ed_allarme>
+==== Rivelazione ed allarme
 
-+ In relazione al tipo di aree presenti, l'attività deve essere dotata di misure di rivelazione ed allarme (@ch_irai) secondo i livelli di prestazione di cui a @ref_v05_reftable5.
++ In relazione al tipo di aree presenti, l'attività deve essere dotata di misure di rivelazione ed allarme (@ch_irai) secondo i livelli di prestazione di cui a @tab_v05_rivelazione_allarme.
 + Per il livello di prestazione~IV deve essere sempre previsto sistema EVAC.
 + Nelle aree TC dove sono installati apparecchi a fiamma libera (es.~camini, stufe,~...) la funzione A (@ch_irai) deve comprendere anche rivelatori di monossido di carbonio.
 
@@ -227,15 +227,15 @@ TO: locali con affollamento \>~100 persone;
     )[[1] Le funzioni E, F, G ed H devono essere automatiche su comando della centrale o con centrali autonome di azionamento asservite alla centrale master.],
   ),
   caption: [Livelli di prestazione per rivelazione ed allarme],
-) <ref_v05_reftable5>
+) <tab_v05_rivelazione_allarme>
 
-==== Sicurezza degli impianti tecnologici e di servizio <ch_alberghi_sicurezza_degli_impianti_tecnologici_e_di_servizio>
+==== Sicurezza degli impianti tecnologici e di servizio
 
 + I gas refrigeranti negli impianti di climatizzazione e condizionamento (@ch_sicurezza_impianti) inseriti in aree TA, TB, TC o TO devono essere classificati A1 o A2L secondo ISO~817.
 
 === Opera da costruzione con un numero di posti letto ≤~25 <ch_alberghi_opera_da_costruzione_con_un_numero_di_posti_letto_25>
 
-+ Le misure antincendio per le aree TB e TC si applicano con i livelli di prestazione indicati in @ref_v05_reftable6.
++ Le misure antincendio per le aree TB e TC si applicano con i livelli di prestazione indicati in @tab_opera_costruzione_numero_posti_letto_25.
 + Per le aree~TM, TK, TT e TZ si applicano le misure di cui al comma~1 integrate da quelle derivanti da una specifica valutazione del rischio.
 
 
@@ -258,4 +258,4 @@ TO: locali con affollamento \>~100 persone;
     )[[1] Nelle aree~TC si applica quanto indicato a @ch_alberghi_reazione_al_fuoco comma~1. \\ [2] La classe di resistenza al fuoco deve essere ≥~30, oppure ≥~15 nel caso indicato a @ch_alberghi_resistenza_al_fuoco. \\ [3] Livello di prestazione da determinare in funzione del numero di posti letto complessivo per l'intera attività.],
   ),
   caption: [Livelli di prestazione per attività in opere da costruzione con posti letto~≤~25],
-) <ref_v05_reftable6>
+) <tab_opera_costruzione_numero_posti_letto_25>

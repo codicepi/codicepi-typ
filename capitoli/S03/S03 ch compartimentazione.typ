@@ -1,12 +1,11 @@
 #import "../../codicepi-template.typ": (
-  qty, nota, qty, ta-criteri-attribuzione, ta-livelli-prestazione, ta-soluzioni-alternative, tf, th, Rvita, Rambiente,  qfd,
-  qf,
-
+  qty, nota, qty, tab-criteri-attribuzione, tab-livelli-prestazione, tab-soluzioni-alternative, tf, th, Rvita,
+  Rambiente, qfd, qf,
 )
 
 == Compartimentazione <ch_compartimentazione>
 
-=== Premessa <ch_compartimentazione_premessa>
+=== Premessa
 
 + La finalità della _compartimentazione_ è di limitare la propagazione dell'incendio e dei suoi effetti:
   + verso altre attività, afferenti ad altro _responsabile dell'attività_ o di diversa _tipologia;_
@@ -17,12 +16,12 @@
   + interposizione di distanze di separazione, tra opere da costruzione o altri bersagli combustibili, anche ubicati in spazio a cielo libero.
 
 
-=== Livelli di prestazione <ch_compartimentazione_livelli_di_prestazione>
+=== Livelli di prestazione
 
-+ @ref_s03_reftable0 riporta i livelli di prestazione attribuibili alle _opere da costruzione_ per la presente misura antincendio.
++ @tab_s03_livelli_prestazione riporta i livelli di prestazione attribuibili alle _opere da costruzione_ per la presente misura antincendio.
 
 
-#ta-livelli-prestazione(
+#tab-livelli-prestazione(
   [I],
   [Nessun requisito],
   [II],
@@ -30,14 +29,14 @@
   [III],
   [È contrastata per un periodo congruo con la durata dell'incendio: \ la propagazione dell'incendio verso altre attività; \ la propagazione dell'incendio e dei fumi freddi all'interno della stessa attività.],
   caption: [Livelli di prestazione],
-) <ref_s03_reftable0>
+) <tab_s03_livelli_prestazione>
 
-=== Criteri di attribuzione dei livelli di prestazione <ch_compartimentazione_criteri_di_attribuzione_dei_livelli_di_prestazione>
+=== Criteri di attribuzione dei livelli di prestazione
 
-+ @ref_s03_reftable1 riporta i criteri _generalmente accettati_ per l'attribuzione dei singoli livelli di prestazione.
++ @tab_s03_criteri_attribuzione_livelli_prestazione riporta i criteri _generalmente accettati_ per l'attribuzione dei singoli livelli di prestazione.
 
 
-#ta-criteri-attribuzione(
+#tab-criteri-attribuzione(
   [I],
   [Non ammesso nelle attività soggette],
   [II],
@@ -45,13 +44,13 @@
   [III],
   [In relazione alle risultanze della valutazione del rischio nell'ambito e in ambiti limitrofi della stessa attività (es.~attività con elevato affollamento, attività con geometria complessa o piani interrati, elevato carico di incendio specifico #qf, presenza di sostanze o miscele pericolose in quantità significative, presenza di lavorazioni pericolose ai fini dell'incendio, ...). \ Si può applicare in particolare ove sono presenti compartimenti con profilo di rischio #Rvita compreso in D1, D2, Cii2, Cii3, Ciii2, Ciii3, per proteggere gli occupanti che dormono o che ricevono cure mediche.],
   caption: [Criteri di attribuzione dei livelli di prestazione],
-) <ref_s03_reftable1>
+) <tab_s03_criteri_attribuzione_livelli_prestazione>
 
-=== Soluzioni progettuali <ch_compartimentazione_soluzioni_progettuali>
+=== Soluzioni progettuali
 
 #nota[Il livello di prestazione~I della presente misura antincendio non richiede l'applicazione di soluzioni progettuali.]
 
-==== Soluzioni conformi per il livello di prestazione II <ch_compartimentazione_soluzioni_conformi_ii>
+==== Soluzioni conformi per il livello di prestazione II
 
 + Al fine di limitare la propagazione dell'incendio _verso altre attività_ deve essere impiegata almeno una delle seguenti soluzioni conformi:
   + inserire le diverse attività in compartimenti antincendio distinti, come descritto in @ch_compartimentazione_caratteristiche_generali ed~@ch_compartimentazione_progettazione_dei_compartimenti_antincendio, con le caratteristiche di cui a @ch_compartimentazione_realizzazione_dei_compartimenti_antincendio;
@@ -64,18 +63,18 @@
 + L'_ubicazione_ delle diverse attività nella stessa opera da costruzione deve essere stabilita secondo i criteri di cui a @ch_compartimentazione_ubicazione.
 + Sono ammesse _comunicazioni_ tra le diverse attività presenti nella stessa opera da costruzione, realizzate con le limitazioni e le modalità descritte a @ch_compartimentazione_comunicazioni.
 
-==== Soluzioni conformi per il livello di prestazione III <ch_compartimentazione_soluzioni_conformi_per_il_livello_di_prestazione_iii>
+==== Soluzioni conformi per il livello di prestazione III
 
 + Si applicano le soluzioni conformi per il livello di prestazione II, impiegando elementi a tenuta di fumo (S#sub[a]) per la realizzazione dei compartimenti antincendio.
 
-==== Soluzioni alternative <ch_compartimentazione_soluzioni_alternative>
+==== Soluzioni alternative
 
 + Sono ammesse _soluzioni alternative_ per tutti i livelli di prestazione.
 + Al fine di dimostrare il raggiungimento del _livello di prestazione_, il progettista deve impiegare uno dei metodi di @ch_progettazione_metodi.
-+ In @ref_s03_reftable2 sono riportate alcune modalità _generalmente accettate_ per la progettazione di soluzioni alternative. Il progettista può comunque impiegare modalità diverse da quelle elencate.
++ In @tab_s03_soluzioni_alternative sono riportate alcune modalità _generalmente accettate_ per la progettazione di soluzioni alternative. Il progettista può comunque impiegare modalità diverse da quelle elencate.
 
 
-#ta-soluzioni-alternative(
+#tab-soluzioni-alternative(
   [Caratteristiche dello spazio scoperto (@ch_compartimentazione_spazio_scoperto), del compartimento, del filtro (@ch_compartimentazione_filtro), dell'ubicazione (@ch_compartimentazione_ubicazione)],
   [Si dimostri, anche con modelli analitici, che non avviene propagazione dell'incendio e dei suoi effetti nella configurazione considerata.],
 
@@ -85,7 +84,7 @@
   [Distanza di separazione (@ch_compartimentazione_distanza_di_separazione_incendio) e suo calcolo (@ch_compartimentazione_distanza_di_separazione)],
   [Si dimostri che è limitata la propagazione dell'incendio e dei suoi effetti. Può essere applicata la stessa procedura analitica di @ch_compartimentazione_procedura_per_la_determinazione_analiticadella_distanza_di_separazione, impiegando ad esempio il valore di E#sub[soglia] adeguato al bersaglio effettivamente esposto all'incendio, il fattore di vista F#sub[2-1] e la piastra radiante corrispondente alla reale configurazione geometrica, la potenza termica radiante~E#sub[1] riferita all'incendio naturale. Possono essere anche impiegati modelli numerici di simulazione dell'incendio, dei suoi effluenti e dell'irraggiamento.],
   caption: [Modalità progettuali per soluzioni alternative],
-) <ref_s03_reftable2>
+) <tab_s03_soluzioni_alternative>
 
 === Caratteristiche generali <ch_compartimentazione_caratteristiche_generali>
 
@@ -102,7 +101,7 @@
 + La superficie lorda minima libera in pianta dello _spazio scoperto_ deve risultare al netto delle superfici aggettanti.
 + La minima distanza di #qty("3,50", "m") deve essere computata fra le pareti più vicine in caso di rientranze, fra parete e limite esterno della proiezione dell'aggetto in caso di sporgenza, fra i limiti esterni delle proiezioni di aggetti prospicienti.
 
-==== Compartimento <ch_compartimentazione_compartimento>
+==== Compartimento
 
 #nota[La funzione del _compartimento_ è di limitare la progressione dell'incendio all'interno delle opere da costruzione, relegandone gli effetti a spazi circoscritti per un lasso temporale prestabilito.]
 
@@ -121,7 +120,7 @@
   + il compartimento è separato con altri _compartimenti a prova di fumo_ dai compartimenti comunicanti da cui si intende garantire la protezione dall'ingresso di fumo.
 
 
-#nota[In @ref_s03_reftable4 sono riportati alcune applicazioni. Esempi di compartimento a prova di fumo sono: scala a prova di fumo, vano ascensore a prova di fumo,~...]
+#nota[In @tab_s03_segnaletica_2 sono riportati alcune applicazioni. Esempi di compartimento a prova di fumo sono: scala a prova di fumo, vano ascensore a prova di fumo,~...]
 
 ==== Filtro <ch_compartimentazione_filtro>
 
@@ -150,13 +149,13 @@
 
 + Per i varchi del _filtro a prova di fumo_ è ammesso l'impiego di chiusure E~30.
 
-==== Superfici vulnerabili di chiusura esterna del compartimento <ch_compartimentazione_superfici_vulnerabili_di_chiusura_esterna_del_compartimento>
+==== Superfici vulnerabili di chiusura esterna del compartimento
 
 + L'adozione di particolari tipi di superfici di chiusura verso l'esterno (es.~facciate continue, facciate ventilate, coperture,~...) non deve costituire pregiudizio per l'efficacia della compartimentazione di piano o di qualsiasi altra compartimentazione orizzontale e verticale presente all'interno dell'edificio.
 
-==== Segnaletica <ch_compartimentazione_segnaletica>
+==== Segnaletica
 
-+ Le porte tagliafuoco devono essere contrassegnate su entrambi i lati con segnale UNI EN ISO~7010-F007, riportante il messaggio _ "Porta tagliafuoco tenere chiusa"_ oppure _ "Porta tagliafuoco a chiusura automatica"_ se munite di _fermo elettromagnetico in apertura_ (@ref_s03_reftable3).
++ Le porte tagliafuoco devono essere contrassegnate su entrambi i lati con segnale UNI EN ISO~7010-F007, riportante il messaggio _ "Porta tagliafuoco tenere chiusa"_ oppure _ "Porta tagliafuoco a chiusura automatica"_ se munite di _fermo elettromagnetico in apertura_ (@tab_s03_segnaletica_1).
 
 
 #figure(
@@ -164,13 +163,13 @@
     columns: (1fr, 1fr),
     align: (left + horizon, left + horizon),
     table.header(
-      th[#image("assets/s03-01-10000000000004EF000006796FD002623A473B8C.jpg", width: 3cm)],
-      th[#image("assets/s03-02-10000000000004EF000006798E7859554EA67394.jpg", width: 3cm)],
+      th[#image("fig/tab_s03_segnaletica_1_1.jpg", width: 3cm)],
+      th[#image("fig/tab_s03_segnaletica_1_2.jpg", width: 3cm)],
     ),
     [F007 \ Porta tagliafuoco], [F007 \ Porta tagliafuoco dotata di fermo in apertura],
   ),
   caption: [_Tabella_ _S.3-4:_ _Esempi di segnali UNI EN ISO 7010-F007_],
-) <ref_s03_reftable3>
+) <tab_s03_segnaletica_1>
 
 
 #figure(
@@ -178,39 +177,39 @@
     columns: (1fr, 1fr),
     align: (left + horizon, left + horizon),
     table.header(
-      th[#image("assets/s03-03-100000010000029D000001BEEC12512257C55324.png", width: 1.2cm)],
+      th[#image("fig/tab_s03_segnaletica_2_1.png", width: 1.2cm)],
       th[Il compartimento 2 è a _prova di fumo_ proveniente dai compartimenti 1 e~3. \ I compartimenti 1 e 3 non sono a _prova di fumo_ proveniente dal compartimento~2. \ Il compartimento 1 è a _prova di fumo_ proveniente dal compartimento~3 e viceversa.],
     ),
-    [#image("assets/s03-04-100000010000029D000001BEEC12512257C55324.png", width: 1.2cm)],
+    [#image("fig/tab_s03_segnaletica_2_2.png", width: 1.2cm)],
     [Il compartimento 2 è a _prova di fumo_ proveniente dai compartimenti 1 e 3. \ I compartimenti 1 e 3 non sono _a prova di fumo_ proveniente dal compartimento~2. \ Il compartimento 1 è a _prova di fumo_ proveniente dal compartimento~3 e viceversa.],
 
-    [#image("assets/s03-05-100000010000029D000001BEEC12512257C55324.png", width: 1.202cm)],
+    [#image("fig/tab_s03_segnaletica_2_3.png", width: 1.202cm)],
     [Tutti i compartimenti sono a _prova di fumo_ proveniente dagli altri compartimenti.],
 
-    [#image("assets/s03-06-100000010000029D000001BEEC12512257C55324.png", width: 1.2cm)#image(
-        "assets/s03-07-100000010000029D000001BEEC12512257C55324.png",
+    [#image("fig/tab_s03_segnaletica_2_4.png", width: 1.2cm)#image(
+        "fig/tab_s03_segnaletica_2_5.png",
         width: 1.2cm,
       )],
     [Tutti i compartimenti sono a _prova di fumo_ proveniente dagli altri compartimenti.],
 
-    [#image("assets/s03-08-100000010000029D000001BEEC12512257C55324.png", width: 1.2cm)#image(
-        "assets/s03-09-100000010000029D000001BEEC12512257C55324.png",
+    [#image("fig/tab_s03_segnaletica_2_6.png", width: 1.2cm)#image(
+        "fig/tab_s03_segnaletica_2_7.png",
         width: 1.2cm,
       )],
     [I compartimenti 1 e 2 sono a _prova di fumo_ proveniente dal compartimento~3 e viceversa. \ Il compartimento 1 non è a _prova di fumo_ proveniente dal compartimento~2 e viceversa.],
 
-    [#image("assets/s03-10-100000010000029D000001BEEC12512257C55324.png", width: 1.2cm)],
+    [#image("fig/tab_s03_segnaletica_2_8.png", width: 1.2cm)],
     [Tutti i compartimenti sono a _prova di fumo_ proveniente dagli altri compartimenti.],
 
-    [#image("assets/s03-11-100000010000029D000001BEEC12512257C55324.png", width: 1.2cm)],
+    [#image("fig/tab_s03_segnaletica_2_9.png", width: 1.2cm)],
     [I compartimenti 2 e 3 sono a _prova di fumo_ proveniente dal compartimento~1 e viceversa. \ Il compartimento 2 non è a _prova di fumo_ proveniente dal compartimento~3 e viceversa.],
   ),
   caption: [Esempi di compartimenti a prova di fumo: viste in pianta e descrizione],
-) <ref_s03_reftable4>
+) <tab_s03_segnaletica_2>
 
 === Progettazione dei compartimenti antincendio <ch_compartimentazione_progettazione_dei_compartimenti_antincendio>
 
-==== Regole generali <ch_compartimentazione_regole_generali>
+==== Regole generali
 
 + Devono essere inseriti in compartimenti distinti:
   + _ciascun piano_ interrato e fuori terra di attività multipiano;
@@ -218,7 +217,7 @@
   + _altre attività_ ospitate nella medesima opera da costruzione.
 
 + È ammessa la presenza di _compartimenti multipiano_ alle condizioni indicate a @ch_compartimentazione_multipiano.
-+ La superficie lorda dei compartimenti non deve superare i valori massimi previsti in @ref_s03_reftable5.
++ La superficie lorda dei compartimenti non deve superare i valori massimi previsti in @tab_regole_generali.
 
 
 #figure(
@@ -270,12 +269,12 @@
     )[La massima superficie lorda è ridotta del #qty("50", "%"). per i compartimenti con #Rambiente significativo. \ [na] Non ammesso \ [1] Senza limitazione],
   ),
   caption: [Massima superficie lorda dei compartimenti in m#super[2]],
-) <ref_s03_reftable5>
+) <tab_regole_generali>
 
 ==== Compartimenti multipiano <ch_compartimentazione_multipiano>
 
-+ È ammessa la presenza di _compartimenti multipiano_ alle condizioni di @ref_s03_reftable6, in funzione del profilo di rischio #Rvita dei compartimenti e delle caratteristiche geometriche dell'opera da costruzione.
-+ Deve essere comunque rispettata la massima superficie lorda di compartimento di cui a @ref_s03_reftable5 ed i vincoli dettati dalle altre misure antincendio (es.~esodo, @ch_esodo).
++ È ammessa la presenza di _compartimenti multipiano_ alle condizioni di @tab_s03_compartimenti_multipiano_1, in funzione del profilo di rischio #Rvita dei compartimenti e delle caratteristiche geometriche dell'opera da costruzione.
++ Deve essere comunque rispettata la massima superficie lorda di compartimento di cui a @tab_regole_generali ed i vincoli dettati dalle altre misure antincendio (es.~esodo, @ch_esodo).
 
 
 #figure(
@@ -289,14 +288,14 @@
     [A1, A2],
     table.cell(
       rowspan: 3,
-    )[I piani a quota >~#qty("-5", "m") e ≤~#qty("12", "m") possono essere inseriti in uno o più compartimenti multipiano (Esempio in @ref_s03_reftable7)],
+    )[I piani a quota >~#qty("-5", "m") e ≤~#qty("12", "m") possono essere inseriti in uno o più compartimenti multipiano (Esempio in @tab_s03_compartimenti_multipiano_2)],
     [Nessuna],
     [A3, B1, B2, \ Cii1, Cii2, Ciii1, Ciii2], [[1], [2]],
     [B3], [[3]],
     [A1, A2],
     table.cell(
       rowspan: 2,
-    )[I piani a quota >~#qty("12", "m") e ≤~#qty("32", "m") possono essere inseriti in uno o più compartimenti multipiano, con massimo dislivello tra i piani inseriti ≤~#qty("7", "m") (Esempio in @ref_s03_reftable7)],
+    )[I piani a quota >~#qty("12", "m") e ≤~#qty("32", "m") possono essere inseriti in uno o più compartimenti multipiano, con massimo dislivello tra i piani inseriti ≤~#qty("7", "m") (Esempio in @tab_s03_compartimenti_multipiano_2)],
     [[3]],
     [B1, B2], [[3], [4]],
     table.cell(
@@ -304,7 +303,7 @@
     )[[1] Rivelazione ed allarme di livello di prestazione~III (@ch_irai) \ [2] Se #qf <~#qty("600", "MJ/m^2"), controllo dell'incendio di livello di prestazione~III, altrimenti IV (@ch_controllo_incendio) \ [3] Rivelazione ed allarme di livello di prestazione~IV (@ch_irai) \ [4] Controllo dell'incendio di livello di prestazione~IV (@ch_controllo_incendio).],
   ),
   caption: [Condizioni per la realizzazione di compartimenti multipiano],
-) <ref_s03_reftable6>
+) <tab_s03_compartimenti_multipiano_1>
 
 
 #figure(
@@ -317,11 +316,11 @@
     ),
   ),
   caption: [Esempi di compartimenti multipiano],
-) <ref_s03_reftable7>
+) <tab_s03_compartimenti_multipiano_2>
 
 === Realizzazione dei compartimenti antincendio <ch_compartimentazione_realizzazione_dei_compartimenti_antincendio>
 
-==== Determinazione della classe di resistenza al fuoco <ch_compartimentazione_determinazione_della_classe_di_resistenza_al_fuoco>
+==== Determinazione della classe di resistenza al fuoco
 
 + La classe di resistenza al fuoco minima di ogni compartimento è determinata secondo quanto previsto in @ch_resistenza_al_fuoco. \ Nel caso in cui il carico di incendio specifico di progetto #qfd non imponga una classe minima di resistenza al fuoco, non è richiesto il compartimento, a meno che non sia altrimenti espressamente prescritta una classe minima di resistenza al fuoco.
 
@@ -331,9 +330,9 @@
 
 #nota[L'obiettivo è di proteggere l'attività dai _terzi confinanti_ mediante elementi di separazione dotati di un livello minimo di resistenza al fuoco.]
 
-==== Selezione delle prestazioni degli elementi <ch_compartimentazione_prestazioni>
+==== Selezione delle prestazioni degli elementi
 
-+ Le prestazioni degli elementi di compartimentazione sono selezionate secondo i criteri di impiego riportati a @ref_s03_reftable8.
++ Le prestazioni degli elementi di compartimentazione sono selezionate secondo i criteri di impiego riportati a @tab_selezione_prestazioni_elementi.
 + Tutte le chiusure dei varchi di comunicazione tra compartimenti devono possedere analoga classe di resistenza al fuoco ed essere munite di _dispositivo di autochiusura_ (es.~porte) o essere mantenute permanentemente chiuse (es.~sportelli di cavedi impiantistici).
 + Tutte le chiusure dei varchi tra compartimenti e vie di esodo di una stessa attività dovrebbero essere almeno a tenuta (E) ed a tenuta di fumi freddi (S#sub[a]). Non è normalmente richiesto il requisito di isolamento (I) e di irraggiamento (W).
 + Le porte tagliafuoco installate lungo le principali vie di passaggio degli occupanti dovrebbero essere preferibilmente munite di _fermo elettromagnetico in apertura_, asservito ad IRAI.
@@ -361,9 +360,9 @@
     [S], [Tenuta di fumo], [Contenimento di fumi e gas freddi],
   ),
   caption: [Criteri di scelta delle principali prestazioni degli elementi di compartimentazione],
-) <ref_s03_reftable8>
+) <tab_selezione_prestazioni_elementi>
 
-==== Continuità dei compartimenti <ch_compartimentazione_continuit_dei_compartimenti>
+==== Continuità dei compartimenti
 
 + Le chiusure d'ambito orizzontali e verticali dei compartimenti devono formare una barriera continua ed uniforme contro la propagazione degli effetti dell'incendio, ad esempio nel caso di:
   + _giunzioni_ tra gli elementi di compartimentazione,
@@ -406,25 +405,25 @@
 + Nel presente paragrafo si illustrano i metodi per determinare la _distanza di separazione_ d in spazio a cielo libero tra _sorgente_ e _bersaglio_, che consente di limitare ad una soglia prefissata E#sub[soglia] l'irraggiamento termico incidente sul _bersaglio_, prodotto dall'incendio della _sorgente_ considerata.
 + Si definiscono _elementi radianti_ le aperture ed i rivestimenti della facciata della sorgente tramite i quali viene emesso verso l'esterno il flusso di energia radiante dell'incendio (es.~finestre, porte-finestre, rivestimenti di facciata combustibili, pannellature metalliche, vetrate, aperture in genere,~...).
 + Il _piano radiante_ è una delle superfici convenzionali della sorgente. Il progettista individua, per ciascuna opera da costruzione, uno o più piani radianti rispetto ai quali determinare le distanze di separazione.
-+ Per determinare ciascun piano radiante, si approssimano le chiusure d'ambito dell'opera da costruzione sorgente con piani verticali tangenti e non intersecanti la costruzione stessa come mostrato nell'@ref_s03_refillustration0. A tal fine possono essere omessi gli elementi aggettanti incombustibili (es.~sbalzi aperti, balconi, sporti di gronda,~...). Eventuali arretramenti della facciata possono essere considerati a livello della facciata stessa.
-+ Come mostrato nell'@ref_s03_refillustration1, sul piano radiante si proiettano ortogonalmente dalla sorgente:
++ Per determinare ciascun piano radiante, si approssimano le chiusure d'ambito dell'opera da costruzione sorgente con piani verticali tangenti e non intersecanti la costruzione stessa come mostrato nell'@fig_determinazione_piano_radiante_vista_pianta_costruzioni. A tal fine possono essere omessi gli elementi aggettanti incombustibili (es.~sbalzi aperti, balconi, sporti di gronda,~...). Eventuali arretramenti della facciata possono essere considerati a livello della facciata stessa.
++ Come mostrato nell'@fig_determinazione_piastre_radianti_vista_pianta_frontale, sul piano radiante si proiettano ortogonalmente dalla sorgente:
   + la geometria degli elementi radianti;
   + i confini di compartimentazione (es.~solai resistenti al fuoco, pareti resistenti al fuoco, ...).
 
 + È definita _piastra radiante_ ciascuna porzione del _piano radiante_ impiegata per il calcolo semplificato dell'irraggiamento termico dalla sorgente a bersaglio. Per ciascun piano radiante sono individuate dal progettista una o più piastre radianti.
 
 #figure(
-  image("assets/s03-illustration-01.png", width: 100%),
+  image("fig/fig_determinazione_piano_radiante_vista_pianta_costruzioni.png", width: 100%),
   caption: [Determinazione del piano radiante, vista in pianta delle costruzioni],
-) <ref_s03_refillustration0>
+) <fig_determinazione_piano_radiante_vista_pianta_costruzioni>
 
 
-+ Per determinare le piastre radianti, in ogni porzione di piano radiante delimitata dalle proiezioni dei confini di compartimentazione, si esegue l'inviluppo delle proiezioni degli elementi radianti prima definiti per mezzo di rettangoli di base B#sub[i] ed altezza H#sub[i], come mostrato nell'@ref_s03_refillustration1 ed~@ref_s03_refillustration2. Tali rettangoli così ottenuti rappresentano le _piastre radianti_ relative al _piano radiante_ in esame.
-+ Per ciascuna _piastra radiante_ si esegue il calcolo della _percentuale di foratura_ p#sub[i], come mostrato nell'@ref_s03_refillustration2, il cui valore non può comunque risultare <~0,2:
++ Per determinare le piastre radianti, in ogni porzione di piano radiante delimitata dalle proiezioni dei confini di compartimentazione, si esegue l'inviluppo delle proiezioni degli elementi radianti prima definiti per mezzo di rettangoli di base B#sub[i] ed altezza H#sub[i], come mostrato nell'@fig_determinazione_piastre_radianti_vista_pianta_frontale ed~@fig_esempio_percentuale_foratura_esima_piastra_radiante_vista_frontale. Tali rettangoli così ottenuti rappresentano le _piastre radianti_ relative al _piano radiante_ in esame.
++ Per ciascuna _piastra radiante_ si esegue il calcolo della _percentuale di foratura_ p#sub[i], come mostrato nell'@fig_esempio_percentuale_foratura_esima_piastra_radiante_vista_frontale, il cui valore non può comunque risultare <~0,2:
 
 $
   p_(i) = S_("rad",i) / S_("pr",i)
-$ <ref_s03_reftext0>
+$
 
 con:
 
@@ -435,17 +434,17 @@ S#sub[rad,i] superficie complessiva delle proiezioni degli _elementi radianti_ c
 S#sub[pr,i] superficie complessiva della i-esima piastra radiante.
 
 #figure(
-  image("assets/s03-illustration-02.png", width: 100%),
+  image("fig/fig_determinazione_piastre_radianti_vista_pianta_frontale.png", width: 100%),
   caption: [Determinazione delle piastre radianti, vista in pianta e frontale],
-) <ref_s03_refillustration1>
+) <fig_determinazione_piastre_radianti_vista_pianta_frontale>
 
 
 + Qualora la sorgente non abbia pareti laterali (es.~tettoia, deposito di materiale combustibile all'aperto,~...) la percentuale di foratura p#sub[i] è assunta pari ad~1.
 
 #figure(
-  image("assets/s03-illustration-03.png", width: 100%),
+  image("fig/fig_esempio_percentuale_foratura_esima_piastra_radiante_vista_frontale.png", width: 100%),
   caption: [Esempio percentuale di foratura della i-esima piastra radiante, vista frontale],
-) <ref_s03_refillustration2>
+) <fig_esempio_percentuale_foratura_esima_piastra_radiante_vista_frontale>
 
 
 ==== Procedura per la determinazione tabellare \ della distanza di separazione <ch_compartimentazione_procedura_per_la_determinazione_tabellaredella_distanza_di_separazione>
@@ -456,7 +455,7 @@ S#sub[pr,i] superficie complessiva della i-esima piastra radiante.
 
 $
   d_(i) = α_(i) p_(i) + β_(i)
-$ <ref_s03_reftext1>
+$
 
 con:
 
@@ -464,7 +463,7 @@ d#sub[i] distanza di separazione [m]
 
 p#sub[i] percentuale di foratura per l'i-esima piastra radiante
 
-α#sub[i], β#sub[i] coefficienti ricavati alternativamente da @ref_s03_reftable9 o @ref_s03_reftable10 in relazione al carico di incendio specifico #qf nella porzione d'edificio retrostante l'i-esima piastra radiante ed alle dimensioni della piastra radiante B#sub[i] ed H#sub[i].
+α#sub[i], β#sub[i] coefficienti ricavati alternativamente da @tab_s03_procedura_determinazione_analitica_distanza_separazione_1 o @tab_s03_procedura_determinazione_analitica_distanza_separazione_2 in relazione al carico di incendio specifico #qf nella porzione d'edificio retrostante l'i-esima piastra radiante ed alle dimensioni della piastra radiante B#sub[i] ed H#sub[i].
 
 + Qualora il compartimento retrostante l'i-esima piastra radiante sia dotato di misure di controllo dell'incendio di livello di prestazione~IV (@ch_controllo_incendio), la relativa distanza di separazione d#sub[i] può essere dimezzata.
 + Ai fini della procedura tabellare, la _distanza di separazione_ d in spazio a cielo libero tra sorgente e bersaglio è assunta pari al massimo dei valori delle distanze d#sub[i] ottenute per tutte le _piastre radianti_ relative al _piano radiante_ in esame.
@@ -477,7 +476,7 @@ p#sub[i] percentuale di foratura per l'i-esima piastra radiante
 
 $
   F_(2-1) dot E_(1) dot ε_(f) < E_("soglia")
-$ <ref_s03_reftext2>
+$
 
 con:
 
@@ -493,11 +492,11 @@ E#sub[soglia] soglia di irraggiamento dell'incendio sul bersaglio [kW/m#super[2]
 
 $
   F_(2-1) = 2/pi (X/sqrt(1+X^2) arctan(Y/sqrt(1+X^2)) + Y/sqrt(1+Y^2) arctan(X/sqrt(1+Y^2)))
-$ <ref_s03_reftext3>
+$
 
 $
   X = (B_i dot p_i)/(2 d_i), Y = H_i/(2 d_i)
-$ <ref_s03_reftext4>
+$
 
 con:
 
@@ -510,38 +509,38 @@ p#sub[i] percentuale di foratura dell'i-esima piastra radiante
 d#sub[i] distanza tra l'i-esima piastra radiante ed il bersaglio [m]
 
 #figure(
-  image("assets/s03-illustration-04.png", width: 100%),
+  image("fig/fig_schematizzazione_piastra_radiante.png", width: 100%),
   caption: [Schematizzazione della piastra radiante],
-) <ref_s03_refillustration3>
+)
 
 
 + La potenza termica radiante dell'incendio convenzionale E#sub[1] è imposta come segue in funzione del carico di incendio specifico~#qf del compartimento retrostante l'i-esima piastra radiante: \ se #qf >~#qty("1200", "MJ/m^2"):
 
 $
   E_(1) = σ dot T^(4) = 5,67 dot 10^(-8 ) dot (1000 + 273,16)^(4) = 149 "kW"/m^(2)
-$ <ref_s03_reftext5>
+$
 
 
 $
   E_(1) = σ dot T^(4) = 5,67 dot 10^(-8 ) dot (800 + 273,16)^(4 )= 75 "kW"/m^(2)
-$ <ref_s03_reftext6>
+$
 
 + L'emissività della fiamma ε#sub[f] è ricavata dalla seguente relazione:
 
 $
   epsilon_f = 1 - e^(-0.3 dot d_f)
-$ <ref_s03_reftext7>
+$
 
 con:
 
 d#sub[f] spessore della fiamma, pari a 2/3 dell'altezza del varco da cui esce la fiamma [m]
 
-#nota[Si specifica che per ricavare i valori di @ref_s03_reftable9 e~@ref_s03_reftable10 riferite alla _procedura tabellare_ si è posto d#sub[f] pari a #qty("2", "m").]
+#nota[Si specifica che per ricavare i valori di @tab_s03_procedura_determinazione_analitica_distanza_separazione_1 e~@tab_s03_procedura_determinazione_analitica_distanza_separazione_2 riferite alla _procedura tabellare_ si è posto d#sub[f] pari a #qty("2", "m").]
 
 + Qualora il compartimento retrostante l'i-esima piastra radiante sia dotato di misure di controllo dell'incendio di livello di prestazione~IV (@ch_controllo_incendio), la relativa distanza di separazione d#sub[i] può essere dimezzata.
 + Ai fini della presente procedura analitica, la _distanza di separazione_ d in spazio a cielo libero tra sorgente e bersaglio è assunta pari al massimo dei valori delle distanze d#sub[i] ottenute per tutte le _piastre radianti_ relative al _piano radiante_ in esame.
 
-#nota[La distanza di separazione calcolata con metodo analitico può differire da quella ottenuta con il metodo tabellare di cui a @ch_compartimentazione_procedura_per_la_determinazione_tabellaredella_distanza_di_separazione, a causa delle approssimazioni introdotte in @ref_s03_reftable9 e~@ref_s03_reftable10.]
+#nota[La distanza di separazione calcolata con metodo analitico può differire da quella ottenuta con il metodo tabellare di cui a @ch_compartimentazione_procedura_per_la_determinazione_tabellaredella_distanza_di_separazione, a causa delle approssimazioni introdotte in @tab_s03_procedura_determinazione_analitica_distanza_separazione_1 e~@tab_s03_procedura_determinazione_analitica_distanza_separazione_2.]
 
 
 #figure(
@@ -873,7 +872,7 @@ d#sub[f] spessore della fiamma, pari a 2/3 dell'altezza del varco da cui esce la
     )[Per valori di B#sub[i] e H#sub[i] intermedi a quelli riportati in tabella si approssima al valore immediatamente successivo. In alternativa può essere impiegata iterativamente la procedura analitica di cui a @ch_compartimentazione_procedura_per_la_determinazione_analiticadella_distanza_di_separazione.],
   ),
   caption: [Coefficienti α e β per attività con carico di incendio specifico #qf~>~#qty("1200", "MJ/m^2")],
-) <ref_s03_reftable9>
+) <tab_s03_procedura_determinazione_analitica_distanza_separazione_1>
 
 
 #figure(
@@ -1205,9 +1204,9 @@ d#sub[f] spessore della fiamma, pari a 2/3 dell'altezza del varco da cui esce la
     )[Per valori di B#sub[i] e Hi intermedi a quelli riportati in tabella si approssima al valore immediatamente successivo. In alternativa può essere impiegata iterativamente la procedura analitica di cui a @ch_compartimentazione_procedura_per_la_determinazione_analiticadella_distanza_di_separazione.],
   ),
   caption: [Coefficienti α e β per attività con carico di incendio specifico #qf~≤~#qty("1200", "MJ/m^2")],
-) <ref_s03_reftable10>
+) <tab_s03_procedura_determinazione_analitica_distanza_separazione_2>
 
-=== Riferimenti <ch_compartimentazione_riferimenti>
+=== Riferimenti
 
 + Si indicano i seguenti riferimenti in merito alla realizzazione di compartimenti antincendio:
   + Eurocodice 1, UNI EN 1991-1-2;

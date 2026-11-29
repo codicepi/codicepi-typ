@@ -1,12 +1,11 @@
 #import "../../codicepi-template.typ": (
-  qty,
-  Rambiente, Rbeni, Rvita, delta-alpha, delta-occ, h, metri-quadrati, nota, qf, ref-num, t-alpha, tf, th,
+  Rambiente, Rbeni, Rvita, delta-alpha, delta-occ, h, nota, qf, qty, ref-num, t-alpha, tf, th,
 )
 
 
 == Determinazione dei profili di rischio delle attività <ch_profili_di_rischio>
 
-=== Definizione dei profili di rischio <ch_profili_di_rischio_definizione>
+=== Definizione dei profili di rischio
 
 + Al fine di descrivere sinteticamente la tipologia di rischio di incendio dell'attività si definiscono le seguenti tipologie di _profilo di rischio_:
 
@@ -38,7 +37,7 @@
 
   #nota[Per "_prevalente_" si intende la caratteristica rappresentativa del rischio di incendio in qualsiasi condizione d'esercizio. Ad esempio, la presenza nelle attività civili di limitate quantità di prodotti infiammabili per la pulizia adeguatamente stoccati non è considerata significativa e dunque neanche prevalente.]
 
-  Le Tabelle #ref-num(<ta_profili_occupanti>) e #ref-num(<ta_velocita_crescita>) guidano il progettista nella selezione dei fattori #delta-occ e #delta-alpha.
+  Le Tabelle #ref-num(<tab_g03_profili_rischio_rvita_alcune_tipologie_destinazione_d_uso_1>) e #ref-num(<tab_g03_profili_rischio_rvita_alcune_tipologie_destinazione_d_uso_2>) guidano il progettista nella selezione dei fattori #delta-occ e #delta-alpha.
 
 + Il progettista può selezionare il valore di #t-alpha anche ricorrendo ad una delle seguenti opzioni:
 
@@ -49,11 +48,11 @@
 
 + Il valore di #delta-alpha, valutato in assenza di sistemi di controllo dell'incendio, può essere ridotto di un livello se l'attività è servita da misure di controllo dell'incendio di livello di prestazione V (@ch_controllo_incendio).
 
-+ Il valore di #Rvita è determinato come combinazione di #delta-occ e #delta-alpha, come da @ta_determinazione_rvita.
++ Il valore di #Rvita è determinato come combinazione di #delta-occ e #delta-alpha, come da @tab_g03_profili_rischio_rvita_alcune_tipologie_destinazione_d_uso_3.
 
-==== Profili di rischio #Rvita per alcune tipologie di destinazione d'uso <ch_profili_di_rischio_vita_destinazioni_uso>
+==== Profili di rischio #Rvita per alcune tipologie di destinazione d'uso
 
-+ In @ta_rvita_destinazioni_uso si riporta un'indicazione, non esaustiva, sul profilo di rischio #Rvita per le tipologie di destinazione d'uso (_occupancy_) più comuni. Qualora il progettista scelga valori diversi da quelli proposti, è tenuto a indicare le motivazioni della scelta nei documenti progettuali.
++ In @tab_g03_profili_rischio_rvita_alcune_tipologie_destinazione_d_uso_4 si riporta un'indicazione, non esaustiva, sul profilo di rischio #Rvita per le tipologie di destinazione d'uso (_occupancy_) più comuni. Qualora il progettista scelga valori diversi da quelli proposti, è tenuto a indicare le motivazioni della scelta nei documenti progettuali.
 
 + Ove non previsto nel presente documento, per i compartimenti aventi #Rvita compreso in Ci1, Ci2, Ci3, possono assumersi a riferimento i livelli di prestazione e le soluzioni progettuali rispettivamente per Cii1, Cii2, Cii3, tenendo conto della maggiore familiarità degli occupanti con l'attività e dello specifico rischio di incendio.
 
@@ -87,7 +86,7 @@
       ),
     ),
     caption: [Caratteristiche prevalenti degli occupanti],
-  ) <ta_profili_occupanti>
+  ) <tab_g03_profili_rischio_rvita_alcune_tipologie_destinazione_d_uso_1>
 
   #figure(
     table(
@@ -96,7 +95,7 @@
       table.header(th[#delta-alpha], th[#t-alpha [1]], th[Criteri]),
       [1],
       [#qty("600", "s") \ lenta],
-      [Ambiti di attività con carico di incendio specifico #qf ≤ #qty("200", "MJ")/#metri-quadrati, oppure ove siano presenti prevalentemente materiali o altri combustibili che contribuiscono in modo trascurabile all'incendio.],
+      [Ambiti di attività con carico di incendio specifico #qf ≤ #qty("200", "MJ/m^2"), oppure ove siano presenti prevalentemente materiali o altri combustibili che contribuiscono in modo trascurabile all'incendio.],
 
       [2],
       [#qty("300", "s") \ media],
@@ -128,7 +127,7 @@
 
       table.footer(
         tf(colspan: 3)[
-          A meno di valutazioni più approfondite da parte del progettista (es.~dati di letteratura, misure dirette, ...), si ritengono non significative ai fini della presente classificazione almeno le quantità di materiali nei compartimenti con carico di incendio specifico #qf ≤ #qty("200", "MJ")/#metri-quadrati. // FIXME
+          A meno di valutazioni più approfondite da parte del progettista (es.~dati di letteratura, misure dirette, ...), si ritengono non significative ai fini della presente classificazione almeno le quantità di materiali nei compartimenti con carico di incendio specifico #qf ≤ #qty("200", "MJ/m^2").
 
           [1] Velocità caratteristica prevalente di crescita dell'incendio.
 
@@ -137,7 +136,7 @@
       ),
     ),
     caption: [Velocità caratteristica prevalente di crescita dell'incendio],
-  ) <ta_velocita_crescita>
+  ) <tab_g03_profili_rischio_rvita_alcune_tipologie_destinazione_d_uso_2>
 
   #figure(
     table(
@@ -175,7 +174,7 @@
       ),
     ),
     caption: [Determinazione di #Rvita],
-  ) <ta_determinazione_rvita>
+  ) <tab_g03_profili_rischio_rvita_alcune_tipologie_destinazione_d_uso_3>
 
   #figure(
     table(
@@ -208,12 +207,12 @@
       [Stazione ferroviaria, aeroporto, stazione metropolitana], [E2],
       table.footer(
         tf(colspan: 2)[
-          [1] Per raggiungere un valore ammesso fra quelli indicati alla @ta_determinazione_rvita, #delta-alpha può essere ridotto di un livello come specificato nel comma 3 del @ch_profili_di_rischio_vita_determinazione.
+          [1] Per raggiungere un valore ammesso fra quelli indicati alla @tab_g03_profili_rischio_rvita_alcune_tipologie_destinazione_d_uso_3, #delta-alpha può essere ridotto di un livello come specificato nel comma 3 del @ch_profili_di_rischio_vita_determinazione.
         ],
       ),
     ),
     caption: [Profilo di rischio #Rvita per alcune tipologie di destinazione d'uso],
-  ) <ta_rvita_destinazioni_uso>
+  ) <tab_g03_profili_rischio_rvita_alcune_tipologie_destinazione_d_uso_4>
 
 === Profilo di rischio #Rbeni <ch_profili_di_rischio_beni>
 
@@ -228,7 +227,7 @@
 
     #nota[Su richiesta del responsabile dell'attività, in aggiunta agli obblighi normativi, il progettista può incrementare il valore del profilo di rischio #Rbeni al fine di garantire obiettivi di sicurezza antincendio come la _continuità d'esercizio_ a seguito d'incendio.]
 
-+ La @ta_determinazione_rbeni guida il progettista nella determinazione del profilo di rischio #Rbeni.
++ La @tab_profilo_rischio_rbeni guida il progettista nella determinazione del profilo di rischio #Rbeni.
 
   #figure(
     table(
@@ -245,7 +244,7 @@
       [Sì], [$"R"_"beni" = 3$], [$"R"_"beni" = 4$],
     ), // FIXME No/Sì in grigio
     caption: [Determinazione di #Rbeni],
-  ) <ta_determinazione_rbeni>
+  ) <tab_profilo_rischio_rbeni>
 
 === Profilo di rischio #Rambiente <ch_profili_di_rischio_ambiente>
 
@@ -268,7 +267,7 @@
 
 + Le operazioni di soccorso condotte dal Corpo nazionale dei Vigili del fuoco sono escluse dalla valutazione di cui al comma 1.
 
-=== Riferimenti <ch_profili_di_rischio_riferimenti>
+=== Riferimenti
 
 + Si indicano i seguenti riferimenti:
 

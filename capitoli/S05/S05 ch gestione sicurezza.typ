@@ -1,20 +1,20 @@
 #import "../../codicepi-template.typ": (
-  Rambiente, Rbeni, Rvita, nota, qf, qty, ta-criteri-attribuzione, ta-livelli-prestazione, ta-soluzioni-alternative, tf,
-  th,
+  Rambiente, Rbeni, Rvita, nota, qf, qty, tab-criteri-attribuzione, tab-livelli-prestazione, tab-soluzioni-alternative,
+  tf, th,
 )
 
 == Gestione della sicurezza antincendio <ch_gestione_sicurezza>
 
-=== Premessa <ch_gestione_della_sicurezza_antincendio_premessa>
+=== Premessa
 
 + La _gestione della sicurezza antincendio_ (GSA) rappresenta la misura antincendio organizzativa e gestionale dell'attività atta a garantirne, nel tempo, un adeguato livello di sicurezza in caso di incendio.
 
-=== Livelli di prestazione <ch_gestione_della_sicurezza_antincendio_livelli_di_prestazione>
+=== Livelli di prestazione
 
-+ @ref_s05_reftable0 riporta i livelli di prestazione attribuibili all'_attività_ per la presente misura antincendio.
++ @tab_s05_livelli_prestazione riporta i livelli di prestazione attribuibili all'_attività_ per la presente misura antincendio.
 
 
-#ta-livelli-prestazione(
+#tab-livelli-prestazione(
   [I],
   [Gestione della sicurezza antincendio per il mantenimento delle condizioni di esercizio e di risposta all'emergenza],
 
@@ -24,14 +24,14 @@
   [III],
   [Gestione della sicurezza antincendio per il mantenimento delle condizioni di esercizio e di risposta all'emergenza con struttura di supporto dedicata],
   caption: [Livelli di prestazione],
-) <ref_s05_reftable0>
+) <tab_s05_livelli_prestazione>
 
-=== Criteri di attribuzione dei livelli di prestazione <ch_gestione_della_sicurezza_antincendio_criteri_di_attribuzione_dei_livelli_di_prestazione>
+=== Criteri di attribuzione dei livelli di prestazione
 
-+ @ref_s05_reftable1 riporta i criteri _generalmente accettati_ per l'attribuzione dei singoli livelli di prestazione.
++ @tab_s05_criteri_attribuzione_livelli_prestazione riporta i criteri _generalmente accettati_ per l'attribuzione dei singoli livelli di prestazione.
 
 
-#ta-criteri-attribuzione(
+#tab-criteri-attribuzione(
   [I],
   [Attività ove siano verificate _tutte_ le seguenti condizioni: \\ ● profili di rischio: \\ #h(1em)○ #Rvita compresi in A1, A2; \\ #h(1em)○ #Rbeni pari a 1; \\ #h(1em)○ #Rambiente non significativo; \\ ● non prevalentemente destinata ad occupanti con disabilità; \\ ● tutti i piani dell'attività situati a quota compresa tra #qty("-10", "m") e #qty("54", "m"); \\ ● carico di incendio specifico #qf ≤~#qty("1200", "MJ/m^2"); \\ ● non si detengono o trattano sostanze o miscele pericolose in quantità significative; \\ ● non si effettuano lavorazioni pericolose ai fini dell'incendio.],
 
@@ -40,13 +40,13 @@
   [III],
   [Attività ove sia verificato _almeno una_ delle seguenti condizioni: \\ ● profilo di rischio #Rbeni compreso in 3, 4; \\ ● se aperta al pubblico: affollamento complessivo >~300~occupanti; \\ ● se non aperta al pubblico: affollamento complessivo >~1000~occupanti; \\ ● numero complessivo di posti letto >~100 e profili di rischio #Rvita compresi in D1, D2, Ciii1, Ciii2, Ciii3; \\ ● si detengono o trattano sostanze o miscele pericolose in quantità significative ed affollamento complessivo >~25~occupanti; \\ ● si effettuano lavorazioni pericolose ai fini dell'incendio ed affollamento complessivo >~25~occupanti.],
   caption: [Criteri di attribuzione dei livelli di prestazione],
-) <ref_s05_reftable1>
+) <tab_s05_criteri_attribuzione_livelli_prestazione>
 
-=== Soluzioni progettuali <ch_gestione_della_sicurezza_antincendio_soluzioni_progettuali>
+=== Soluzioni progettuali
 
-==== Soluzioni conformi <ch_gestione_della_sicurezza_antincendio_soluzioni_conformi>
+==== Soluzioni conformi
 
-+ Le soluzioni conformi per ciascun livello di prestazione sono riportate in @ref_s05_reftable2, @ref_s05_reftable3 e @ref_s05_reftable4.
++ Le soluzioni conformi per ciascun livello di prestazione sono riportate in @tab_s05_soluzioni_conformi_1, @tab_s05_soluzioni_conformi_2 e @tab_s05_soluzioni_conformi_3.
 
 
 #figure(
@@ -64,7 +64,7 @@
     table.cell(colspan: 2)[[1] Solo se attività lavorativa],
   ),
   caption: [Soluzioni conformi per il livello di prestazione I],
-) <ref_s05_reftable2>
+) <tab_s05_soluzioni_conformi_1>
 
 
 #figure(
@@ -84,7 +84,7 @@
     table.cell(colspan: 2)[[1] Solo se attività lavorativa],
   ),
   caption: [Soluzioni conformi per il livello di prestazione II],
-) <ref_s05_reftable3>
+) <tab_s05_soluzioni_conformi_2>
 
 
 #figure(
@@ -106,20 +106,20 @@
     table.cell(colspan: 2)[[1] Solo se attività lavorativa],
   ),
   caption: [Soluzioni conformi per il livello di prestazione III],
-) <ref_s05_reftable4>
+) <tab_s05_soluzioni_conformi_3>
 
-==== Soluzioni alternative <ch_gestione_della_sicurezza_antincendio_soluzioni_alternative>
+==== Soluzioni alternative
 
 + Sono ammesse _soluzioni alternative_ per tutti i livelli di prestazione.
 + Al fine di dimostrare il raggiungimento del _livello di prestazione_, il progettista deve impiegare uno dei metodi di @ch_progettazione_metodi.
-+ In @ref_s05_reftable5 sono riportate alcune modalità _generalmente accettate_ per la progettazione di soluzioni alternative. Il progettista può comunque impiegare modalità diverse da quelle elencate.
++ In @tab_s05_soluzioni_alternative sono riportate alcune modalità _generalmente accettate_ per la progettazione di soluzioni alternative. Il progettista può comunque impiegare modalità diverse da quelle elencate.
 
 
-#ta-soluzioni-alternative(
+#tab-soluzioni-alternative(
   [Qualsiasi],
   [Si applichi volontariamente all'attività un _sistema di gestione di sicurezza e salute sui luoghi di lavoro_ (SGSSL) (es.~secondo linee guida UNI INAIL, norma UNI ISO~45001,~...), nel rispetto dei livelli di prestazione.],
   caption: [Modalità progettuali per soluzioni alternative],
-) <ref_s05_reftable5>
+) <tab_s05_soluzioni_alternative>
 
 === Misure di prevenzione degli incendi <ch_gestione_della_sicurezza_antincendio_misure_di_prevenzione_degli_incendi>
 
@@ -147,10 +147,10 @@
 + istruzioni e segnaletica contenenti i divieti e le precauzioni da osservare.
 + Le misure di prevenzione degli incendi identificate nella fase di valutazione del rischio sono vincolanti per l'esercizio dell'attività.
 
-=== Progettazione della gestione della sicurezza <ch_gestione_della_sicurezza_antincendio_progettazione_della_gestione_della_sicurezza>
+=== Progettazione della gestione della sicurezza
 
-+ La corretta progettazione della gestione della sicurezza implica uno scambio di informazioni tra progettista e responsabile dell'attività come indicato in @ref_s05_reftable6.
-+ Il processo progettuale descritto in @ref_s05_reftable6 deve essere esplicitato nella relazione tecnica. Tutte le informazioni indispensabili al responsabile dell'attività per la gestione della sicurezza antincendio durante il normale esercizio ed in emergenza devono essere elencate in apposita sezione della relazione tecnica.
++ La corretta progettazione della gestione della sicurezza implica uno scambio di informazioni tra progettista e responsabile dell'attività come indicato in @tab_progettazione_gestione_sicurezza.
++ Il processo progettuale descritto in @tab_progettazione_gestione_sicurezza deve essere esplicitato nella relazione tecnica. Tutte le informazioni indispensabili al responsabile dell'attività per la gestione della sicurezza antincendio durante il normale esercizio ed in emergenza devono essere elencate in apposita sezione della relazione tecnica.
 + Nella relazione tecnica devono essere documentate:
   + limitazioni d'esercizio dell'attività (es.~tipologia degli occupanti, massimo affollamento dei locali, tipologia degli arredi e dei materiali, massime quantità di materiali combustibili stoccabili,~...) assunte come ipotesi della progettazione antincendio durante la valutazione del rischio di incendio e la conseguente identificazione dei profili di rischio dell'attività;
   + indicazioni sulle misure antincendio specifiche per la tipologia d'attività, risultanti dalla valutazione del rischio di incendio;
@@ -184,7 +184,7 @@
     )[[1] Il committente si relaziona direttamente con il progettista nel caso in cui il responsabile dell'attività non sia noto in fase di progettazione.],
   ),
   caption: [Compiti di progettista e responsabile dell'attività in materia di progettazione della GSA],
-) <ref_s05_reftable6>
+) <tab_progettazione_gestione_sicurezza>
 
 === Gestione della sicurezza nell'attività in esercizio <ch_gestione_della_sicurezza_antincendio_gestione_della_sicurezza_nellattivit_in_esercizio>
 
@@ -204,7 +204,7 @@
   + le prove di evacuazione.
 + Tale registro deve essere mantenuto costantemente aggiornato e disponibile per gli organi di controllo.
 
-==== Piano per il mantenimento del livello di sicurezza antincendio <ch_gestione_della_sicurezza_antincendio_piano_per_il_mantenimento_del_livello_di_sicurezza_antincendio>
+==== Piano per il mantenimento del livello di sicurezza antincendio
 
 + Ove previsto dalla soluzione progettuale individuata, il responsabile dell'attività deve curare la predisposizione di un piano finalizzato al mantenimento delle condizioni di sicurezza, al rispetto dei divieti, delle limitazioni e delle condizioni di esercizio.
 + Sulla base della valutazione del rischio dell'attività e delle risultanze della progettazione, il piano deve prevedere:
@@ -235,16 +235,14 @@
 
 + Le operazioni di controllo e manutenzione sugli impianti e sulle attrezzature antincendio e la loro cadenza temporale sono almeno quelle indicate da norme, TS e TR pertinenti, nonché dal manuale d'uso e manutenzione dell'impianto.
 + La manutenzione sugli impianti e sulle attrezzature antincendio è svolta da personale esperto in materia, sulla base della regola dell'arte, che garantisce la corretta esecuzione delle operazioni svolte.
-+ @ref_s05_reftable7 indica le principali norme di riferimento per la manutenzione ed il controllo di impianti ed attrezzature antincendio.
++ @tab_controllo_manutenzione_impianti_attrezzature_antincendio indica le principali norme di riferimento per la manutenzione ed il controllo di impianti ed attrezzature antincendio.
 
 
 #figure(
   table(
     columns: (1fr, 1fr),
     align: (left + horizon, left + horizon),
-    table.header(
-      th[Impianto o attrezzatura antincendio], th[Norme e TS \\ per verifica, controllo, manutenzione]
-    ),
+    table.header(th[Impianto o attrezzatura antincendio], th[Norme e TS \\ per verifica, controllo, manutenzione]),
     [Estintori], [UNI 9994-1],
     [RI], [UNI 10779, UNI EN 671-3, UNI EN 12845],
     [SPK], [UNI EN 12845],
@@ -260,14 +258,14 @@
     [Sistemi di spegnimento ad estinguente gassoso], [UNI 11280],
   ),
   caption: [Norme e TS per verifica, controllo e manutenzione di impianti e attrezzature antincendio],
-) <ref_s05_reftable7>
+) <tab_controllo_manutenzione_impianti_attrezzature_antincendio>
 
 ==== Preparazione all'emergenza <ch_gestione_della_sicurezza_antincendio_preparazione_allemergenza>
 
 + La preparazione all'emergenza, nell'ambito della gestione della sicurezza antincendio, si esplica:
   + tramite pianificazione delle azioni da eseguire in caso d'emergenza, in risposta agli scenari incidentali ipotizzati;
   + nelle attività lavorative, con la formazione ed addestramento periodico del personale addetto all'attuazione del piano d'emergenza e con prove di evacuazione. La frequenza delle prove di attuazione del piano di emergenza deve tenere conto della complessità dell'attività e dell'eventuale sostituzione del personale impiegato.
-+ Gli adempimenti minimi per la preparazione all'emergenza sono riportati in @ref_s05_reftable8.
++ Gli adempimenti minimi per la preparazione all'emergenza sono riportati in @tab_preparazione_all_emergenza.
 + La preparazione all'emergenza deve includere planimetrie e documenti nei quali siano riportate tutte le informazioni necessarie alla gestione dell'emergenza, comprese le istruzioni o le procedure per l'esodo degli occupanti, indicando in particolare le misure di assistenza agli occupanti con specifiche necessità.
 
 #nota[Ad esempio: indicazione dei compiti e funzioni in emergenza mediante predisposizione di una _catena di comando e controllo_, destinazioni delle varie aree dell'attività, compartimentazioni antincendio, sistema d'esodo, aree a rischio specifico, dispositivi di disattivazione degli impianti e di attivazione di sistemi di sicurezza, ...]
@@ -289,7 +287,7 @@
     [La preparazione all'emergenza deve prevedere le procedure per la gestione dell'emergenza. In particolare: \\ ● procedure di allarme: modalità di allarme, informazione agli occupanti, modalità di diffusione dell'ordine di evacuazione; \\ ● procedure di attivazione del centro di gestione delle emergenze, se previsto; \\ ● procedure di comunicazione interna e verso gli enti di soccorso pubblico: devono essere chiaramente definite le modalità e strumenti di comunicazione tra gli addetti del servizio antincendio e il centro di gestione dell'emergenza, ove previsto, individuate le modalità di chiamata del soccorso pubblico e le informazioni da fornire alle squadre di soccorso; \\ ● procedure di primo intervento antincendio, che devono prevedere le azioni della squadra antincendio per lo spegnimento di un principio di incendio, per l'assistenza degli occupanti nella evacuazione, per la messa in sicurezza delle apparecchiature o impianti; \\ ● procedure per l'esodo degli occupanti e le azioni di facilitazione dell'esodo; \\ ● procedure per assistere occupanti con ridotte o impedite capacità motorie, sensoriali e cognitive o con specifiche necessità; \\ ● procedure di messa in sicurezza di apparecchiature ed impianti: in funzione della tipologia di impianto e della natura dell'attività, occorre definire apposite sequenze e operazioni per la messa in sicurezza delle apparecchiature o impianti; \\ ● procedure di ripristino delle condizioni di sicurezza al termine dell'emergenza: in funzione della complessità della struttura devono essere definite le modalità con le quali garantire il rientro in condizioni di sicurezza degli occupanti ed il ripristino dei processi ordinari dell'attività.],
   ),
   caption: [Preparazione all'emergenza],
-) <ref_s05_reftable8>
+) <tab_preparazione_all_emergenza>
 
 ==== Preparazione all'emergenza in attività caratterizzate da promiscuità strutturale, impiantistica, dei sistemi di vie d'esodo <ch_gestione_della_sicurezza_antincendio_preparazione_allemergenza_in_attivit_caratterizzate_da_promiscuit_strutturale_impiantistica_dei_sistemi_di_vie_desodo>
 
@@ -323,7 +321,7 @@
 
 + I documenti della GSA devono essere oggetto di revisione periodica a cadenza stabilita e, in ogni caso, devono essere aggiornati in occasione di modifiche dell'attività.
 
-#nota[Ad esempio, per modifiche significative ai fini della sicurezza antincendio, modifiche organizzative, variazioni delle figure addette alle funzioni indicate in @ref_s05_reftable2, @ref_s05_reftable3 e @ref_s05_reftable4,~...]
+#nota[Ad esempio, per modifiche significative ai fini della sicurezza antincendio, modifiche organizzative, variazioni delle figure addette alle funzioni indicate in @tab_s05_soluzioni_conformi_1, @tab_s05_soluzioni_conformi_2 e @tab_s05_soluzioni_conformi_3,~...]
 
 === Gestione della sicurezza in emergenza <ch_gestione_della_sicurezza_antincendio_gestione_della_sicurezza_in_emergenza>
 
@@ -336,7 +334,7 @@
   + nelle attività più complesse, la verifica dell'effettiva presenza di un incendio e la successiva attivazione delle procedure d'emergenza.
 + Nelle attività lavorative, deve essere assicurata la presenza continuativa di addetti del servizio antincendio in modo da poter attuare in ogni momento le azioni previste in emergenza.
 
-=== Riferimenti <ch_gestione_della_sicurezza_antincendio_riferimenti>
+=== Riferimenti
 
 + Si indicano i seguenti riferimenti:
   + UNI, INAIL, "_Linee guida per un sistema di gestione di sicurezza e salute sui luoghi di lavoro (SGSSL)_", 2011, da http://sicurezzasullavoro.inail.it/;

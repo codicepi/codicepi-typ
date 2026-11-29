@@ -1,6 +1,5 @@
 #import "../../codicepi-template.typ": (
-  qty,
-  Rvita, nota, ref-num, ta, ta-criteri-attribuzione, ta-livelli-prestazione, ta-soluzioni-alternative, tf, th,
+  Rvita, nota, qty, ref-num, tab, tab-criteri-attribuzione, tab-livelli-prestazione, tab-soluzioni-alternative, tf, th,
 )
 
 == Reazione al fuoco <ch_reazione_al_fuoco>
@@ -11,11 +10,11 @@
 
 + Tali requisiti sono applicati agli ambiti dell'attività ove si intenda limitare la partecipazione dei materiali alla combustione e ridurre la propagazione dell'incendio.
 
-=== Livelli di prestazione <ch_reazione_al_fuoco_livelli>
+=== Livelli di prestazione
 
-+ La @ta_reazione_livelli riporta i livelli di prestazione attribuibili agli ambiti dell'attività per la presente misura antincendio.
++ La @tab_s01_livelli_prestazione riporta i livelli di prestazione attribuibili agli ambiti dell'attività per la presente misura antincendio.
 
-  #ta-livelli-prestazione(
+  #tab-livelli-prestazione(
     [I],
     [Il contributo all'incendio dei materiali non è valutato],
     [II],
@@ -25,14 +24,14 @@
     [IV],
     [I materiali contribuiscono in modo quasi trascurabile all'incendio],
     footer: [Per contributo all'incendio si intende l'energia rilasciata dai materiali che influenza la crescita e lo sviluppo dell'incendio in condizioni pre e post incendio generalizzato (flashover) secondo EN 13501-1.],
-  ) <ta_reazione_livelli>
+  ) <tab_s01_livelli_prestazione>
 
 
-=== Criteri di attribuzione dei livelli di prestazione <ch_reazione_al_fuoco_criteri>
+=== Criteri di attribuzione dei livelli di prestazione
 
-+ Le Tabelle #ref-num(<ta_reazione_vie_esodo>) ed #ref-num(<ta_reazione_altri_locali>) riportano i criteri generalmente accettati per l'attribuzione dei singoli livelli di prestazione.
++ Le Tabelle #ref-num(<tab_s01_criteri_attribuzione_livelli_prestazione_1>) ed #ref-num(<tab_s01_criteri_attribuzione_livelli_prestazione_2>) riportano i criteri generalmente accettati per l'attribuzione dei singoli livelli di prestazione.
 
-  #ta-criteri-attribuzione(
+  #tab-criteri-attribuzione(
     [I],
     [Vie d'esodo [1] non ricomprese negli altri criteri di attribuzione.],
     [II],
@@ -43,10 +42,10 @@
     [Vie d'esodo [1] dei compartimenti con profilo di rischio #Rvita in D1, D2.],
     footer: [[1] Limitatamente a vie d'esodo verticali, percorsi d'esodo (corridoi, atri, filtri, ...) e spazi calmi.],
     caption: [Criteri di attribuzione dei livelli di prestazione alle vie d'esodo dell'attività],
-  ) <ta_reazione_vie_esodo>
+  ) <tab_s01_criteri_attribuzione_livelli_prestazione_1>
 
 
-  #ta-criteri-attribuzione(
+  #tab-criteri-attribuzione(
     [I],
     [Locali non ricompresi negli altri criteri di attribuzione.],
     [II],
@@ -56,9 +55,9 @@
     [IV],
     [Su specifica richiesta del committente, previsti da capitolati tecnici di progetto, richiesti dalla autorità competente per costruzioni destinate ad attività di particolare importanza.],
     caption: [Criteri di attribuzione dei livelli di prestazione ad altri locali dell'attività],
-  ) <ta_reazione_altri_locali>
+  ) <tab_s01_criteri_attribuzione_livelli_prestazione_2>
 
-=== Soluzioni progettuali <ch_reazione_al_fuoco_soluzioni>
+=== Soluzioni progettuali
 
 #nota[Il livello di prestazione I della presente misura antincendio non richiede l'applicazione di soluzioni progettuali.]
 
@@ -68,27 +67,27 @@
 
 + Indipendentemente dalle soluzioni conformi adottate per i rivestimenti, sono comunque ammessi materiali, installati a parete o a pavimento, compresi nel gruppo di materiali GM4, per una superficie ≤ #qty("5", "%") della superficie lorda interna delle vie d'esodo o dei locali dell'attività (es.~somma delle superfici lorde di soffitto, pareti, pavimento ed aperture del locale).
 
-==== Soluzioni conformi per il livello di prestazione II <ch_reazione_al_fuoco_livello_ii>
+==== Soluzioni conformi per il livello di prestazione II
 + Si considera soluzione conforme l'impiego di materiali compresi nel gruppo GM3.
 
-==== Soluzioni conformi per il livello di prestazione III <ch_reazione_al_fuoco_livello_iii>
+==== Soluzioni conformi per il livello di prestazione III
 + Si considera soluzione conforme l'impiego di materiali compresi nel gruppo GM2.
 
-==== Soluzioni conformi per il livello di prestazione IV <ch_reazione_al_fuoco_livello_iv>
+==== Soluzioni conformi per il livello di prestazione IV
 + Si considera soluzione conforme l'impiego di materiali compresi nel gruppo GM1.
 
-==== Soluzioni alternative <ch_reazione_al_fuoco_soluzioni_alternative>
+==== Soluzioni alternative
 
 + Sono ammesse soluzioni alternative per tutti i livelli di prestazione.
 
 + Al fine di dimostrare il raggiungimento del livello di prestazione, il progettista deve impiegare uno dei metodi del @ch_progettazione_metodi.
 
-+ In @ta_reazione_soluzioni_alternative sono riportate alcune modalità generalmente accettate per la progettazione di soluzioni alternative. Il progettista può comunque impiegare modalità diverse da quelle elencate.
++ In @tab_s01_soluzioni_alternative sono riportate alcune modalità generalmente accettate per la progettazione di soluzioni alternative. Il progettista può comunque impiegare modalità diverse da quelle elencate.
 
-  #ta-soluzioni-alternative(
+  #tab-soluzioni-alternative(
     [Partecipazione dei materiali all'incendio (@ch_reazione_al_fuoco_premessa)],
     [Si dimostri che è comunque garantita la salvaguardia della vita degli occupanti (@ch_fse_vita) e, se applicabile, la protezione dei beni, prevedendo scenari d'incendio di progetto ad hoc negli ambiti ove non siano installati i materiali con i requisiti minimi di reazione al fuoco richiesti.],
-  ) <ta_reazione_soluzioni_alternative>
+  ) <tab_s01_soluzioni_alternative>
 
 === Classificazione dei materiali in gruppi <ch_reazione_al_fuoco_classificazione>
 
@@ -101,11 +100,11 @@
 
 + Il gruppo di materiali GM0 è costituito da tutti i materiali aventi classe 0 di reazione al fuoco italiana o classe A1 di reazione al fuoco europea. Questi materiali sono anche denominati materiali incombustibili.
 
-+ @ta_reazione_arredamento, @ta_reazione_rivestimenti, @ta_reazione_isolamento, @ta_reazione_impianti riportano la classe di reazione al fuoco per i materiali compresi nei gruppi di materiali GM1, GM2, GM3.
++ @tab_s01_classificazione_materiali_gruppi_1, @tab_s01_classificazione_materiali_gruppi_2, @tab_s01_classificazione_materiali_gruppi_3, @tab_s01_classificazione_materiali_gruppi_4 riportano la classe di reazione al fuoco per i materiali compresi nei gruppi di materiali GM1, GM2, GM3.
 
 + Il gruppo di materiali GM4 è costituito da tutti i materiali non compresi nei gruppi di materiali GM0, GM1, GM2, GM3.
 
-  #ta(
+  #tab(
     columns: (1fr, auto, auto, auto, auto, auto, auto),
     align: (
       left + horizon,
@@ -145,9 +144,9 @@
     [Materiale scenico, scenari fissi e mobili \ (quinte, velari, tendaggi e simili)],
     footer: [[na] Non applicabile],
     caption: [Classificazione in gruppi per arredamento, scenografie, tendoni per coperture],
-  ) <ta_reazione_arredamento>
+  ) <tab_s01_classificazione_materiali_gruppi_1>
 
-  #ta(
+  #tab(
     columns: (1fr, auto, auto, auto),
     align: (left + horizon, center + horizon, center + horizon, center + horizon),
     table.header(
@@ -179,10 +178,10 @@
       [2] Si intendono tutti i materiali utilizzati nell'intero pacchetto costituente la copertura, non soltanto i materiali esposti che costituiscono l'ultimo strato esterno.
     ],
     caption: [Classificazione in gruppi di materiali per rivestimento e completamento],
-  ) <ta_reazione_rivestimenti>
+  ) <tab_s01_classificazione_materiali_gruppi_2>
 
 
-  #ta(
+  #tab(
     columns: (1fr, auto, auto, auto),
     align: (left + horizon, center + horizon, center + horizon, center + horizon),
     table.header(
@@ -218,9 +217,9 @@
       [3] Classificazione riferita a prodotti di forma lineare destinati all'isolamento termico di condutture di diametro massimo comprensivo dell'isolamento di #qty("300", "mm").
     ],
     caption: [Classificazione in gruppi di materiali per l'isolamento],
-  ) <ta_reazione_isolamento>
+  ) <tab_s01_classificazione_materiali_gruppi_3>
 
-  #ta(
+  #tab(
     columns: (1fr, auto, auto, auto, auto, auto, auto),
     align: (
       left + horizon,
@@ -295,7 +294,7 @@
       [6] In sostituzione dei cavi Cca-s3,d1,a3 possono essere installati cavi Eca in presenza di IRAI di livello di prestazione III oppure in caso di posa singola.
     ],
     caption: [Classificazione in gruppi di materiali per impianti],
-  ) <ta_reazione_impianti>
+  ) <tab_s01_classificazione_materiali_gruppi_4>
 
 
 === Esclusione dalla verifica dei requisiti di reazione al fuoco <ch_reazione_al_fuoco_esclusione>
@@ -310,7 +309,7 @@
 
 + Per eventuali rivestimenti ed altri materiali applicati sugli elementi strutturali di cui al comma 1 lettera b rimane comunque obbligatoria la verifica dei requisiti di reazione al fuoco in funzione dei pertinenti livelli di prestazione di reazione al fuoco.
 
-=== Indicazioni complementari <ch_reazione_al_fuoco_indicazioni>
+=== Indicazioni complementari
 
 + La verifica dei requisiti minimi di reazione al fuoco dei materiali da costruzione va effettuata rispettando il DM 10/03/2005, mentre per gli altri materiali va effettuata rispettando il DM 26/06/1984.
 
@@ -318,7 +317,7 @@
 
 + Si richiama la possibilità di prevedere prestazioni di reazione al fuoco anche per altri materiali (es.~porte, lucernari, pannelli fotovoltaici, ...) laddove la valutazione del rischio ne evidenzi la necessità (es.~percorsi di esodo con presenza rilevante di porte, percorsi di esodo con presenza significativa di lucernari, coperture combustibili sottostanti a pannelli fotovoltaici, ...).
 
-=== Riferimenti <ch_reazione_al_fuoco_riferimenti>
+=== Riferimenti
 
 + Si indicano i seguenti riferimenti:
 

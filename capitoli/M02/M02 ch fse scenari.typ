@@ -2,7 +2,7 @@
 
 == Scenari di incendio \\ per la progettazione prestazionale <ch_fse_scenari>
 
-=== Premessa <ch_scenari_di_incendio_per_la_progettazione_prestazionale_premessa>
+=== Premessa
 
 + Il presente capitolo descrive la procedura di _identificazione_, _selezione_ e _quantificazione_ degli _scenari di incendio di progetto_ che sono impiegati nell'analisi quantitativa da parte del _professionista antincendio_ che si avvale dell'ingegneria della sicurezza antincendio.
 + Gli _scenari d'incendio_ rappresentano la descrizione dettagliata degli eventi che possono ragionevolmente verificarsi in relazione a tre aspetti fondamentali:
@@ -15,7 +15,7 @@
   + _selezione_ degli _scenari d'incendio di progetto_ tra tutti i possibili scenari d'incendio identificati;
   + _descrizione quantitativa_ degli scenari d'incendio di progetto selezionati.
 
-=== Identificazione dei possibili scenari d'incendio <ch_scenari_di_incendio_per_la_progettazione_prestazionale_identificazione_dei_possibili_scenari_dincendio>
+=== Identificazione dei possibili scenari d'incendio
 
 + Il primo passo della procedura consiste nell'_identificare tutti i possibili scenari d'incendio_ che possono svilupparsi durante la vita utile dell'attività. In relazione a ciò si devono considerare _tutte le condizioni di esercizio_ ragionevolmente prevedibili.
 
@@ -34,7 +34,7 @@
   + azioni eseguite dai componenti della _squadra aziendale_ dedicata alla lotta antincendio presenti nell'ambiente;
   + distribuzione e comportamento degli _occupanti_.
 
-=== Selezione degli scenari d'incendio di progetto <ch_scenari_di_incendio_per_la_progettazione_prestazionale_selezione_degli_scenari_dincendio_di_progetto>
+=== Selezione degli scenari d'incendio di progetto
 
 + Nel primo passo della procedura viene in genere identificato un elevato numero di scenari d'incendio possibili nell'attività. Lo scopo di questo secondo passo della procedura consiste nel ridurre il numero degli scenari d'incendio al minimo numero ragionevole, al fine di alleggerire il successivo lavoro di verifica delle soluzioni progettuali.
 + Il professionista antincendio seleziona gli _scenari di incendio_ ed estrae il sottoinsieme degli _scenari d'incendio di progetto_, esplicitando nella documentazione progettuale i motivi che portano ad escluderne alcuni dalla successiva analisi quantitativa, facendo riferimento agli alberi degli eventi già sviluppati nel precedente passo o con altra modalità.
@@ -50,7 +50,7 @@
 + Il professionista antincendio traduce la descrizione qualitativa degli scenari d'incendio di progetto, già elaborata nel primo passo, in dati numerici di input appropriati per la metodologia di calcolo scelta per la verifica delle ipotesi progettuali.
 + In relazione alle finalità dell'analisi, il professionista antincendio specifica i dati di input per attività, occupanti ed incendio, dettagliatamente elencati nei prossimi paragrafi.
 
-==== Attività <ch_scenari_di_incendio_per_la_progettazione_prestazionale_attivit>
+==== Attività
 
 + Le caratteristiche dell'attività influenzano l'esodo degli occupanti, lo sviluppo dell'incendio e la diffusione dei prodotti della combustione. A seconda dell'obiettivo dell'analisi, la descrizione quantitativa dell'attività potrà comprendere i seguenti elementi:
   + Caratteristiche architettoniche e strutturali:
@@ -75,7 +75,7 @@
 
 #nota[Ad esempio: temperature esterne, ventosità dell'area, livello di rumore che ha impatto sulla percezione dell'allarme.]
 
-==== Occupanti <ch_scenari_di_incendio_per_la_progettazione_prestazionale_occupanti>
+==== Occupanti
 
 + A seconda dell'obiettivo dell'analisi, il professionista antincendio descrive dettagliatamente le caratteristiche degli occupanti, in relazione all'impatto che esse possono avere sullo scenario di incendio.
 + In particolare, la descrizione deve tener conto almeno dei seguenti aspetti ove rilevanti ai fini della tipologia dell'analisi:
@@ -87,7 +87,7 @@
 + familiarità degli occupanti con l'attività e con il sistema di vie d'esodo;
 + stato di veglia/sonno degli occupanti.
 
-==== Incendio <ch_scenari_di_incendio_per_la_progettazione_prestazionale_incendio>
+==== Incendio
 
 + A seconda dell'obiettivo dell'analisi, la descrizione dell'incendio consiste nella caratterizzazione quantitativa del focolare, in quanto sorgente di _energia termica_ e di _prodotti della combustione_, secondo i seguenti parametri ove rilevanti ai fini della tipologia dell'analisi:
   + localizzazione del focolare;
@@ -102,9 +102,9 @@
   + impiegare delle _metodologie di stima_. In @ch_scenari_di_incendio_per_la_progettazione_prestazionale_stima_della_curva_rhr si descrivono alcune metodologie di stima mutuate dalla letteratura citata a @ch_scenari_di_incendio_per_la_progettazione_prestazionale_riferimenti.
 + In alternativa, può impiegare i focolari predefiniti di cui a @ch_scenari_di_incendio_per_la_progettazione_prestazionale_focolare_predefinito nell'ambito delle limitazioni ivi specificate.
 
-=== Durata degli scenari d'incendio di progetto <ch_scenari_di_incendio_per_la_progettazione_prestazionale_durata_degli_scenari_dincendio_di_progetto>
+=== Durata degli scenari d'incendio di progetto
 
-+ Deve essere descritta tutta la sequenza di evoluzione dell'incendio, a partire dall'evento iniziatore per un intervallo di tempo che dipende dagli obiettivi di sicurezza da raggiungere come riportato in @ref_m02_reftable0.
++ Deve essere descritta tutta la sequenza di evoluzione dell'incendio, a partire dall'evento iniziatore per un intervallo di tempo che dipende dagli obiettivi di sicurezza da raggiungere come riportato in @tab_durata_scenari_d_incendio_progetto.
 
 
 #figure(
@@ -122,28 +122,28 @@
     [Dall'evento iniziatore fino all'arresto dell'analisi strutturale, in fase di raffreddamento, al momento in cui gli effetti dell'incendio sono ritenuti non significativi in termini di variazione temporale delle caratteristiche della sollecitazione e degli spostamenti],
   ),
   caption: [Durata minima degli scenari d'incendio di progetto],
-) <ref_m02_reftable0>
+) <tab_durata_scenari_d_incendio_progetto>
 
 === Stima della curva RHR <ch_scenari_di_incendio_per_la_progettazione_prestazionale_stima_della_curva_rhr>
 
-+ La definizione quantitativa delle varie fasi dell'incendio qui riportata si riferisce alla curva qualitativa dell'@ref_m02_refillustration0.
++ La definizione quantitativa delle varie fasi dell'incendio qui riportata si riferisce alla curva qualitativa dell'@fig_fasi_incendio.
 + La presente metodologia può essere utilizzata per:
   + costruire le curve naturali con un modello di incendio numerico avanzato di cui a @ch_resistenza_al_fuoco, per la valutazione della capacità portante in condizioni d'incendio delle opere da costruzione;
   + valutare la portata di fumo emessa durante l'incendio per la progettazione dei sistemi SEFC.
 
 
 #figure(
-  image("assets/m02-01-fasi-incendio.png", width: 100%),
+  image("fig/fig_fasi_incendio.png", width: 100%),
   caption: [Fasi dell'incendio],
-) <ref_m02_refillustration0>
+) <fig_fasi_incendio>
 
-==== Fase di propagazione dell'incendio <ch_scenari_di_incendio_per_la_progettazione_prestazionale_fase_di_propagazione_dellincendio>
+==== Fase di propagazione dell'incendio
 
 + Durante la fase di propagazione, la potenza termica rilasciata dall'incendio al variare del tempo $"RHR"(t)$può essere rappresentata da:
 
 $
   "RHR"(t) = 1000 (t / t_alpha)^2 "per" t < t_A
-$ <ref_m02_reftext0>
+$
 
 dove:
 
@@ -155,7 +155,7 @@ t#sub[α ]tempo necessario affinché la potenza termica rilasciata raggiunga il 
 
 
 
-==== Effetto dei sistemi di protezione attiva antincendio <ch_scenari_di_incendio_per_la_progettazione_prestazionale_effetto_dei_sistemi_di_protezione_attiva_antincendio>
+==== Effetto dei sistemi di protezione attiva antincendio
 
 + Se nell'attività sono previsti _sistemi di controllo dell'incendio di tipo automatico_ (es.~impianto sprinkler), l'andamento della potenza termica rilasciata $"RHR"(t)$non raggiunge il valore massimo RHR#sub[max], calcolato secondo quanto previsto a @ch_scenari_di_incendio_per_la_progettazione_prestazionale_fase_dellincendio_stazionario, che avrebbe potuto raggiungere in relazione alle condizioni del combustibile ed a quelle ambientali, ma può essere assunta costante e pari al valore di $"RHR"(t_x)$raggiunto all'istante t#sub[X] di entrata in funzione dell'impianto automatico. Tale valore permane per un intervallo di tempo pari alla durata di alimentazione prevista per l'impianto, entro cui si presume che l'incendio controllato venga definitivamente estinto mediante l'intervento manuale.
 
@@ -172,13 +172,13 @@ t#sub[α ]tempo necessario affinché la potenza termica rilasciata raggiunga il 
 
 $
   "RHR"(t) = "RHR"_max "per" t_A <= t < t_B
-$ <ref_m02_reftext1>
+$
 
 + Se lo sviluppo dell'incendio risulta _controllato dal combustibile_, come accade _all'aperto_ o in edifici con _elevata superficie di ventilazione_, il valore di RHR#sub[max] può essere fornito dalla seguente espressione:
 
 $
   "RHR"_max = "RHR"_f A_f
-$ <ref_m02_reftext2>
+$
 
 dove:
 
@@ -190,7 +190,7 @@ A#sub[f ]superficie lorda del compartimento in caso di distribuzione uniforme de
 
 $
   "RHR"_max = #qty("0.10", "m") H_u A_v sqrt(h_eq)
-$ <ref_m02_reftext3>
+$
 
 con:
 
@@ -204,7 +204,7 @@ A#sub[v ]area totale delle _aperture verticali_ su tutte le pareti del compartim
 
 $
   h_eq = (sum_(i) A_(v,i) h_i) / (sum_(i) A_(v,i))
-$ <ref_m02_reftext4>
+$
 
 con:
 
@@ -218,7 +218,7 @@ h#sub[i] altezza dell'apertura verticale i-esima [m]
 
 $
   t_A = sqrt(("RHR"_max t_alpha^2) / 1000)
-$ <ref_m02_reftext5>
+$
 
 con:
 
@@ -229,13 +229,13 @@ t#sub[A] tempo di inizio della fase di incendio stazionario [s]
 
 $
   #qty("70", "%") q_f A_f >= 1/3 (1000 / t_alpha^2) t_A^3
-$ <ref_m02_reftext6>
+$
 
 
 
 $
   t_B = t_A + (#qty("70", "%") q_f A_f - 1/3 (1000 / t_alpha^2) t_A^3) / "RHR"_max
-$ <ref_m02_reftext7>
+$
 
 dove:
 
@@ -245,13 +245,13 @@ t#sub[B] tempo di fine della fase di incendio stazionario [s]
 
 + Se l'energia termica inizialmente disponibile non è _sufficiente_ affinché l'incendio superi la fase di propagazione, la curva RHR raggiunge il valore massimo per qualche secondo poi passa direttamente alla fase di decadimento.
 
-==== Fase di decadimento <ch_scenari_di_incendio_per_la_progettazione_prestazionale_fase_di_decadimento>
+==== Fase di decadimento
 
 + Il tempo t#sub[C], trascorso il quale la potenza termica rilasciata dall'incendio si annulla, viene calcolato considerando che nella fase di decadimento è consumato il restante #qty("30", "%") dell'energia termica inizialmente disponibile:
 
 $
   t_C = t_B + (2 dot #qty("30", "%") q_f A_f) / "RHR"_max
-$ <ref_m02_reftext8>
+$
 
 dove:
 
@@ -261,9 +261,9 @@ t#sub[C] tempo con potenza termica rilasciata dall'incendio nulla [s]
 
 $
   "RHR"(t) = "RHR"_max (t_C-t)/(t_C-t_B) "per" t_B <= t <= t_C
-$ <ref_m02_reftext9>
+$
 
-==== Altre indicazioni <ch_scenari_di_incendio_per_la_progettazione_prestazionale_altre_indicazioni>
+==== Altre indicazioni
 
 + Qualora la definizione della fase di propagazione della curva $"RHR"(t)$basata esclusivamente sul tempo caratteristico t#sub[α] fosse ritenuta non rappresentativa della reale evoluzione dell'incendio durante la fase di propagazione, in particolare negli edifici civili, si renderà necessaria una più dettagliata definizione della curva di crescita dell'incendio, con specifica attenzione alla propagazione dell'incendio e dei prodotti della combustione, che rappresentano i fenomeni di maggiore interesse per i problemi di_ salvaguardia della vita_.
 + Il professionista antincendio può pertanto valutare le possibilità che l'incendio si propaghi dagli oggetti già coinvolti dalle fiamme ad altri elementi combustibili, per mezzo di un'appropriata valutazione del rischio di incendio. Tale valutazione deve essere giustificata durante l'analisi quantitativa.
@@ -275,8 +275,8 @@ $ <ref_m02_reftext9>
 
 === Focolare predefinito <ch_scenari_di_incendio_per_la_progettazione_prestazionale_focolare_predefinito>
 
-+ Qualora si intenda omettere le valutazioni in merito alla descrizione quantitativa del focolare di cui a @ch_scenari_di_incendio_per_la_progettazione_prestazionale_descrizione_quantitativa_degli_scenari_dincendio_di_progetto, possono essere impiegati i _focolari predefiniti_ descritti quantitativamente secondo il metodo indicato in @ch_scenari_di_incendio_per_la_progettazione_prestazionale_stima_della_curva_rhr, impiegando i valori dei parametri di cui a @ref_m02_reftable1.
-+ È escluso l'impiego dei focolari predefiniti nei casi in cui si valuti che i focolari attesi risultino più gravosi di quelli previsti in @ref_m02_reftable1.
++ Qualora si intenda omettere le valutazioni in merito alla descrizione quantitativa del focolare di cui a @ch_scenari_di_incendio_per_la_progettazione_prestazionale_descrizione_quantitativa_degli_scenari_dincendio_di_progetto, possono essere impiegati i _focolari predefiniti_ descritti quantitativamente secondo il metodo indicato in @ch_scenari_di_incendio_per_la_progettazione_prestazionale_stima_della_curva_rhr, impiegando i valori dei parametri di cui a @tab_focolare_predefinito.
++ È escluso l'impiego dei focolari predefiniti nei casi in cui si valuti che i focolari attesi risultino più gravosi di quelli previsti in @tab_focolare_predefinito.
 
 
 #figure(
@@ -309,7 +309,7 @@ $ <ref_m02_reftext9>
     )[[1] Da impiegare in alternativa all'RHR#sub[max] totale, considerando la massima superficie del focolare, pari al compartimento antincendio nel caso di carico di incendio uniformemente distribuito, ma che può essere un valore inferiore nel caso d'incendio localizzato. \\ [2] Robbins A P, Wade C A, Study Report no 185 _ "Soot Yield Values for Modelling Purposes - Residential Occupancies"_, BRANZ, 2008 \\ [3] _ "C/VM2 Verification method: Framework for fire safety design"_, New Zealand Building Code \\ [4] _ "SFPE handbook of fire protection engineering"_, NFPA, 4#super[th] ed., 2008. Tabella 3-4.16, pag. 3-142, da _polyurethane flexible foams_. \\ [5] Stec A A, Hull T R, _ "Fire Toxicity"_, Woodhead Pub., 2010. §~2.4 con Φ~=~1,25 (_underventilated fire_) \\ [6] In alternativa alle rese Y#sub[CO2] e Y#sub[H2O], si può imporre nel codice di calcolo il combustibile generico CH#sub[2]O#sub[0,5].],
   ),
   caption: [Focolari predefiniti],
-) <ref_m02_reftable1>
+) <tab_focolare_predefinito>
 
 === Riferimenti <ch_scenari_di_incendio_per_la_progettazione_prestazionale_riferimenti>
 

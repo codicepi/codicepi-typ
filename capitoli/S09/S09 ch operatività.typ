@@ -1,20 +1,20 @@
 #import "../../codicepi-template.typ": (
-  Rambiente, Rbeni, Rvita, nota, qf, qty, ta-criteri-attribuzione, ta-livelli-prestazione, ta-soluzioni-alternative, tf,
-  th,
+  Rambiente, Rbeni, Rvita, nota, qf, qty, tab-criteri-attribuzione, tab-livelli-prestazione, tab-soluzioni-alternative,
+  tf, th,
 )
 
 == Operatività antincendio <ch_operatività>
 
-=== Premessa <ch_operativit_antincendio_premessa>
+=== Premessa
 
 + L'operatività antincendio ha lo scopo di agevolare l'efficace conduzione di interventi di soccorso dei Vigili del fuoco in tutte le attività.
 
-=== Livelli di prestazione <ch_operativit_antincendio_livelli_di_prestazione>
+=== Livelli di prestazione
 
-+ @ref_s09_reftable0 riporta i livelli di prestazione attribuibili alle _opere da costruzione_ per la presente misura antincendio.
++ @tab_s09_livelli_prestazione riporta i livelli di prestazione attribuibili alle _opere da costruzione_ per la presente misura antincendio.
 
 
-#ta-livelli-prestazione(
+#tab-livelli-prestazione(
   [I],
   [Nessun requisito],
   [II],
@@ -25,14 +25,14 @@
   [IV],
   [Accessibilità per mezzi di soccorso antincendio \\ Pronta disponibilità di agenti estinguenti \\ Possibilità di controllare o arrestare gli impianti tecnologici e di servizio dell'attività, compresi gli impianti di sicurezza \\ Accessibilità protetta per i Vigili del fuoco a tutti i piani dell'attività \\ Possibilità di comunicazione affidabile per soccorritori],
   caption: [Livelli di prestazione],
-) <ref_s09_reftable0>
+) <tab_s09_livelli_prestazione>
 
-=== Criteri di attribuzione dei livelli di prestazione <ch_operativit_antincendio_criteri_di_attribuzione_dei_livelli_di_prestazione>
+=== Criteri di attribuzione dei livelli di prestazione
 
-+ @ref_s09_reftable1 riporta i criteri _generalmente accettati_ per l'attribuzione dei singoli livelli di prestazione.
++ @tab_s09_criteri_attribuzione_livelli_prestazione riporta i criteri _generalmente accettati_ per l'attribuzione dei singoli livelli di prestazione.
 
 
-#ta-criteri-attribuzione(
+#tab-criteri-attribuzione(
   [I],
   [Non ammesso nelle attività soggette],
   [II],
@@ -43,23 +43,23 @@
   [IV],
   [Opere da costruzione dove sia verificata _almeno una_ delle seguenti condizioni: \\ ● profilo di rischio #Rbeni compreso in 3, 4; \\ ● se aperta al pubblico: affollamento complessivo >~300~occupanti; \\ ● se non aperta al pubblico: affollamento complessivo >~1000~occupanti; \\ ● numero totale di posti letto >~100 e profili di rischio #Rvita compresi in D1, D2, Ciii1, Ciii2, Ciii3; \\ ● si detengono o trattano sostanze o miscele pericolose in quantità significative ed affollamento complessivo >~25~occupanti; \\ ● si effettuano lavorazioni pericolose ai fini dell'incendio ed affollamento complessivo~>~25~occupanti.],
   caption: [Criteri di attribuzione dei livelli di prestazione],
-) <ref_s09_reftable1>
+) <tab_s09_criteri_attribuzione_livelli_prestazione>
 
-=== Soluzioni progettuali <ch_operativit_antincendio_soluzioni_progettuali>
+=== Soluzioni progettuali
 
 #nota[Il livello di prestazione~I della presente misura antincendio non richiede l'applicazione di soluzioni progettuali.]
 
-==== Soluzioni conformi per il livello di prestazione II <ch_operativit_antincendio_soluzioni_conformi_per_il_livello_di_prestazione_ii>
+==== Soluzioni conformi per il livello di prestazione II
 
-+ Deve essere permanentemente assicurata la possibilità di avvicinare i mezzi di soccorso antincendio, adeguati al rischio d'incendio, a distanza ≤~#qty("50", "m") dagli _accessi_ _per soccorritori_ dell'attività. Il progettista può impiegare i criteri di cui a @ref_s09_reftable4, quali parametri di riferimento per l'accesso dei mezzi dei Vigili del fuoco.
-+ In caso di attività progettata per i livelli di prestazione I o II di resistenza al fuoco previsti in @ch_resistenza_al_fuoco, la distanza di cui al comma~1 non deve comunque essere inferiore alla massima altezza dell'opera da costruzione. Tale distanza deve essere segnalata mediante un cartello UNI EN ISO~7010-M001 riportante il messaggio "_Costruzione progettata per livello di prestazione di resistenza al fuoco inferiore a III_" di cui all'@ref_s09_refillustration0.
++ Deve essere permanentemente assicurata la possibilità di avvicinare i mezzi di soccorso antincendio, adeguati al rischio d'incendio, a distanza ≤~#qty("50", "m") dagli _accessi_ _per soccorritori_ dell'attività. Il progettista può impiegare i criteri di cui a @tab_accostabilita_autoscala, quali parametri di riferimento per l'accesso dei mezzi dei Vigili del fuoco.
++ In caso di attività progettata per i livelli di prestazione I o II di resistenza al fuoco previsti in @ch_resistenza_al_fuoco, la distanza di cui al comma~1 non deve comunque essere inferiore alla massima altezza dell'opera da costruzione. Tale distanza deve essere segnalata mediante un cartello UNI EN ISO~7010-M001 riportante il messaggio "_Costruzione progettata per livello di prestazione di resistenza al fuoco inferiore a III_" di cui all'@fig_esempio_segnale_livello_prestazione_resistenza_fuoco_inferiore_iii.
 
 #figure(
-  image("assets/s09-01-segnale.jpg", width: 40%),
+  image("fig/fig_esempio_segnale_livello_prestazione_resistenza_fuoco_inferiore_iii.jpg", width: 40%),
   caption: [Esempio di segnale per livello di prestazione di resistenza al fuoco inferiore a III],
-) <ref_s09_refillustration0>
+) <fig_esempio_segnale_livello_prestazione_resistenza_fuoco_inferiore_iii>
 
-==== Soluzioni conformi per il livello di prestazione III <ch_operativit_antincendio_soluzioni_conformi_per_il_livello_di_prestazione_iii>
+==== Soluzioni conformi per il livello di prestazione III
 
 + Devono essere rispettate le prescrizioni previste per le soluzioni conformi del livello di prestazione~II.
 + In assenza di protezione interna della rete idranti, nelle attività a più piani fuori terra o interrati, deve essere prevista la _colonna a secco_ di cui a @ch_operativit_antincendio_colonna_a_secco.
@@ -67,7 +67,7 @@
 + I sistemi di controllo e comando dei servizi di sicurezza destinati a funzionare in caso di incendio (es.~quadri di controllo dei SEFC, degli impianti di spegnimento, degli IRAI,~...) devono essere ubicati nel _centro di gestione delle emergenze_, se previsto, e comunque in posizione segnalata e facilmente raggiungibile durante l'incendio. La posizione e le logiche di funzionamento devono essere considerate nella gestione della sicurezza antincendio (@ch_gestione_sicurezza), anche ai fini di agevolare l'operato delle squadre dei Vigili del fuoco.
 + Gli organi di intercettazione, controllo, arresto e manovra degli impianti tecnologici e di processo al servizio dell'attività rilevanti ai fini dell'incendio (es.~impianto elettrico, adduzione gas naturale, impianti di ventilazione, impianti di produzione,~...) devono essere ubicati in posizione segnalata e facilmente raggiungibile durante l'incendio. La posizione e le logiche di funzionamento devono essere considerate nella gestione della sicurezza antincendio (@ch_gestione_sicurezza), anche ai fini di agevolare l'operato delle squadre dei Vigili del fuoco.
 
-==== Soluzioni conformi per il livello di prestazione IV <ch_operativit_antincendio_soluzioni_conformi_per_il_livello_di_prestazione_iv>
+==== Soluzioni conformi per il livello di prestazione IV
 
 + Devono essere rispettate le prescrizioni previste per le soluzioni conformi del livello di prestazione~III.
 + Deve essere assicurata almeno una delle seguenti soluzioni per consentire ai soccorritori di raggiungere tutti i piani dell'attività:
@@ -76,7 +76,7 @@
 
 #nota[La definizione di percorso d'accesso ai piani per soccorritori è riportata in @ch_definizioni.]
 
-+ In funzione della geometria dell'attività, devono essere soddisfatte le prescrizioni di cui a @ref_s09_reftable2.
++ In funzione della geometria dell'attività, devono essere soddisfatte le prescrizioni di cui a @tab_s09_soluzioni_conformi_livello_prestazione_iv.
 + Per consentire l'eventuale accesso dei soccorritori dall'alto, nelle attività con massima quota dei piani >~#qty("54", "m") almeno una scala d'esodo deve condurre anche al piano di copertura dell'edificio, qualora praticabile.
 
 
@@ -98,16 +98,16 @@
     [Deve essere installato almeno un ascensore di soccorso che raggiunga tutti i piani interrati dell'attività. \\ Deve essere installata un'infrastruttura per le comunicazioni in emergenza dei soccorritori in tutti gli ambiti dell'attività],
   ),
   caption: [Prescrizioni in relazione alla geometria dell'attività],
-) <ref_s09_reftable2>
+) <tab_s09_soluzioni_conformi_livello_prestazione_iv>
 
-==== Soluzioni alternative <ch_operativit_antincendio_soluzioni_alternative>
+==== Soluzioni alternative
 
 + Sono ammesse _soluzioni alternative_ per tutti i livelli di prestazione.
 + Al fine di dimostrare il raggiungimento del _livello di prestazione_, il progettista deve impiegare uno dei metodi di @ch_progettazione_metodi.
-+ In @ref_s09_reftable3 sono riportate alcune modalità _generalmente accettate_ per la progettazione di soluzioni alternative. Il progettista può comunque impiegare modalità diverse da quelle elencate.
++ In @tab_s09_soluzioni_alternative sono riportate alcune modalità _generalmente accettate_ per la progettazione di soluzioni alternative. Il progettista può comunque impiegare modalità diverse da quelle elencate.
 
 
-#ta-soluzioni-alternative(
+#tab-soluzioni-alternative(
   [Accessibilità per mezzi di soccorso antincendio],
   [Sia garantita l'accessibilità protetta per i Vigili del fuoco a tutti i piani dell'attività e la disponibilità in prossimità di attrezzature e dispositivi di protezione per l'operatività antincendio.],
 
@@ -120,17 +120,17 @@
   [Possibilità di comunicazione affidabile per soccorritori],
   [Si descriva come possa essere garantita la comunicazione affidabile per soccorritori con modalità tecniche o procedurali alternative, nelle specifiche condizioni d'incendio dell'attività.],
   caption: [Modalità progettuali per soluzioni alternative],
-) <ref_s09_reftable3>
+) <tab_s09_soluzioni_alternative>
 
 #figure(
-  image("assets/s09-02-autoscala.png", width: 100%),
+  image("fig/fig_sviluppo_autoscala_posizioni_accessibili.png", width: 100%),
   caption: [Sviluppo autoscala e posizioni accessibili],
-) <ref_s09_refillustration1>
+) <fig_sviluppo_autoscala_posizioni_accessibili>
 
 === Accostabilità dell'autoscala <ch_operativit_antincendio_accostabilit_dellautoscala>
 
-+ Per consentire l'intervento dell'autoscala dei Vigili del fuoco, gli accessi all'attività dalla via pubblica devono possedere i requisiti minimi di cui a @ref_s09_reftable4.
-+ Deve essere assicurata la possibilità d'accostamento agli edifici dell'autoscala sviluppata come nell'@ref_s09_refillustration1 ad almeno una finestra o balcone di ogni piano a quota >~#qty("12", "m").
++ Per consentire l'intervento dell'autoscala dei Vigili del fuoco, gli accessi all'attività dalla via pubblica devono possedere i requisiti minimi di cui a @tab_accostabilita_autoscala.
++ Deve essere assicurata la possibilità d'accostamento agli edifici dell'autoscala sviluppata come nell'@fig_sviluppo_autoscala_posizioni_accessibili ad almeno una finestra o balcone di ogni piano a quota >~#qty("12", "m").
 
 
 #figure(
@@ -142,7 +142,7 @@
     ),
   ),
   caption: [Requisiti minimi accessi all'attività da pubblica via per mezzi di soccorso],
-) <ref_s09_reftable4>
+) <tab_accostabilita_autoscala>
 
 === Accesso ai piani per soccorritori <ch_operatività_accesso>
 
@@ -156,10 +156,10 @@
 + La _colonna a secco_ deve essere progettata, realizzata, esercita e manutenuta a regola d'arte, secondo quanto prescritto dalle specifiche regolamentazioni, dalle norme di buona tecnica e dalle istruzioni fornite dal fabbricante.
 + All'estremità esterna di ciascuna colonna a secco deve essere installato un attacco di mandata per autopompa dei Vigili del fuoco.
 + In corrispondenza dei singoli piani delle vie d'esodo verticali, deve essere installata una valvola manuale di intercettazione con attacco DN~45, munita del relativo tappo di chiusura. Le valvole in corrispondenza dei piani devono essere facilmente accessibili e protette dagli urti e non devono costituire elemento di ostacolo all'esodo.
-+ Per la progettazione, realizzazione ed esercizio della _colonna a secco,_ si devono impiegare le indicazioni di cui a @ref_s09_reftable5.
++ Per la progettazione, realizzazione ed esercizio della _colonna a secco,_ si devono impiegare le indicazioni di cui a @tab_s09_colonna_secco_1.
 + Gli attacchi di mandata per autopompa per la colonna a secco devono:
   + essere posizionati in modo che sia consentito il sicuro collegamento della motopompa dei Vigili del fuoco ai dispositivi stessi;
-  + essere contrassegnati in modo da permettere l'immediata individuazione dei dispositivi mediante cartelli recanti la dicitura di @ref_s09_reftable6 riportante, solo in presenza di più attacchi per autopompa, la specificazione dell'area servita.
+  + essere contrassegnati in modo da permettere l'immediata individuazione dei dispositivi mediante cartelli recanti la dicitura di @tab_s09_colonna_secco_2 riportante, solo in presenza di più attacchi per autopompa, la specificazione dell'area servita.
 + Le valvole manuali di intercettazione con attacco DN~45 presso i piani dell'attività devono essere contrassegnate mediante cartelli UNI EN ISO~7010-F004.
 + La colonna a secco deve essere sottoposta a verifiche periodiche di funzionalità e ad operazioni di manutenzione (@ch_gestione_sicurezza). Le modalità di verifica di funzionalità e le operazioni di manutenzione possono essere ricavate dalle indicazioni applicabili delle norme UNI~10779 e UNI TS~11559.
 
@@ -175,7 +175,7 @@
     [Si consideri una pressione dell'alimentazione da autopompa dei Vigili del fuoco pari a #qty("0,8", "MPa").],
   ),
   caption: [Indicazioni progettuali per la colonna a secco],
-) <ref_s09_reftable5>
+) <tab_s09_colonna_secco_1>
 
 
 #figure(
@@ -187,9 +187,9 @@
     [COLONNA A SECCO PER VVF \\ AREA SERVITA: ..................],
   ),
   caption: [Cartello per colonna a secco],
-) <ref_s09_reftable6>
+) <tab_s09_colonna_secco_2>
 
-=== Riferimenti <ch_operativit_antincendio_riferimenti>
+=== Riferimenti
 
 + [Si indicano i seguenti riferimenti:
 

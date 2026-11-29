@@ -1,23 +1,20 @@
 #import "../../codicepi-template.typ": (
-  qty,
-  Rvita, nota, ta, ta-criteri-attribuzione, ta-livelli-prestazione, ta-soluzioni-alternative, tf, th,  Rbeni,
-  qfd,
-  qf,
-
+  Rbeni, Rvita, nota, qf, qfd, qty, tab, tab-criteri-attribuzione, tab-livelli-prestazione, tab-soluzioni-alternative,
+  tf, th,
 )
 
 == Resistenza al fuoco <ch_resistenza_al_fuoco>
 
-=== Premessa <ch_resistenza_al_fuoco_premessa>
+=== Premessa
 
 + La finalità della resistenza al fuoco è quella di garantire la _capacità portante delle strutture_ in condizioni di incendio nonché la _capacità di compartimentazione_, per un tempo minimo necessario al raggiungimento degli _obiettivi di sicurezza di prevenzione incendi_.
 + @ch_compartimentazione sulle misure di _compartimentazione_ costituisce complemento al presente capitolo.
 
-=== Livelli di prestazione <ch_resistenza_al_fuoco_livelli_di_prestazione>
+=== Livelli di prestazione
 
-+ @ref_s02_reftable0 riporta i livelli di prestazione attribuibili alle _opere da costruzione_ per la presente misura antincendio.
++ @tab_s02_livelli_prestazione riporta i livelli di prestazione attribuibili alle _opere da costruzione_ per la presente misura antincendio.
 
-#ta-livelli-prestazione(
+#tab-livelli-prestazione(
   [I],
   [Assenza di conseguenze esterne per collasso strutturale],
   [II],
@@ -29,35 +26,48 @@
   [V],
   [Requisiti di resistenza al fuoco tali da garantire, dopo la fine dell'incendio, il mantenimento della totale funzionalità della costruzione stessa.],
   caption: [Livelli di prestazione],
-) <ref_s02_reftable0>
+) <tab_s02_livelli_prestazione>
 
-=== Criteri di attribuzione dei livelli di prestazione <ch_resistenza_al_fuoco_criteri_di_attribuzione_dei_livelli_di_prestazione>
+=== Criteri di attribuzione dei livelli di prestazione
 
-+ @ref_s02_reftable1 riporta i criteri _generalmente accettati_ per l'attribuzione dei singoli livelli di prestazione.
++ @tab_s02_criteri_attribuzione_livelli_prestazione riporta i criteri _generalmente accettati_ per l'attribuzione dei singoli livelli di prestazione.
 
-#ta-criteri-attribuzione(
+#tab-criteri-attribuzione(
   [I],
-  [Opere da costruzione, comprensive di eventuali manufatti di servizio adiacenti nonché dei relativi impianti tecnologici di servizio, dove sono verificate _tutte_ le seguenti condizioni: \ compartimentate rispetto ad altre opere da costruzione eventualmente adiacenti e strutturalmente separate da esse e tali che l'eventuale cedimento strutturale non arrechi danni ad altre opere da costruzione o all'esterno del confine dell'area su cui sorge l'attività medesima; \ adibite ad attività afferenti ad un solo _responsabile dell'attività_ e con profilo di rischio #Rbeni pari ad 1; \ non adibite ad attività che comportino presenza di occupanti, ad esclusione di quella occasionale e di breve durata di personale addetto.],
+  [Opere da costruzione, comprensive di eventuali manufatti di servizio adiacenti nonché dei relativi impianti tecnologici di servizio, dove sono verificate _tutte_ le seguenti condizioni:
+    - compartimentate rispetto ad altre opere da costruzione eventualmente adiacenti e strutturalmente separate da esse e tali che l'eventuale cedimento strutturale non arrechi danni ad altre opere da costruzione o all'esterno del confine dell'area su cui sorge l'attività medesima;
+    - adibite ad attività afferenti ad un solo _responsabile dell'attività_ e con profilo di rischio #Rbeni pari ad 1;
+    - non adibite ad attività che comportino presenza di occupanti, ad esclusione di quella occasionale e di breve durata di personale addetto.
+  ],
   [II],
-  [Opere da costruzione o porzioni di opere da costruzione, comprensive di eventuali manufatti di servizio adiacenti nonché dei relativi impianti tecnologici di servizio, dove sono verificate _tutte_ le seguenti condizioni: \ compartimentate rispetto ad altre opere da costruzione eventualmente adiacenti; \ strutturalmente separate da altre opere da costruzione e tali che l'eventuale cedimento strutturale non arrechi danni alle stesse o all'esterno del confine dell'area su cui sorge l'attività medesima; oppure, in caso di assenza di separazione strutturale, tali che l'eventuale cedimento della porzione non arrechi danni al resto dell'opera da costruzione o all'esterno del confine dell'area su cui sorge l'attività medesima; \ adibite ad attività afferenti ad un solo _responsabile dell'attività_ e con i seguenti profili di rischio: \ #Rvita compresi in A1, A2, A3, A4; \ #Rbeni pari ad 1; \ densità di affollamento ≤~0,2~persone/m#super[2]; \ non prevalentemente destinate ad occupanti con disabilità; \ aventi piani situati a quota compresa tra #qty("-5", "m")~e~#qty("12", "m").],
+  [Opere da costruzione o porzioni di opere da costruzione, comprensive di eventuali manufatti di servizio adiacenti nonché dei relativi impianti tecnologici di servizio, dove sono verificate _tutte_ le seguenti condizioni:
+    - compartimentate rispetto ad altre opere da costruzione eventualmente adiacenti;
+    - strutturalmente separate da altre opere da costruzione e tali che l'eventuale cedimento strutturale non arrechi danni alle stesse o all'esterno del confine dell'area su cui sorge l'attività medesima; oppure, in caso di assenza di separazione strutturale, tali che l'eventuale cedimento della porzione non arrechi danni al resto dell'opera da costruzione o all'esterno del confine dell'area su cui sorge l'attività medesima;
+    - adibite ad attività afferenti ad un solo _responsabile dell'attività_ e con i seguenti profili di rischio:
+      - #Rvita compresi in A1, A2, A3, A4;
+      - #Rbeni pari ad 1;
+    - densità di affollamento ≤~0,2~persone/m#super[2];
+    - non prevalentemente destinate ad occupanti con disabilità;
+    - aventi piani situati a quota compresa tra #qty("-5", "m") e #qty("12", "m").  // FIXME qty take the font from context
+  ],
   [III],
   [Opere da costruzione non ricomprese negli altri criteri di attribuzione.],
   [IV, V],
   [Su specifica richiesta del committente, previsti da capitolati tecnici di progetto, richiesti dalla autorità competente per opere da costruzione destinate ad attività di particolare importanza.],
   caption: [Criteri di attribuzione dei livelli di prestazione],
-) <ref_s02_reftable1>
+) <tab_s02_criteri_attribuzione_livelli_prestazione> // FIXME punti elenco
 
 #nota[La definizione di _responsabile dell'attività_ è riportata in @ch_definizioni.]
 
-=== Soluzioni progettuali <ch_resistenza_al_fuoco_soluzioni_progettuali>
+=== Soluzioni progettuali
 
-==== Soluzioni conformi per il livello di prestazione I <ch_resistenza_al_fuoco_soluzioni_conformi_per_il_livello_di_prestazione_i>
+==== Soluzioni conformi per il livello di prestazione I
 
 + Deve essere interposta _distanza di separazione_ su spazio a cielo libero non inferiore alla massima altezza della costruzione verso altre opere da costruzione e verso il confine dell'area su cui sorge l'attività medesima.
 + Deve essere limitata la propagazione dell'incendio verso le altre opere da costruzione o all'esterno del confine dell'area su cui sorge l'attività medesima, adottando le soluzioni indicate a @ch_compartimentazione.
 + Non è richiesta all'opera da costruzione alcuna prestazione minima di capacità portante in condizioni di incendio, o di compartimentazione interna.
 
-==== Soluzioni conformi per il livello di prestazione II <ch_resistenza_al_fuoco_soluzioni_conformi_per_il_livello_di_prestazione_ii>
+==== Soluzioni conformi per il livello di prestazione II
 
 + Deve essere interposta _distanza di separazione_ su spazio a cielo libero come previsto per il livello di prestazione~I.
 + Devono essere verificate le prestazioni di resistenza al fuoco delle costruzioni in base agli incendi convenzionali di progetto come previsto a @ch_resistenza_al_fuoco_verifica_delle_prestazioni_di_resistenza_al_fuococon_incendi_convenzionali_di_progetto.
@@ -66,7 +76,7 @@
 ==== Soluzioni conformi per il livello di prestazione III <ch_resistenza_al_fuoco_soluzioni_conformi_per_il_livello_di_prestazione_iii>
 
 + Devono essere verificate le prestazioni di resistenza al fuoco delle costruzioni in base agli incendi convenzionali di progetto come previsto a @ch_resistenza_al_fuoco_verifica_delle_prestazioni_di_resistenza_al_fuococon_incendi_convenzionali_di_progetto.
-+ La _classe minima di resistenza al fuoco_ è ricavata per compartimento in relazione al carico di incendio specifico di progetto #qfd come indicato in @ref_s02_reftable2.
++ La _classe minima di resistenza al fuoco_ è ricavata per compartimento in relazione al carico di incendio specifico di progetto #qfd come indicato in @tab_soluzioni_conformi_livello_prestazione_iii.
 
 
 #figure(
@@ -85,9 +95,9 @@
     [#qfd > #qty("2400", "MJ/m^2")], [240],
   ),
   caption: [Classe minima di resistenza al fuoco],
-) <ref_s02_reftable2>
+) <tab_soluzioni_conformi_livello_prestazione_iii>
 
-==== Soluzioni conformi per il livello di prestazione IV <ch_resistenza_al_fuoco_soluzioni_conformi_per_il_livello_di_prestazione_iv>
+==== Soluzioni conformi per il livello di prestazione IV
 
 + Ai fini della verifica della capacità portante in condizioni di incendio si applicano le soluzioni conformi valide per il livello di prestazione~III di cui a @ch_resistenza_al_fuoco_soluzioni_conformi_per_il_livello_di_prestazione_iii. Non possono essere impiegate le indicazioni di @ch_resistenza_al_fuoco_elementi_strutturali_secondari e @ch_resistenza_al_fuoco_strutture_vulnerabili_in_condizioni_di_incendio.
 + Ai fini del controllo del danneggiamento di tutti gli elementi di compartimentazione sia orizzontali che verticali ad esclusione delle chiusure dei varchi (es.~porte, serrande, barriere passive,~...), appartenenti sia al compartimento di primo innesco che agli altri, vanno verificati i seguenti limiti di deformabilità nelle condizioni di carico termico e meccanico previste per le soluzioni conformi del livello di prestazione~III:
@@ -99,13 +109,13 @@
 + I giunti tra gli elementi di compartimentazione, se presenti, devono essere in grado di assecondare i movimenti previsti in condizioni di incendio. A tale fine è possibile impiegare giunti lineari testati in base alla norma EN~1366-4, caratterizzati dalla _percentuale di movimento_ (M%) idonea.
 + Ai fini della capacità di compartimentazione, gli elementi di chiusura dei vani di comunicazione fra compartimenti devono essere a tenuta di fumo (EI~S#sub[200]) e le pareti devono essere dotate di _resistenza meccanica_ (M) aggiuntiva, per una classe determinata come per il livello di prestazione~III.
 
-==== Soluzioni conformi per il livello di prestazione V <ch_resistenza_al_fuoco_soluzioni_conformi_per_il_livello_di_prestazione_v>
+==== Soluzioni conformi per il livello di prestazione V
 
 + Ai fini della verifica della capacità portante in condizioni di incendio, della deformabilità (per il danneggiamento strutturale) e della compartimentazione si applicano le prescrizioni valide per il livello di prestazione~IV.
 + Non si forniscono soluzioni conformi per la verifica degli impianti ritenuti significativi ai fini della funzionalità dell'opera.
 + Ai fini del controllo del danneggiamento di tutti gli elementi strutturali vanno verificati i limiti di deformabilità imposti dalle NTC per le verifiche agli stati limite di esercizio. Dette verifiche vanno condotte nelle condizioni di carico termico e meccanico previste per le soluzioni conformi del livello di prestazione~III.
 
-==== Soluzioni alternative per il livello di prestazione I <ch_resistenza_al_fuoco_soluzioni_alternative_per_il_livello_di_prestazione_i>
+==== Soluzioni alternative per il livello di prestazione I
 
 + Sono ammesse _soluzioni alternative_, costituite da:
   + compartimentazione rispetto ad altre costruzioni;
@@ -114,15 +124,15 @@
 + Ai fini della verifica della compartimentazione rispetto ad altre costruzioni, sono ritenute idonee le soluzioni conformi o alternative indicate per il livello di prestazione~II della misura antincendio compartimentazione (@ch_compartimentazione);
 + Ai fini della verifica dell'assenza di danneggiamento ad altre costruzioni, devono essere adottate soluzioni atte a dimostrare analiticamente, che il meccanismo di collasso strutturale in condizioni di incendio non arrechi danni ad altre costruzioni. Dette verifiche devono essere condotte in base agli scenari di incendio di progetto ed ai relativi incendi convenzionali di progetto rappresentati da curve naturali di incendio secondo @ch_resistenza_al_fuoco_verifica_delle_prestazioni_di_resistenza_al_fuococon_curve_naturali_di_incendio.
 + Al fine di dimostrare il raggiungimento del collegato _livello di prestazione_ il progettista deve impiegare uno dei metodi di cui a @ch_progettazione_metodi.
-+ In @ref_s02_reftable3 sono riportate alcune modalità _generalmente accettate_ per la progettazione di soluzioni alternative. Il progettista può comunque impiegare modalità diverse da quelle elencate.
++ In @tab_soluzioni_alternative_livello_prestazione sono riportate alcune modalità _generalmente accettate_ per la progettazione di soluzioni alternative. Il progettista può comunque impiegare modalità diverse da quelle elencate.
 
-#ta-soluzioni-alternative(
+#tab-soluzioni-alternative(
   [Verifica dell'assenza di danneggiamento ad altre costruzioni],
   [Si dimostri _analiticamente_ che il meccanismo di collasso dell'opera da costruzione sia di tipo _implosivo_ utilizzando, ad esempio, uno o più degli accorgimenti tecnici di seguito elencati che consentano di _guidare_ la modalità di collasso: \ adozione di criteri di gerarchia di resistenza al fuoco (es.~assegnazione di sovraresistenza al fuoco alle strutture perimetrali dell'opera da costruzione rispetto a quelle interne,~...); \ distribuzione spaziale dei carichi di incendio verso zone interne; \ adozione di forme strutturali convenienti (es.~con inclinazione verso l'interno,~...); \ adozione di _elementi chiave_ in posizione opportuna; \ impiego di sistemi automatici per il controllo dell'incendio a _disponibilità superiore_; \ impilaggio piramidale dei materiali combustibili stoccati; \ adozione di vincoli che agevolino il collasso implosivo.],
   caption: [Modalità progettuali per soluzioni alternative, livello di prestazione I],
-) <ref_s02_reftable3>
+) <tab_soluzioni_alternative_livello_prestazione>
 
-==== Soluzioni alternative per il livello di prestazione II <ch_resistenza_al_fuoco_soluzioni_alternative_per_il_livello_di_prestazione_ii>
+==== Soluzioni alternative per il livello di prestazione II
 
 + Sono ammesse _soluzioni alternative_, costituite da:
   + compartimentazione rispetto ad altre costruzioni;
@@ -139,15 +149,15 @@
 + Le soluzioni alternative per il livello di prestazione~III si ottengono verificando le prestazioni di resistenza al fuoco delle costruzioni in base agli scenari di incendio di progetto ed ai relativi incendi convenzionali di progetto rappresentati da curve naturali di incendio secondo @ch_resistenza_al_fuoco_verifica_delle_prestazioni_di_resistenza_al_fuococon_curve_naturali_di_incendio.
 + Per la verifica della _capacità di compartimentazione_ all'interno dell'attività sono possibili soluzioni alternative.
 + Al fine di dimostrare il raggiungimento del collegato _livello di prestazione_ il progettista deve impiegare uno dei metodi di cui a @ch_progettazione_metodi.
-+ In @ref_s02_reftable4 sono riportate alcune modalità _generalmente accettate_ per la progettazione di soluzioni alternative. Il progettista può comunque impiegare modalità diverse da quelle elencate.
++ In @tab_soluzioni_alternative_livello_prestazione_iii sono riportate alcune modalità _generalmente accettate_ per la progettazione di soluzioni alternative. Il progettista può comunque impiegare modalità diverse da quelle elencate.
 
-#ta-soluzioni-alternative(
+#tab-soluzioni-alternative(
   [Verifica della capacità di compartimentazione all'interno dell'attività],
   [Il progettista valuta l'impiego di sistemi di controllo dell'incendio a _disponibilità superiore_ al fine di dimostrare la capacità di compartimentazione interna (es.~sistemi di controllo del fumo e calore,~...)],
   caption: [Modalità progettuali per soluzioni alternative, livello di prestazione III],
-) <ref_s02_reftable4>
+) <tab_soluzioni_alternative_livello_prestazione_iii>
 
-==== Soluzioni alternative per i livelli di prestazione IV e V <ch_resistenza_al_fuoco_soluzioni_alternative_per_i_livelli_di_prestazione_iv_e_v>
+==== Soluzioni alternative per i livelli di prestazione IV e V
 
 + Sono ammesse _soluzioni alternative_.
 + Le soluzioni alternative per i livelli di prestazione IV e V, si ottengono verificando i parametri di danneggiamento e di funzionalità previsti dal progettista e dalla committenza, oltre alle verifiche di cui a @ch_resistenza_al_fuoco_soluzioni_alternative_per_il_livello_di_prestazione_iii. Le soluzioni dovranno essere comunque ricercate nel rispetto delle NTC.
@@ -162,7 +172,7 @@
 + Nei casi in cui il carico di incendio specifico di progetto venga determinato con riferimento all'effettiva area di pertinenza dello stesso, si ottengono in genere classi superiori rispetto a quelle riferite all'intero compartimento. Gli elementi interessati dalla distribuzione disuniforme del carico di incendio sono individuati in relazione alla prossimità con lo stesso.
 + Le curve nominali di incendio devono essere applicate ad un compartimento dell'edificio alla volta, salvo il caso degli edifici multipiano laddove elementi orizzontali di separazione con resistenza al fuoco adeguata al carico d'incendio dell'area sottostante, consentano di considerare separatamente il carico di incendio dei singoli piani.
 
-#nota[Ad esempio, nel caso di compartimento multipiano in presenza di scale di tipo aperto, con solai che garantiscono un'adeguata capacità di compartimentazione, è ammesso considerare il carico di incendio agente separatamente sui singoli piani, poiché è prevedibile un ritardo non trascurabile della diffusione dell'incendio dal piano di origine a quelli immediatamente superiori. Si riporta un esempio di calcolo in @ref_s02_reftable8.]
+#nota[Ad esempio, nel caso di compartimento multipiano in presenza di scale di tipo aperto, con solai che garantiscono un'adeguata capacità di compartimentazione, è ammesso considerare il carico di incendio agente separatamente sui singoli piani, poiché è prevedibile un ritardo non trascurabile della diffusione dell'incendio dal piano di origine a quelli immediatamente superiori. Si riporta un esempio di calcolo in @tab_s02_procedura_calcolo_carico_incendio_specifico_progetto_4.]
 
 + In caso di compartimenti con elementi di compartimentazione comuni, la classe di tali elementi deve essere coerente con quella del compartimento di origine dell'incendio.
 + In generale, la classe di resistenza al fuoco di elementi orizzontali di separazione deve essere coerente con quella del compartimento sottostante.
@@ -179,7 +189,7 @@
 
 + Le curve di incendio naturale devono essere determinate per lo specifico compartimento antincendio, con riferimento a metodi di riconosciuta affidabilità come quelli di cui al comma~3 e facendo riferimento, quando necessario, al carico di incendio specifico di progetto #qfd di cui a @ch_resistenza_al_fuoco_procedura_per_il_calcolo_del_carico_di_incendio_specifico_di_progetto ponendo pari ad~1 i coefficienti~δ#sub[ni] relativi alle _misure antincendio_ che si intende modellare secondo i criteri di cui a @ch_fse_scenari.
 
-#nota[Ad esempio, per i modelli di incendio _sperimentali_, _localizzati_ di UNI EN 1991-1-2 e _numerici avanzati_ di fluidodinamica computazionale si impiega #qf. Per le _curve parametriche_ interne o per elementi esterni di UNI EN 1991-1-2 si usa #qfd. Per i _modelli a zona_ si usa #qfd ponendo pari a~1 i coefficienti δ#sub[ni] (@ref_s02_reftable7) relativi alle misure antincendio modellate.]
+#nota[Ad esempio, per i modelli di incendio _sperimentali_, _localizzati_ di UNI EN 1991-1-2 e _numerici avanzati_ di fluidodinamica computazionale si impiega #qf. Per le _curve parametriche_ interne o per elementi esterni di UNI EN 1991-1-2 si usa #qfd. Per i _modelli a zona_ si usa #qfd ponendo pari a~1 i coefficienti δ#sub[ni] (@tab_s02_procedura_calcolo_carico_incendio_specifico_progetto_3) relativi alle misure antincendio modellate.]
 
 + I valori del carico d'incendio e delle caratteristiche del compartimento antincendio costituiscono un vincolo d'esercizio per le attività da svolgere all'interno della costruzione.
 + I criteri di progettazione degli elementi strutturali resistenti al fuoco sono riportati in @ch_resistenza_al_fuoco_criteri_di_progettazione_strutturale_in_caso_di_incendio.
@@ -190,7 +200,7 @@
 
 $
   theta_(g) = 20 + 345 log_(10)(8 dot t + 1)
-$ <ref_s02_reftext0>
+$
 
 dove:
 
@@ -202,7 +212,7 @@ t tempo [minuti]
 
 $
   theta_(g) = 1080 (1 - 0,325 dot e^(-0,167t) - 0,675 dot e^(-2,5t)) + 20
-$ <ref_s02_reftext1>
+$
 
 dove:
 
@@ -214,7 +224,7 @@ t tempo [minuti]
 
 $
   theta_(g) = 660 (1 - 0,687 dot e^(-0,32t) - 0,313 dot e^(-3,8t)) + 20
-$ <ref_s02_reftext2>
+$
 
 dove:
 
@@ -224,7 +234,7 @@ t tempo [minuti]
 
 === Criteri di progettazione strutturale in caso di incendio <ch_resistenza_al_fuoco_criteri_di_progettazione_strutturale_in_caso_di_incendio>
 
-==== Criteri generali <ch_resistenza_al_fuoco_criteri_generali>
+==== Criteri generali
 
 + La capacità del sistema strutturale in caso di incendio si determina sulla base della capacità portante propria degli elementi strutturali singoli, di porzioni di struttura o dell'intero sistema costruttivo, comprese le condizioni di carico e di vincolo, tenendo conto della eventuale presenza di materiali protettivi.
 + Le deformazioni ed espansioni imposte o impedite dovute ai cambiamenti di temperatura per effetto dell'esposizione al fuoco producono sollecitazioni indirette, forze e momenti nei singoli elementi strutturali, che devono essere tenuti in considerazione, ad eccezione dei seguenti casi: \ Di conseguenza le soluzioni conformi possono essere adottate con riferimento alla capacità portante propria di elementi strutturali singoli, mentre le soluzioni alternative devono essere studiate facendo riferimento alla capacità portante di porzioni di struttura o dell'intero sistema strutturale, a meno di verificare a priori che, per la particolare struttura in oggetto, l'effetto delle deformazioni ed espansioni dovute ai cambiamenti di temperatura sia trascurabile.
@@ -253,7 +263,7 @@ t tempo [minuti]
 + Attesa la ridotta resistenza al fuoco delle strutture di cui al comma~1, esse si ritengono preferibilmente idonee solo per costruzioni per le quali sono richiesti i livelli di prestazione~I o II.
 + Non si esclude la possibilità di impiego delle strutture di cui al comma~1 per livelli di prestazione superiori al II.
 
-#nota[In base a @ref_s02_reftable2, per #qfd ≤~#qty("200", "MJ/m^2") non sono richiesti requisiti minimi di resistenza al fuoco per le strutture.]
+#nota[In base a @tab_soluzioni_conformi_livello_prestazione_iii, per #qfd ≤~#qty("200", "MJ/m^2") non sono richiesti requisiti minimi di resistenza al fuoco per le strutture.]
 
 + In caso di produzioni strutturali in serie, sono ammesse valutazioni di resistenza al fuoco valide per costruzioni tipologiche o per prototipi. Il _professionista antincendio_ provvede a certificare i requisiti di resistenza al fuoco delle strutture in opera verificando, in particolare, il rispetto delle ipotesi alla base delle verifiche di resistenza al fuoco condotte sui prototipi.
 
@@ -263,23 +273,23 @@ t tempo [minuti]
 
 $
   q_(f,d) = delta_(q 1) dot delta_(q 2) dot delta_(n) dot q_(f)
-$ <ref_s02_reftext3>
+$
 
 dove:
 
 #qfd carico d'incendio specifico di progetto [MJ/m#super[2]]
 
-δ#sub[q1] fattore che tiene conto del rischio di incendio in relazione alla dimensione del compartimento e i cui valori sono definiti in @ref_s02_reftable5.
+δ#sub[q1] fattore che tiene conto del rischio di incendio in relazione alla dimensione del compartimento e i cui valori sono definiti in @tab_s02_procedura_calcolo_carico_incendio_specifico_progetto_1.
 
-δ#sub[q2] è il fattore che tiene conto del rischio di incendio in relazione al tipo di attività svolta nel compartimento e i cui valori sono definiti in @ref_s02_reftable6.
+δ#sub[q2] è il fattore che tiene conto del rischio di incendio in relazione al tipo di attività svolta nel compartimento e i cui valori sono definiti in @tab_s02_procedura_calcolo_carico_incendio_specifico_progetto_2.
 
-$delta_n = product_(i) delta_(n i)$è il fattore che tiene conto delle differenti _misure antincendio_ del compartimento ed i cui valori sono definiti in @ref_s02_reftable7.
+$delta_n = product_(i) delta_(n i)$è il fattore che tiene conto delle differenti _misure antincendio_ del compartimento ed i cui valori sono definiti in @tab_s02_procedura_calcolo_carico_incendio_specifico_progetto_3.
 
 #qf è il valore nominale del carico d'incendio specifico da determinarsi secondo la formula: [MJ/m#super[2]]
 
 $
   q_f = (sum_(i=1)^n g_i dot H_i dot m_i dot psi_i) / A
-$ <ref_s02_reftext4>
+$ <equ_procedura_calcolo_carico_incendio_specifico_progetto>
 
 dove:
 
@@ -299,7 +309,7 @@ m#sub[i] fattore di partecipazione alla combustione dell'i-esimo materiale combu
 
 A _superficie lorda_ del piano del compartimento o, nel caso degli incendi localizzati, _superficie_ _lorda_ effettiva di distribuzione del carico di incendio. [m#super[2]]
 
-#nota[Si riporta un esempio di calcolo in @ref_s02_reftable8]
+#nota[Si riporta un esempio di calcolo in @tab_s02_procedura_calcolo_carico_incendio_specifico_progetto_4]
 
 
 #figure(
@@ -317,7 +327,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     [1000 ≤ A < 2500], [1,40], [A ≥ 10000], [2,00],
   ),
   caption: [Parametri per la definizione del fattore δ#sub[q1]],
-) <ref_s02_reftable5>
+) <tab_s02_procedura_calcolo_carico_incendio_specifico_progetto_1>
 
 
 #figure(
@@ -338,7 +348,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     [1,20],
   ),
   caption: [Parametri per la definizione del fattore δ#sub[q2]],
-) <ref_s02_reftable6>
+) <tab_s02_procedura_calcolo_carico_incendio_specifico_progetto_2>
 
 
 #figure(
@@ -380,12 +390,14 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     )[Operatività antincendio di livello di prestazione IV \ (@ch_operatività)],
     [δ#sub[n10]],
     [0,81],
-    table.cell(colspan: 4)[[1] Gli addetti antincendio devono garantire la presenza continuativa durante le #qty("24", "h").],
+    table.cell(
+      colspan: 4,
+    )[[1] Gli addetti antincendio devono garantire la presenza continuativa durante le #qty("24", "h").],
   ),
   caption: [Parametri per la definizione dei fattori δ#sub[ni]],
-) <ref_s02_reftable7>
+) <tab_s02_procedura_calcolo_carico_incendio_specifico_progetto_3>
 
-+ Qualora, in alternativa all'@ref_s02_reftext4, si pervenga alla determinazione di #qf attraverso una valutazione statistica del carico di incendio per la specifica attività, si deve far riferimento a valori con probabilità di superamento <~#qty("20", "%"). Considerazioni aggiuntive utili a tale scopo sono fornite in @ch_resistenza_al_fuoco_indicazioni_aggiuntive_sulla_determinazione_statisticadel_carico_di_incendio.
++ Qualora, in alternativa all'@equ_procedura_calcolo_carico_incendio_specifico_progetto, si pervenga alla determinazione di #qf attraverso una valutazione statistica del carico di incendio per la specifica attività, si deve far riferimento a valori con probabilità di superamento <~#qty("20", "%"). Considerazioni aggiuntive utili a tale scopo sono fornite in @ch_resistenza_al_fuoco_indicazioni_aggiuntive_sulla_determinazione_statisticadel_carico_di_incendio.
 + In caso di presenza di strutture portanti lignee nel compartimento va seguita la procedura di cui a @ch_resistenza_al_fuoco_procedura_per_il_calcolo_del_contributo_al_carico_di_incendio_di_strutture_in_legno
 + Fatto salvo quanto indicato al comma~6 di @ch_resistenza_al_fuoco_verifica_delle_prestazioni_di_resistenza_al_fuococon_incendi_convenzionali_di_progetto, lo spazio di riferimento generalmente coincide con il compartimento antincendio considerato e il carico di incendio specifico è quindi riferito alla _superficie lorda del piano_ del compartimento stesso, nell'ipotesi di una distribuzione sufficientemente uniforme del carico di incendio.
 + In caso di marcata e ben identificata distribuzione _disomogenea_ del carico di incendio, il valore del _carico d'incendio specifico_ #qf è riferito anche all'effettiva distribuzione dello stesso.
@@ -403,7 +415,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     [Nel caso di compartimento _multipiano_ non ricadente nella fattispecie di cui al comma~6 di @ch_resistenza_al_fuoco_verifica_delle_prestazioni_di_resistenza_al_fuococon_incendi_convenzionali_di_progetto, la _superficie lorda del piano del compartimento_~A per il calcolo del #qf è pari all'area della proiezione in pianta del compartimento. In questo esempio: A = A#sub[1]],
   ),
   caption: [Esempi di calcolo del carico di incendio specifico #qf per compartimenti multipiano],
-) <ref_s02_reftable8>
+) <tab_s02_procedura_calcolo_carico_incendio_specifico_progetto_4>
 
 ==== Indicazioni aggiuntive sulla determinazione statistica \ del carico di incendio <ch_resistenza_al_fuoco_indicazioni_aggiuntive_sulla_determinazione_statisticadel_carico_di_incendio>
 
@@ -411,7 +423,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
   + per attività con variabilità molto limitate per quanto riguarda il mobilio o le merci in deposito, come ad esempio abitazioni, alberghi, ospedali, uffici e scuole è possibile scegliere un valore del coefficiente moltiplicativo compreso tra 1,20 e 1,50;
   + per attività con variabilità maggiori per quanto riguarda il mobilio o le merci in deposito, come ad esempio centri commerciali, grandi magazzini attività industriali è possibile scegliere un valore del coefficiente moltiplicativo compreso tra 1,20 e 1,75.
 
-+ Nell'appendice E della norma UNI EN 1991-1-2 è presente @ref_s02_reftable9 ove sono riportate le densità di carico di incendio per diverse destinazioni d'uso, sia come valore medio che come frattile #qty("80", "%").
++ Nell'appendice E della norma UNI EN 1991-1-2 è presente @tab_indicazioni_aggiuntive_determinazione_statistica_carico_incendio ove sono riportate le densità di carico di incendio per diverse destinazioni d'uso, sia come valore medio che come frattile #qty("80", "%").
 
 
 #figure(
@@ -430,16 +442,16 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     [Trasporti (spazio pubblico)], [100], [122],
   ),
   caption: [Densità di carico di incendio da UNI EN 1991-1-2],
-) <ref_s02_reftable9>
+) <tab_indicazioni_aggiuntive_determinazione_statistica_carico_incendio>
 
 ==== Procedura per il calcolo del contributo al carico di incendio di strutture in legno <ch_resistenza_al_fuoco_procedura_per_il_calcolo_del_contributo_al_carico_di_incendio_di_strutture_in_legno>
 
 + Il contributo degli elementi strutturali di legno può essere determinato attraverso il seguente procedimento:
   + si determina la classe del compartimento prescindendo inizialmente dalla presenza degli elementi strutturali lignei; tale classe, ai soli fini della determinazione di cui al successivo punto b, non potrà in ogni caso essere inferiore a #qty("15", "min");
-  + si calcola lo spessore di carbonizzazione degli elementi strutturali di legno corrispondente alla classe determinata al punto precedente, adottando come valori di riferimento della velocità di carbonizzazione quelli contenuti nella norma UNI EN 1995-1-2 "_Progettazione delle strutture di legno - Parte 1–2: Regole generali - Progettazione strutturale contro l'incendio_" di cui si riporta uno stralcio in @ref_s02_reftable10. \ In caso di elementi strutturali di legno dotati di rivestimenti protettivi antincendio si può procedere al calcolo dello spessore di carbonizzazione tenendo conto delle specifiche indicazioni fornite dalla norma UNI EN 1995-1-2.
+  + si calcola lo spessore di carbonizzazione degli elementi strutturali di legno corrispondente alla classe determinata al punto precedente, adottando come valori di riferimento della velocità di carbonizzazione quelli contenuti nella norma UNI EN 1995-1-2 "_Progettazione delle strutture di legno - Parte 1–2: Regole generali - Progettazione strutturale contro l'incendio_" di cui si riporta uno stralcio in @tab_procedura_calcolo_contributo_carico_incendio_strutture_legno. \ In caso di elementi strutturali di legno dotati di rivestimenti protettivi antincendio si può procedere al calcolo dello spessore di carbonizzazione tenendo conto delle specifiche indicazioni fornite dalla norma UNI EN 1995-1-2.
   + si determina definitivamente la classe del compartimento, tenendo anche conto del carico di incendio specifico relativo alle parti di elementi strutturali di legno corrispondenti allo spessore di cui al punto b. che hanno partecipato alla combustione.
 
-+ Per tipologie di legnami non espressamente riportate in @ref_s02_reftable10, ci si potrà regolare per analogia assumendo in ogni caso valori conservativi ai fini della sicurezza antincendio.
++ Per tipologie di legnami non espressamente riportate in @tab_procedura_calcolo_contributo_carico_incendio_strutture_legno, ci si potrà regolare per analogia assumendo in ogni caso valori conservativi ai fini della sicurezza antincendio.
 
 
 #figure(
@@ -457,9 +469,9 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     [Legno duro massiccio o laminato incollato \ con densità caratteristica ≥ #qty("450", "kg/m^3")], [0,55],
   ),
   caption: [Velocità di carbonizzazione del legno],
-) <ref_s02_reftable10>
+) <tab_procedura_calcolo_contributo_carico_incendio_strutture_legno>
 
-=== Classificazione di resistenza al fuoco di prodotti ed elementi costruttivi di opere da costruzione <ch_resistenza_al_fuoco_classificazione_di_resistenza_al_fuoco_di_prodotti_ed_elementi_costruttivi_di_opere_da_costruzione>
+=== Classificazione di resistenza al fuoco di prodotti ed elementi costruttivi di opere da costruzione
 
 + I prodotti e gli elementi costruttivi sono classificati in base alle loro caratteristiche di resistenza al fuoco, secondo i simboli e le classi indicate nelle tabelle del presente capitolo, in conformità alle decisioni della Commissione dell'Unione europea 2000/367/CE del 3 maggio 2000, 2003/629/CE del 27 agosto 2003 e 2011/232/UE dell'11 aprile 2011. Ai contenuti di tali decisioni il presente documento aggiunge i richiami ad ulteriori norme.
 + Le prestazioni di resistenza al fuoco dei prodotti e degli elementi costruttivi possono essere determinate in base ai risultati di:
@@ -471,9 +483,9 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
 + Le modalità per la classificazione di prodotti ed elementi costruttivi in base ai risultati di calcoli sono descritte in @ch_resistenza_al_fuoco_modalit_per_la_classificazione_in_base_ai_risultati_di_calcoli.
 + Le modalità per la classificazione di elementi costruttivi in base a confronti con tabelle sono descritte in @ch_resistenza_al_fuoco_modalit_per_la_classificazione_in_base_a_confronti_con_tabelle.
 
-=== Simboli <ch_resistenza_al_fuoco_simboli>
+=== Simboli
 
-+ @ref_s02_reftable11 riporta l'elenco dei simboli utilizzati per le prestazioni di resistenza al fuoco di elementi costruttivi o strutturali. Per la descrizione dettagliata si rimanda alle pertinenti norme di classificazione della serie EN~13501 ed alle norme richiamate in @ch_resistenza_al_fuoco_classi.
++ @tab_simboli riporta l'elenco dei simboli utilizzati per le prestazioni di resistenza al fuoco di elementi costruttivi o strutturali. Per la descrizione dettagliata si rimanda alle pertinenti norme di classificazione della serie EN~13501 ed alle norme richiamate in @ch_resistenza_al_fuoco_classi.
 
 
 #figure(
@@ -525,7 +537,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     [B], [Funzionalità degli evacuatori naturali di fumo e calore],
   ),
   caption: [Simboli],
-) <ref_s02_reftable11>
+) <tab_simboli>
 
 === Classi <ch_resistenza_al_fuoco_classi>
 
@@ -538,7 +550,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
 
 #nota[Ad esempio se un elemento strutturale è classificato REI 60-M, esso ricomprende anche le classi REI 45-M, REI 20-M e REI 15-M.]
 
-==== Elementi portanti privi di funzione di compartimento antincendio <ch_resistenza_al_fuoco_elementi_portanti_privi_di_funzione_di_compartimento_antincendio>
+==== Elementi portanti privi di funzione di compartimento antincendio
 
 
 #figure(
@@ -566,9 +578,9 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     [R], [15], [20], [30], [45], [60], [90], [120], [180], [240], [360],
   ),
   caption: [Muri, solai, tetti, travi, colonne, balconi, scale, passerelle],
-) <ref_s02_reftable12>
+)
 
-==== Elementi portanti con funzione di compartimento antincendio <ch_resistenza_al_fuoco_elementi_portanti_con_funzione_di_compartimento_antincendio>
+==== Elementi portanti con funzione di compartimento antincendio
 
 
 #figure(
@@ -599,7 +611,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     [REW], [ ], [20], [30], [ ], [60], [90], [120], [180], [240], [360],
   ),
   caption: [Muri],
-) <ref_s02_reftable13>
+)
 
 
 #figure(
@@ -629,9 +641,9 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     [REI], [15], [20], [30], [45], [60], [90], [120], [180], [240], [360],
   ),
   caption: [Solai e tetti],
-) <ref_s02_reftable14>
+)
 
-==== Prodotti e sistemi per la protezione di parti o elementi portanti \ delle opere di costruzione <ch_resistenza_al_fuoco_prodotti_e_sistemi_per_la_protezione_di_parti_o_elementi_portantidelle_opere_di_costruzione>
+==== Prodotti e sistemi per la protezione di parti o elementi portanti \ delle opere di costruzione
 
 
 #figure(
@@ -645,7 +657,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     [Alla classificazione viene aggiunto il simbolo "sn" se il prodotto è conforme ai requisiti previsti per l'incendio "seminaturale".],
   ),
   caption: [Controsoffitti privi di intrinseca resistenza al fuoco (membrane protettive)],
-) <ref_s02_reftable15>
+)
 
 
 #figure(
@@ -657,9 +669,9 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     table.cell(colspan: 2)[Classificazione: espressa negli stessi termini previsti per gli elementi portanti protetti],
   ),
   caption: [Rivestimenti, pannelli, intonaci, vernici e schermi protettivi dal fuoco],
-) <ref_s02_reftable16>
+)
 
-==== Parti o elementi non portanti di opere di costruzioni \ e prodotti afferenti <ch_resistenza_al_fuoco_parti_o_elementi_non_portanti_di_opere_di_costruzionie_prodotti_afferenti>
+==== Parti o elementi non portanti di opere di costruzioni \ e prodotti afferenti
 
 
 #figure(
@@ -697,7 +709,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     table.cell(colspan: 11)[[1] Per le barriere tagliafiamma interne questa norma è integrata da EOTA TR 031],
   ),
   caption: [Pareti divisorie (comprese quelle che presentano parti non isolate e barriere tagliafiamma interne)],
-) <ref_s02_reftable17>
+)
 
 
 #figure(
@@ -726,7 +738,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     )[La classificazione è completata da "(a→b)", "(b←a)", o "(a↔b)", per indicare se l'elemento è stato sottoposto a prova e rispetta i requisiti per l'incendio proveniente dall'alto o dal basso o da ambedue le direzioni.],
   ),
   caption: [Controsoffitti dotati di intrinseca resistenza al fuoco],
-) <ref_s02_reftable18>
+)
 
 
 #figure(
@@ -762,7 +774,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     )[La classificazione è completata da "(i→o)", "(o→i)", o "(i↔o)", per indicare se l'elemento è stato sottoposto a prova e se rispetta i requisiti sull'incendio proveniente dall'interno o dall'esterno o da ambedue le direzioni. \ Laddove previsto, la "stabilità meccanica" indica che l'eventuale caduta di parti non è suscettibile di provocare danni agli occupanti nel periodo indicato per la classificazione E o EI.],
   ),
   caption: [Facciate (curtain walls) e muri esterni (che includono parti vetrate)],
-) <ref_s02_reftable19>
+)
 
 
 #figure(
@@ -793,7 +805,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     )[La classificazione è completata mediante l'aggiunta del suffisso "f" per indicare la resistenza ad un incendio pienamente sviluppato o "r" per indicare solo l'esposizione a una temperatura costante ridotta.],
   ),
   caption: [Pavimenti sopraelevati],
-) <ref_s02_reftable20>
+)
 
 
 #figure(
@@ -819,7 +831,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     [EI], [15], [20], [30], [45], [60], [90], [120], [180], [240], [ ],
   ),
   caption: [Sistemi di sigillatura di fori passanti e di giunti lineari],
-) <ref_s02_reftable21>
+)
 
 
 #figure(
@@ -859,7 +871,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     )[[1] La classificazione "C" può essere completata dai numeri da 0 a 5 secondo le categorie di utilizzazione. Dei dettagli dovranno essere inclusi nelle specifiche tecniche dei prodotti cui si riferiscono.],
   ),
   caption: [Porte e chiusure resistenti al fuoco (comprese quelle che includono parti vetrate e accessori), e rispettivi sistemi di chiusura],
-) <ref_s02_reftable22>
+)
 
 
 #figure(
@@ -876,7 +888,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     )[[1] La classificazione "C" può essere completata dai numeri da 0 a 5 secondo le categorie di utilizzazione. Dei dettagli dovranno essere inclusi nelle specifiche tecniche dei prodotti cui si riferiscono.],
   ),
   caption: [Porte a tenuta di fumo],
-) <ref_s02_reftable23>
+)
 
 
 #figure(
@@ -913,7 +925,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     )[[1] La classificazione "C" può essere completata dai numeri da 0 a 5 secondo le categorie di utilizzazione. Dei dettagli dovranno essere inclusi nelle specifiche tecniche dei prodotti cui si riferiscono.],
   ),
   caption: [Chiusure dei passaggi destinati ai nastri trasportatori e ai sistemi di trasporto su rotaia],
-) <ref_s02_reftable24>
+)
 
 
 #figure(
@@ -943,7 +955,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     )[La classificazione è completata da "(i→o)", "(o→i)", o "(i↔o)" per indicare se l'elemento è stato sottoposto a prova e se rispetta i requisiti sull'incendio proveniente dall'interno o dall'esterno o entrambi. Inoltre, i simboli "v#sub[e]" o "h#sub[o]" indicano l'adeguatezza all'uso verticale o orizzontale.],
   ),
   caption: [Canalizzazioni di servizio e cavedi],
-) <ref_s02_reftable25>
+)
 
 
 #figure(
@@ -956,7 +968,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     [Annotazioni], [Distanza non richiesta per prodotti da incassare],
   ),
   caption: [Camini],
-) <ref_s02_reftable26>
+)
 
 
 #figure(
@@ -986,9 +998,9 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     )[I suffissi "1" e "2" indicano quali substrati, criteri di comportamento al fuoco e regole di estensione vengano usate in questa classificazione.],
   ),
   caption: [Rivestimenti per pareti e soffitti],
-) <ref_s02_reftable27>
+)
 
-==== Prodotti destinati ai sistemi di ventilazione, \ esclusi i sistemi di estrazione del fumo e del calore <ch_resistenza_al_fuoco_prodotti_destinati_ai_sistemi_di_ventilazione_esclusi_i_sistemi_di_estrazione_del_fumo_e_del_calore>
+==== Prodotti destinati ai sistemi di ventilazione, \ esclusi i sistemi di estrazione del fumo e del calore
 
 
 #figure(
@@ -1018,7 +1030,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     )[La classificazione è completata da "(i→o)", "(o→i)", o "(i↔o)" per indicare se l'elemento è stato sottoposto a prova e se rispetta i requisiti sull'incendio proveniente dall'interno o dall'esterno o entrambi. Inoltre, i simboli "v#sub[e]" o "h#sub[o]" indicano l'adeguatezza all'uso verticale o orizzontale. L'aggiunta del simbolo "S" indica che il prodotto è conforme a una restrizione aggiuntiva relativa alle perdite.],
   ),
   caption: [Condotte di ventilazione],
-) <ref_s02_reftable28>
+)
 
 
 #figure(
@@ -1048,9 +1060,9 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     )[La classificazione è completata da "(i→o)", "(o→i)", o "(i↔o)" per indicare se l'elemento è stato sottoposto a prova e se rispetta i requisiti sull'incendio proveniente dall'interno o dall'esterno o entrambi. Inoltre, i simboli "v#sub[e]" o "h#sub[o]" indicano l'adeguatezza all'uso verticale o orizzontale. L'aggiunta del simbolo "S" indica che il prodotto è conforme a una restrizione aggiuntiva relativa alle perdite.],
   ),
   caption: [Serrande tagliafuoco],
-) <ref_s02_reftable29>
+)
 
-==== Prodotti destinati all'uso nelle installazioni tecniche <ch_resistenza_al_fuoco_prodotti_destinati_alluso_nelle_installazioni_tecniche>
+==== Prodotti destinati all'uso nelle installazioni tecniche
 
 
 #figure(
@@ -1084,7 +1096,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     )[[1] Riferimento non richiamato dalle decisioni europee citate in @ch_resistenza_al_fuoco_classi ficazione_di_resistenza_al_fuoco_di_prodotti_ed_elementi_costruttivi_di_opere_da_costruzione.],
   ),
   caption: [Cavi elettrici e in fibre ottiche e accessori; Condotte e sistemi di protezione dal fuoco per cavi elettrici],
-) <ref_s02_reftable30>
+)
 
 
 #figure(
@@ -1116,9 +1128,9 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     )[[1] Per cavi di diametro <~#qty("20", "mm") e muniti di conduttori <~#qty("2,5", "mm^2"). \ [2] Riferimento non richiamato dalle decisioni europee citate in @ch_resistenza_al_fuoco_classi ficazione_di_resistenza_al_fuoco_di_prodotti_ed_elementi_costruttivi_di_opere_da_costruzione.],
   ),
   caption: [Cavi e sistemi di cavi elettrici o per la trasmissione di segnali di diametro ridotto],
-) <ref_s02_reftable31>
+)
 
-==== Prodotti da utilizzare nei sistemi di controllo del fumo e del calore <ch_resistenza_al_fuoco_prodotti_da_utilizzare_nei_sistemi_di_controllo_del_fumo_e_del_calore>
+==== Prodotti da utilizzare nei sistemi di controllo del fumo e del calore
 
 
 #figure(
@@ -1148,7 +1160,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     )[La classificazione è completata dal suffisso "singolo" per indicare l'adeguatezza all'uso per un comparto singolo. Inoltre i simboli "V#sub[e]" o "h#sub[o]" indicano l'adeguatezza all'uso in verticale o in orizzontale. \ "S" indica un tasso di perdite inferiore a~#qty("5", "m^3/h/m^2") (tutti i condotti privi di classificazione "S" devono presentare un tasso di perdite <~#qty("10", "m^3/h/m^2")). \ "500", "1000", "1500" indicano l'adeguatezza all'uso fino a questi valori di pressione, misurata a condizioni ambiente.],
   ),
   caption: [Condotti di estrazione del fumo per comparto singolo],
-) <ref_s02_reftable32>
+)
 
 
 #figure(
@@ -1179,7 +1191,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     )[La classificazione è completata dal suffisso "multipli" per indicare l'adeguatezza all'uso per comparti multipli. Inoltre i simboli "V#sub[e]" o "h#sub[o]" indicano l'adeguatezza all'uso in verticale o in orizzontale. \ "S" indica un tasso di perdite <~#qty("5", "m^3/h/m^2") (tutti i condotti privi di classificazione "S" devono presentare un tasso di perdite <~#qty("10", "m^3/h/m^2")). \ "500", "1000", "1500" indicano l'adeguatezza all'uso fino a questi valori di pressione, misurata a condizioni ambiente.],
   ),
   caption: [Condotti di estrazione del fumo resistenti al fuoco per comparti multipli],
-) <ref_s02_reftable33>
+)
 
 
 #figure(
@@ -1209,7 +1221,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     )[La classificazione è completata dal suffisso "singolo" per indicare l'adeguatezza all'uso per un comparto singolo. \ "HOT 400/30" (High Operational Temperature) indica che la serranda può aprirsi e chiudersi per un periodo di #qty("30", "min") a temperature inferiori a #qty("400", "dC") (da usarsi solo con la classificazione E#sub[600]). \ "v#sub[ed]", "v#sub[ew]" "v#sub[edw]" o "h#sub[ed]", "h#sub[ow]" "h#sub[odw]" indicano rispettivamente che il prodotto può essere usato in senso verticale o orizzontale che può essere montato in un condotto o in una parete o entrambi. \ "S" indica un tasso di perdite <~#qty("200", "m^3/h/m^2"). Tutte le serrande prive di classificazione "S" devono presentare un tasso di perdite <~#qty("360", "m^3/h/m^2"). Tutte le serrande con perdite inferiori a #qty("200", "m^3/h/m^2") adottano questo valore, tutte le valvole con perdite tra #qty("200", "m^3/h/m^2") e #qty("360", "m^3/h/m^2") adottano il valore #qty("360", "m^3/h/m^2"). I tassi di perdite si misurano a temperatura ambiente e a temperature elevate. \ "500", "1 000", "1 500" indicano l'adeguatezza all'uso fino a questi valori di pressione, misurata a condizioni ambiente. \ "AA" o "MA" indicano l'attivazione automatica o l'intervento manuale. \ "(i→o)", "(o→i)", o "(i↔o)", indicano rispettivamente che il prodotto soddisfa i criteri di prestazione dall'interno all'esterno, dall'esterno all'interno o entrambi. \ "C#sub[300]", "C#sub[10000]" "C#sub[mod]" indicano rispettivamente che la serranda può essere utilizzata in sistemi per il solo controllo del fumo, in sistemi combinati per il controllo del fumo e ambientali o che si tratta di serrande modulari da utilizzare in sistemi combinati di controllo del fumo e ambientali.],
   ),
   caption: [Serrande per il controllo del fumo di un comparto singolo],
-) <ref_s02_reftable34>
+)
 
 
 #figure(
@@ -1239,7 +1251,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     )[La classificazione è completata dal suffisso "multipli" per indicare l'adeguatezza all'uso per comparti multipli. \ Altre annotazioni sono identiche a quelle relative alle serrande per i sistemi di controllo del fumo a comparto singolo.],
   ),
   caption: [Serrande per il controllo del fumo di comparti multipli],
-) <ref_s02_reftable35>
+)
 
 
 #figure(
@@ -1266,7 +1278,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     [Annotazioni], table.cell(colspan: 10)[ "A" può essere qualsiasi periodo di tempo superiore a #qty("120", "min").],
   ),
   caption: [Barriere al fumo],
-) <ref_s02_reftable36>
+)
 
 
 #figure(
@@ -1297,7 +1309,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     [F842], [ ], [ ], [30], [ ], [ ], [ ], [ ], [ ], [ ], [ ],
   ),
   caption: [Evacuatori motorizzati di fumo e calore (ventilatori), giunti di connessione],
-) <ref_s02_reftable37>
+)
 
 
 #figure(
@@ -1326,7 +1338,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     [Annotazioni], table.cell(colspan: 10)[θ indica le condizioni di esposizione (temperatura).],
   ),
   caption: [Evacuatori naturali di fumo e calore],
-) <ref_s02_reftable38>
+)
 
 === Modalità per la classificazione in base ai risultati di prove <ch_resistenza_al_fuoco_modalit_per_la_classificazione_in_base_ai_risultati_di_prove>
 
@@ -1377,22 +1389,22 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
   + In presenza di elementi di impianti lineari sotto traccia aventi profondità massima di incasso inferiore a 1/10 dello spessore richiesto di murature portanti, si deve adottare cautelativamente lo spessore del muro corrispondente alla classe superiore a quella richiesta. Questa disposizione non si applica a murature portanti di classe~240.
 
 
-==== Murature non portanti di blocchi <ch_resistenza_al_fuoco_murature_non_portanti_di_blocchi>
+==== Murature non portanti di blocchi
 
-+ @ref_s02_reftable39 riporta i valori minimi espressi in millimetri dello spessore~s di murature di blocchi di laterizio (escluso l'intonaco) esposte su un lato, sufficienti a garantire i requisiti~EI o~EI-M per le classi indicate, con le seguenti limitazioni:
++ @tab_s02_murature_non_portanti_blocchi_1 riporta i valori minimi espressi in millimetri dello spessore~s di murature di blocchi di laterizio (escluso l'intonaco) esposte su un lato, sufficienti a garantire i requisiti~EI o~EI-M per le classi indicate, con le seguenti limitazioni:
   + altezza della parete fra i due solai o distanza fra due elementi di irrigidimento con equivalente funzione di vincolo dei solai ≤~#qty("4", "m");
   + per i requisiti EI, presenza di #qty("10", "mm") di intonaco su ambedue le facce oppure #qty("20", "mm") sulla sola faccia esposta al fuoco;
   + per i requisiti EI-M, presenza di #qty("10", "mm") di intonaco su ambedue le facce.
 
-+ @ref_s02_reftable40 riporta i valori minimi espressi in millimetri dello spessore~s di murature di blocchi di calcestruzzo normale (escluso l'intonaco) esposte su un lato, sufficienti a garantire i requisiti EI o EI-M per le classi indicate, con le seguenti limitazioni:
++ @tab_s02_murature_non_portanti_blocchi_2 riporta i valori minimi espressi in millimetri dello spessore~s di murature di blocchi di calcestruzzo normale (escluso l'intonaco) esposte su un lato, sufficienti a garantire i requisiti EI o EI-M per le classi indicate, con le seguenti limitazioni:
   + altezza della parete fra i due solai o distanza fra due elementi di irrigidimento con equivalente funzione di vincolo dei solai ≤~#qty("4", "m");
   + per i requisiti EI, facciavista o con #qty("10", "mm") di intonaco su ambedue le facce oppure #qty("20", "mm") sulla sola faccia esposta al fuoco.
   + per i requisiti EI-M, presenza di #qty("10", "mm") di intonaco su ambedue le facce.
 
-+ @ref_s02_reftable41 riporta i valori minimi espressi in millimetri dello spessore~s di murature di blocchi di calcestruzzo leggero (massa volumica netta ≤~#qty("1700", "kg/m^3")) o aerato autoclavato, esposte su un lato, sufficienti a garantire i requisiti EI per le classi indicate, con la seguente limitazione:
++ @tab_s02_murature_non_portanti_blocchi_3 riporta i valori minimi espressi in millimetri dello spessore~s di murature di blocchi di calcestruzzo leggero (massa volumica netta ≤~#qty("1700", "kg/m^3")) o aerato autoclavato, esposte su un lato, sufficienti a garantire i requisiti EI per le classi indicate, con la seguente limitazione:
   + altezza della parete fra i due solai o distanza fra due elementi di irrigidimento con equivalente funzione di vincolo dei solai ≤~#qty("4", "m").
 
-+ @ref_s02_reftable42 riporta i valori minimi espressi in millimetri dello spessore~s di murature di blocchi di pietra squadrata esposte su un lato, sufficienti a garantire i requisiti EI o EI-M per le classi indicate, con le seguenti limitazioni:
++ @tab_s02_murature_non_portanti_blocchi_4 riporta i valori minimi espressi in millimetri dello spessore~s di murature di blocchi di pietra squadrata esposte su un lato, sufficienti a garantire i requisiti EI o EI-M per le classi indicate, con le seguenti limitazioni:
   + altezza della parete fra i due solai o distanza fra due elementi di irrigidimento con equivalente funzione di vincolo dei solai ≤~#qty("4", "m").
   + per i requisiti EI-M, presenza di #qty("10", "mm") di intonaco su ambedue le facce.
 
@@ -1425,7 +1437,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     )[Intonaco normale: intonaco tipo sabbia e cemento, sabbia cemento e calce, sabbia calce e gesso e simili caratterizzato da una massa volumica compresa tra 1000 e #qty("1400", "kg/m^3") \ Intonaco protettivo antincendio: Intonaco tipo gesso, vermiculite o argilla espansa e cemento o gesso, perlite e gesso e simili caratterizzato da una massa volumica compresa tra 600 e #qty("1000", "kg/m^3")],
   ),
   caption: [Murature non portanti in blocchi di laterizio (Requisiti E,~I, M)],
-) <ref_s02_reftable39>
+) <tab_s02_murature_non_portanti_blocchi_1>
 
 
 #figure(
@@ -1453,7 +1465,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     table.cell(colspan: 5)[[1] Solo blocchi pieni (percentuale foratura <~#qty("15", "%"))],
   ),
   caption: [Murature non portanti in blocchi di calcestruzzo normale (Requisiti E, I, M)],
-) <ref_s02_reftable40>
+) <tab_s02_murature_non_portanti_blocchi_2>
 
 
 #figure(
@@ -1474,7 +1486,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     table.cell(colspan: 3)[[1] Solo blocchi pieni (percentuale foratura <~#qty("15", "%"))],
   ),
   caption: [Murature non portanti in blocchi di calcestruzzo leggero o aerato autoclavato (Requisiti E, I)],
-) <ref_s02_reftable41>
+) <tab_s02_murature_non_portanti_blocchi_3>
 
 
 #figure(
@@ -1490,11 +1502,11 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     [EI 240-M], [s = 360],
   ),
   caption: [Murature non portanti in blocchi di pietra squadrata (Requisiti E, I, M)],
-) <ref_s02_reftable42>
+) <tab_s02_murature_non_portanti_blocchi_4>
 
-==== Murature portanti di blocchi <ch_resistenza_al_fuoco_murature_portanti_di_blocchi>
+==== Murature portanti di blocchi
 
-+ @ref_s02_reftable43 riporta i valori minimi espressi in millimetri dello spessore~s di murature portanti di blocchi (escluso l'intonaco) esposte su un lato, sufficienti a garantire i requisiti REI o REI-M per le classi indicate, con le seguenti limitazioni:
++ @tab_murature_portanti_blocchi riporta i valori minimi espressi in millimetri dello spessore~s di murature portanti di blocchi (escluso l'intonaco) esposte su un lato, sufficienti a garantire i requisiti REI o REI-M per le classi indicate, con le seguenti limitazioni:
   + rapporto h/s ≤ 20;
   + per i requisiti REI:
     + h ≤ #qty("8", "m"), dove h è l'altezza della parete fra due solai o elementi di irrigidimento con equivalente funzione di vincolo dei solai;
@@ -1603,13 +1615,13 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     )[[1] presenza di #qty("10", "mm") di intonaco su ambedue le facce oppure #qty("20", "mm") sulla sola faccia esposta al fuoco. I valori in tabella si riferiscono agli elementi di laterizio sia normale che alleggerito in pasta. \ [2] massa volumica netta ≤~#qty("1700", "kg/m^3").],
   ),
   caption: [Murature portanti in blocchi (Requisiti R, E, I, M)],
-) <ref_s02_reftable43>
+) <tab_murature_portanti_blocchi>
 
-==== Solette piene e solai alleggeriti <ch_resistenza_al_fuoco_solette_piene_e_solai_alleggeriti>
+==== Solette piene e solai alleggeriti
 
-+ @ref_s02_reftable44 riporta i valori minimi espressi in millimetri dello spessore totale~H di solette e solai, della distanza~a dall'asse delle armature longitudinali alla superficie esposta sufficienti a garantire il requisito~R per le classi indicate.
-+ Per garantire i requisiti di tenuta e isolamento i solai di cui a @ref_s02_reftable44 devono presentare uno strato pieno di materiale isolante, non combustibile e con conducibilità termica non superiore a quella del calcestruzzo, di cui almeno una parte in calcestruzzo armato. @ref_s02_reftable45 riporta i valori minimi espressi in millimetri dello spessore~h dello strato di materiale isolante e della parte~d~di c.a., sufficienti a garantire i requisiti EI per le classi indicate.
-+ Gli spessori h e d del precedente comma~2, sono sufficienti a garantire i requisiti EI anche per tipologie di solai diverse da quelle riportate in @ref_s02_reftable44.
++ @tab_s02_solette_piene_solai_alleggeriti_1 riporta i valori minimi espressi in millimetri dello spessore totale~H di solette e solai, della distanza~a dall'asse delle armature longitudinali alla superficie esposta sufficienti a garantire il requisito~R per le classi indicate.
++ Per garantire i requisiti di tenuta e isolamento i solai di cui a @tab_s02_solette_piene_solai_alleggeriti_1 devono presentare uno strato pieno di materiale isolante, non combustibile e con conducibilità termica non superiore a quella del calcestruzzo, di cui almeno una parte in calcestruzzo armato. @tab_s02_solette_piene_solai_alleggeriti_2 riporta i valori minimi espressi in millimetri dello spessore~h dello strato di materiale isolante e della parte~d~di c.a., sufficienti a garantire i requisiti EI per le classi indicate.
++ Gli spessori h e d del precedente comma~2, sono sufficienti a garantire i requisiti EI anche per tipologie di solai diverse da quelle riportate in @tab_s02_solette_piene_solai_alleggeriti_1.
 
 #nota[Nel caso di interposizione di uno strato di materiale combustibile (es.~strato di materiale per il contenimento energetico o per l'isolamento acustico,~...) lo spessore di quest'ultimo non concorre a determinare lo spessore h.]
 
@@ -1703,10 +1715,10 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     [75],
     table.cell(
       colspan: 13,
-    )[I valori di a devono essere non inferiori ai minimi di regolamento per le opere di c.a. e c.a.p. In caso di armatura pre-tesa aumentare i valori di a di #qty("15", "mm"). In presenza di intonaco i valori di H e a ne devono tenere conto nella seguente maniera: \ #qty("10", "mm") di intonaco normale (definizione in @ref_s02_reftable39) equivalgono ad #qty("10", "mm") di calcestruzzo; \ #qty("10", "mm") di intonaco protettivo antincendio (definizione in @ref_s02_reftable39) equivalgono a #qty("20", "mm") di calcestruzzo. \ Per ricoprimenti di calcestruzzo superiori a #qty("50", "mm") prevedere una armatura diffusa aggiuntiva che assicuri la stabilità del ricoprimento. \ [1] In caso di lamiera grecata H rappresenta lo spessore medio della soletta. Il valore di a non comprende lo spessore della lamiera. La lamiera ha unicamente funzione di cassero. \ [2] Deve essere sempre presente uno strato di intonaco normale di spessore ≥~#qty("20", "mm") oppure uno strato di intonaco isolante di spessore ≥~#qty("10", "mm"). \ [3] In caso di alleggerimento in polistirene o materiali affini prevedere opportuni sfoghi delle sovrappressioni.],
+    )[I valori di a devono essere non inferiori ai minimi di regolamento per le opere di c.a. e c.a.p. In caso di armatura pre-tesa aumentare i valori di a di #qty("15", "mm"). In presenza di intonaco i valori di H e a ne devono tenere conto nella seguente maniera: \ #qty("10", "mm") di intonaco normale (definizione in @tab_s02_murature_non_portanti_blocchi_1) equivalgono ad #qty("10", "mm") di calcestruzzo; \ #qty("10", "mm") di intonaco protettivo antincendio (definizione in @tab_s02_murature_non_portanti_blocchi_1) equivalgono a #qty("20", "mm") di calcestruzzo. \ Per ricoprimenti di calcestruzzo superiori a #qty("50", "mm") prevedere una armatura diffusa aggiuntiva che assicuri la stabilità del ricoprimento. \ [1] In caso di lamiera grecata H rappresenta lo spessore medio della soletta. Il valore di a non comprende lo spessore della lamiera. La lamiera ha unicamente funzione di cassero. \ [2] Deve essere sempre presente uno strato di intonaco normale di spessore ≥~#qty("20", "mm") oppure uno strato di intonaco isolante di spessore ≥~#qty("10", "mm"). \ [3] In caso di alleggerimento in polistirene o materiali affini prevedere opportuni sfoghi delle sovrappressioni.],
   ),
   caption: [Solai (requisito R)],
-) <ref_s02_reftable44>
+) <tab_s02_solette_piene_solai_alleggeriti_1>
 
 
 #figure(
@@ -1744,7 +1756,7 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
 
       th[h], th[d], th[h], th[d], th[h], th[d],
     ),
-    [Tutte le tipologie di @ref_s02_reftable44],
+    [Tutte le tipologie di @tab_s02_solette_piene_solai_alleggeriti_1],
     [60],
     [40],
     [60],
@@ -1759,20 +1771,20 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     [60],
     table.cell(
       colspan: 13,
-    )[In presenza di intonaco i valori di h e di d ne possono tenere conto nella maniera indicata in @ref_s02_reftable44. In ogni caso d non deve mai essere <~#qty("40", "mm"). In presenza di strati superiori di materiali di finitura incombustibile (es.~massetto, malta di allettamento, pavimentazione,~...) i valori di h ne possono tener conto.],
+    )[In presenza di intonaco i valori di h e di d ne possono tenere conto nella maniera indicata in @tab_s02_solette_piene_solai_alleggeriti_1. In ogni caso d non deve mai essere <~#qty("40", "mm"). In presenza di strati superiori di materiali di finitura incombustibile (es.~massetto, malta di allettamento, pavimentazione,~...) i valori di h ne possono tener conto.],
   ),
   caption: [Solai (requisiti E, I)],
-) <ref_s02_reftable45>
+) <tab_s02_solette_piene_solai_alleggeriti_2>
 
-==== Travi, pilastri e pareti in calcestruzzo armato ordinario \ e precompresso <ch_resistenza_al_fuoco_travi_pilastri_e_pareti_in_calcestruzzo_armato_ordinarioe_precompresso>
+==== Travi, pilastri e pareti in calcestruzzo armato ordinario \ e precompresso
 
-+ @ref_s02_reftable46 riporta i valori minimi espressi in millimetri della larghezza~b della sezione, della distanza~a dall'asse delle armature longitudinali alla superficie esposta e della larghezza d'anima~b#sub[w] di travi con sezione con bulbo inferiore sufficienti a garantire il requisito~R per le classi indicate di travi. Per travi con sezione a larghezza variabile~b è la larghezza in corrispondenza della linea media delle armature longitudinali tese.
-+ @ref_s02_reftable47 riporta i valori minimi espressi in millimetri del lato più piccolo~b di pilastri a sezione rettangolare oppure del diametro di pilastri a sezione circolare~e della distanza~a dall'asse delle armature longitudinali alla superficie esposta sufficienti a garantire il requisito~R per le classi indicate di pilastri esposti su uno o più lati che rispettano entrambe le seguenti limitazioni:
++ @tab_s02_travi_pilastri_pareti_calcestruzzo_armato_ordinario_precompresso_1 riporta i valori minimi espressi in millimetri della larghezza~b della sezione, della distanza~a dall'asse delle armature longitudinali alla superficie esposta e della larghezza d'anima~b#sub[w] di travi con sezione con bulbo inferiore sufficienti a garantire il requisito~R per le classi indicate di travi. Per travi con sezione a larghezza variabile~b è la larghezza in corrispondenza della linea media delle armature longitudinali tese.
++ @tab_s02_travi_pilastri_pareti_calcestruzzo_armato_ordinario_precompresso_2 riporta i valori minimi espressi in millimetri del lato più piccolo~b di pilastri a sezione rettangolare oppure del diametro di pilastri a sezione circolare~e della distanza~a dall'asse delle armature longitudinali alla superficie esposta sufficienti a garantire il requisito~R per le classi indicate di pilastri esposti su uno o più lati che rispettano entrambe le seguenti limitazioni:
   + lunghezza effettiva del pilastro (da nodo a nodo) ≤~#qty("6", "m") (per pilastri di piani intermedi) oppure ≤~#qty("4,5", "m") (per pilastri dell'ultimo piano o per edifici monopiano);
   + area complessiva di armatura A#sub[S]~≤ 0,04~A#sub[C] area della sezione trasversale del pilastro.
 
-+ @ref_s02_reftable48 riporta i valori minimi (mm) dello spessore s e della distanza a dall'asse delle armature longitudinali alla superficie esposta sufficienti a garantire i requisiti REI o REI-M per le classi indicate di pareti portanti esposte su uno o due lati che rispettano le limitazione: altezza effettiva della parete (da nodo a nodo) ≤~#qty("6", "m") (per pareti di piani intermedi) oppure ≤~#qty("4,5", "m") (per pareti dell'ultimo piano o per edifici monopiano).
-+ @ref_s02_reftable49 riporta i valori minimi (mm) dello spessore s sufficiente a garantire i requisiti EI o EI-M per le classi indicate di pareti non portanti esposte su un lato che rispettano entrambe le seguenti limitazioni:
++ @tab_s02_travi_pilastri_pareti_calcestruzzo_armato_ordinario_precompresso_3 riporta i valori minimi (mm) dello spessore s e della distanza a dall'asse delle armature longitudinali alla superficie esposta sufficienti a garantire i requisiti REI o REI-M per le classi indicate di pareti portanti esposte su uno o due lati che rispettano le limitazione: altezza effettiva della parete (da nodo a nodo) ≤~#qty("6", "m") (per pareti di piani intermedi) oppure ≤~#qty("4,5", "m") (per pareti dell'ultimo piano o per edifici monopiano).
++ @tab_s02_travi_pilastri_pareti_calcestruzzo_armato_ordinario_precompresso_4 riporta i valori minimi (mm) dello spessore s sufficiente a garantire i requisiti EI o EI-M per le classi indicate di pareti non portanti esposte su un lato che rispettano entrambe le seguenti limitazioni:
   + altezza effettiva della parete (da nodo a nodo) ≤~#qty("6", "m") (per pareti di piani intermedi) oppure ≤~#qty("4,5", "m") (per pareti dell'ultimo piano o per edifici monopiano);
   + rapporto tra altezza di libera inflessione e spessore <~40.
 
@@ -1791,10 +1803,10 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     [240], [b = 280; a = 90], [b = 350; a = 80], [b = 500; a = 75], [b = 700; a = 70], [160],
     table.cell(
       colspan: 6,
-    )[I valori di~a devono essere non inferiori ai minimi di regolamento per le opere di c.a. e c.a.p. In caso di armatura pre-tesa aumentare i valori di~a di #qty("15", "mm"). In presenza di intonaco i valori di~b ed~a ne possono tenere conto nella maniera indicata in @ref_s02_reftable44. Per ricoprimenti di calcestruzzo superiori a #qty("50", "mm") prevedere una armatura diffusa aggiuntiva che assicuri la stabilità del ricoprimento.],
+    )[I valori di~a devono essere non inferiori ai minimi di regolamento per le opere di c.a. e c.a.p. In caso di armatura pre-tesa aumentare i valori di~a di #qty("15", "mm"). In presenza di intonaco i valori di~b ed~a ne possono tenere conto nella maniera indicata in @tab_s02_solette_piene_solai_alleggeriti_1. Per ricoprimenti di calcestruzzo superiori a #qty("50", "mm") prevedere una armatura diffusa aggiuntiva che assicuri la stabilità del ricoprimento.],
   ),
   caption: [Travi in cemento armato (requisito R)],
-) <ref_s02_reftable46>
+) <tab_s02_travi_pilastri_pareti_calcestruzzo_armato_ordinario_precompresso_1>
 
 #figure(
   table(
@@ -1809,10 +1821,10 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     [240], [-], [-], [B = 300; a = 70],
     table.cell(
       colspan: 4,
-    )[I valori di a devono essere non inferiori ai minimi di regolamento per le opere di c.a. e c.a.p. In caso di armatura pre-tesa aumentare i valori di a di #qty("15", "mm"). In presenza di intonaco i valori di a ne possono tenere conto nella maniera indicata in @ref_s02_reftable44. Per ricoprimenti di calcestruzzo superiori a #qty("50", "mm") prevedere una armatura diffusa aggiuntiva che assicuri la stabilità del ricoprimento.],
+    )[I valori di a devono essere non inferiori ai minimi di regolamento per le opere di c.a. e c.a.p. In caso di armatura pre-tesa aumentare i valori di a di #qty("15", "mm"). In presenza di intonaco i valori di a ne possono tenere conto nella maniera indicata in @tab_s02_solette_piene_solai_alleggeriti_1. Per ricoprimenti di calcestruzzo superiori a #qty("50", "mm") prevedere una armatura diffusa aggiuntiva che assicuri la stabilità del ricoprimento.],
   ),
   caption: [Pilastri in cemento armato (requisito R)],
-) <ref_s02_reftable47>
+) <tab_s02_travi_pilastri_pareti_calcestruzzo_armato_ordinario_precompresso_2>
 
 #figure(
   table(
@@ -1827,10 +1839,10 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     [REI 240-M], [s = 270; a = 60], [s = 350; a = 60],
     table.cell(
       colspan: 3,
-    )[I valori di a devono essere non inferiori ai minimi di regolamento per le opere di c.a. e c.a.p. In caso di armatura pre-tesa aumentare i valori di a di #qty("15", "mm"). In presenza di intonaco i valori di a ne possono tenere conto nella maniera indicata in @ref_s02_reftable44. Per ricoprimenti di calcestruzzo superiori a #qty("50", "mm") prevedere una armatura diffusa aggiuntiva che assicuri la stabilità del ricoprimento.],
+    )[I valori di a devono essere non inferiori ai minimi di regolamento per le opere di c.a. e c.a.p. In caso di armatura pre-tesa aumentare i valori di a di #qty("15", "mm"). In presenza di intonaco i valori di a ne possono tenere conto nella maniera indicata in @tab_s02_solette_piene_solai_alleggeriti_1. Per ricoprimenti di calcestruzzo superiori a #qty("50", "mm") prevedere una armatura diffusa aggiuntiva che assicuri la stabilità del ricoprimento.],
   ),
   caption: [Pareti portanti in cemento armato (requisiti R, E, I, M)],
-) <ref_s02_reftable48>
+) <tab_s02_travi_pilastri_pareti_calcestruzzo_armato_ordinario_precompresso_3>
 
 #figure(
   table(
@@ -1845,9 +1857,9 @@ A _superficie lorda_ del piano del compartimento o, nel caso degli incendi local
     [EI 240-M], [s = 175],
   ),
   caption: [Pareti non portanti in cemento armato (requisiti E, I, M)],
-) <ref_s02_reftable49>
+) <tab_s02_travi_pilastri_pareti_calcestruzzo_armato_ordinario_precompresso_4>
 
-=== Riferimenti <ch_resistenza_al_fuoco_riferimenti>
+=== Riferimenti
 
 + Si indicano i seguenti riferimenti:
   + Commissione europea, Direzione generale per le Imprese e l'industria, Joint Research Center, _ "Construction - Harmonised European Standards"_, documentazione da http://eurocodes.jrc.ec.europa.eu

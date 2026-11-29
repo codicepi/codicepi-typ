@@ -3,7 +3,7 @@
 
 == Progettazione per la sicurezza antincendio <ch_progettazione>
 
-=== Principi e caratteristiche del documento <ch_progettazione_principi>
+=== Principi e caratteristiche del documento
 
 + Il presente documento riporta metodologie di progettazione della sicurezza antincendio finalizzate al raggiungimento degli _obiettivi primari_ della prevenzione incendi.
 
@@ -22,13 +22,13 @@
   + _aggiornabilità_: il presente documento è redatto in forma tale da poter essere facilmente aggiornato al fine di poter seguire il continuo avanzamento tecnologico e delle conoscenze.
 
 
-=== Campo d'applicazione <ch_progettazione_campo_applicazione>
+=== Campo d'applicazione
 
 + Il presente documento si applica alla progettazione, realizzazione e gestione della sicurezza antincendio delle attività, individuate con il presente decreto.
 
 + Il documento è applicabile ad attività _nuove_ ed _esistenti_.
 
-=== Ipotesi fondamentali <ch_progettazione_ipotesi_fondamentali>
+=== Ipotesi fondamentali
 
 + I contenuti tecnici del presente documento sono basati sulle seguenti _ipotesi fondamentali_:
 
@@ -41,7 +41,7 @@
 
   #nota[Si ritiene pertanto che nelle attività progettate, realizzate e gestite secondo le indicazioni di sicurezza antincendio ed i metodi del presente documento, il residuo rischio d'incendio sia considerato accettabile.]
 
-=== Struttura del documento <ch_progettazione_struttura_documento>
+=== Struttura del documento
 
 + Il presente documento si compone di quattro sezioni che disciplinano, nel loro complesso, l'intera materia antincendio: //FIXME mancano nomi sezioni
 
@@ -75,7 +75,7 @@
 
     #nota[Come specificato al @ch_profili_di_rischio, la determinazione di quali edifici siano da considerarsi _pregevoli per arte o storia_ e di quali opere siano da considerarsi _strategiche_ è demandata a specifici atti normativi o ad esplicita richiesta del responsabile dell'attività.]
 
-=== Metodologia generale <ch_progettazione_metodologia_generale>
+=== Metodologia generale
 
 #nota[Questa metodologia generale è applicata a tutte le attività, anche nel caso siano disponibili pertinenti _regole tecniche verticali_ (@sez_rtv).]
 
@@ -102,12 +102,12 @@
 
 + Qualora disponibili, il progettista è tenuto ad applicare i contenuti delle pertinenti _regole tecniche verticali_ all'attività trattata, secondo le indicazioni dei successivi paragrafi.
 
-  #nota[La metodologia generale è schematizzata nell'@il_progettazione_metodologia_generale.]
+  #nota[La metodologia generale è schematizzata nell'@fig_schematizzazione_metodologia_generale.]
 
   #figure(
-    image("img/metodologia-generale.png", width: 16cm), // FIXME registra odg immagine
+    image("fig/fig_schematizzazione_metodologia_generale.svg", width: 16cm),
     caption: [Schematizzazione della metodologia generale],
-  ) <il_progettazione_metodologia_generale>
+  ) <fig_schematizzazione_metodologia_generale>
 
 ==== Valutazione del rischio d'incendio per l'attività <ch_progettazione_valutazione_rischio>
 
@@ -191,7 +191,7 @@
 
 + Il progettista può sempre scegliere la soluzione progettuale più adatta alla tipologia d'attività.
 
-===== Applicazione di soluzioni conformi <ch_progettazione_soluzioni_conformi>
+===== Applicazione di soluzioni conformi
 
 + Il progettista che fa ricorso alle _soluzioni conformi_ non è tenuto a fornire ulteriori valutazioni tecniche per dimostrare il raggiungimento del collegato _livello di prestazione_.
 
@@ -217,7 +217,7 @@
 
 === Metodi di progettazione della sicurezza antincendio <ch_progettazione_metodi>
 
-+ La @ta_progettazione_metodi elenca i metodi per la progettazione della sicurezza antincendio impiegabili da parte di _progettista_ per:
++ La @tab_metodi_progettazione_sicurezza_antincendio elenca i metodi per la progettazione della sicurezza antincendio impiegabili da parte di _progettista_ per:
 
   + la _verifica delle soluzioni alternative_ al fine di dimostrare il raggiungimento del collegato _livello di prestazione_ (@ch_progettazione_soluzioni_alternative);
   + la _verifica del livello di prestazione_ attribuito alle _misure antincendio_ al fine di dimostrare il raggiungimento dei pertinenti obiettivi di sicurezza antincendio (@ch_progettazione_livelli_prestazione).
@@ -254,11 +254,11 @@
       ],
     ),
     caption: [Metodi di progettazione della sicurezza antincendio],
-  ) <ta_progettazione_metodi>
+  ) <tab_metodi_progettazione_sicurezza_antincendio>
 
 === Metodi aggiuntivi di progettazione della sicurezza antincendi <ch_progettazione_metodi_aggiuntivi>
 
-+ Per la verifica di _soluzioni in deroga_ (@ch_progettazione_soluzioni_in_deroga), al fine di dimostrare il raggiungimento dei pertinenti obiettivi di prevenzione incendi indicati al @ch_progettazione_obiettivi, il _professionista antincendio_ può impiegare i metodi per la progettazione della sicurezza antincendio di cui alla @ta_progettazione_metodi ed i metodi aggiuntivi della @ta_progettazione_metodi_aggiuntivi.
++ Per la verifica di _soluzioni in deroga_ (@ch_progettazione_soluzioni_in_deroga), al fine di dimostrare il raggiungimento dei pertinenti obiettivi di prevenzione incendi indicati al @ch_progettazione_obiettivi, il _professionista antincendio_ può impiegare i metodi per la progettazione della sicurezza antincendio di cui alla @tab_metodi_progettazione_sicurezza_antincendio ed i metodi aggiuntivi della @tab_metodi_aggiuntivi_progettazione_sicurezza_antincendi.
 
   #figure(
     table(
@@ -269,9 +269,9 @@
       [L'analisi secondo giudizio esperto è fondata sui principi generali di prevenzione incendi e sul bagaglio di conoscenze del _professionista antincendio_, esperto del settore della sicurezza antincendio.],
     ),
     caption: [Metodi aggiuntivi di progettazione della sicurezza antincendio],
-  ) <ta_progettazione_metodi_aggiuntivi>
+  ) <tab_metodi_aggiuntivi_progettazione_sicurezza_antincendi>
 
-=== Valutazione del progetto antincendio <ch_progettazione_valutazione_progetto>
+=== Valutazione del progetto antincendio
 
 + Ai fini della valutazione del progetto da parte del Corpo nazionale dei Vigili del fuoco, secondo le procedure previste dalla vigente normativa, il progettista deve garantire tramite la documentazione progettuale:
 
@@ -289,9 +289,9 @@
 
 + Il progettista assume _piena responsabilità_ in merito alla _valutazione del rischio d'incendio_ riportata nella documentazione progettuale relativa all'attività.
 
-=== Indicazioni generali per la progettazione di impianti per la sicurezza antincendio <ch_progettazione_impianti>
+=== Indicazioni generali per la progettazione di impianti per la sicurezza antincendio
 
-==== Prescrizioni comuni <ch_progettazione_impianti_prescrizioni_comuni>
+==== Prescrizioni comuni
 
 #nota[Le definizioni di _progetto dell'impianto_, _specifica dell'impianto_, _manuale d'uso e manutenzione dell'impianto_, _modifica sostanziale_ e le definizioni afferenti la normazione volontaria sono reperibili nel @ch_definizioni.]
 
@@ -315,7 +315,7 @@
 
 + Gli impianti devono essere progettati, realizzati, eserciti e manutenuti a regola d'arte secondo quanto prescritto dalle disposizioni regolamentari vigenti.
 
-==== Sistemi o impianti a disponibilità superiore <ch_progettazione_impianti_disponibilita_superiore>
+==== Sistemi o impianti a disponibilità superiore
 
 #nota[La definizione di _sistemi o impianti a disponibilità superiore_ è reperibile nel @ch_definizioni. Le definizioni di _disponibilità (availability), affidabilità (reliability), manutenibilità (maintainability), supporto logistico della manutenzione (maintenance support performance), stato degradato (degraded state), stato di indisponibilità (down state), guasto (failure) e tasso di guasto medio (mean failure rate)_ sono riportate nella norma UNI EN 13306.]
 
@@ -337,7 +337,7 @@
 
 + Se nel presente documento non è richiesta disponibilità superiore, non sono dovute specifiche valutazioni per i sistemi o gli impianti realizzati secondo la regola dell'arte.
 
-=== Riferimenti <ch_progettazione_riferimenti>
+=== Riferimenti
 
 + Ciascun capitolo del presente documento contiene i riferimenti a norme e pubblicazioni scientifiche da cui trae metodi, soglie, parametri.
 

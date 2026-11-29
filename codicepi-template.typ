@@ -64,7 +64,6 @@
 #let delta-alpha = $"δ"_"α"$
 #let t-alpha = $"t"_"α"$
 #let h = $"h"$
-#let metri-quadrati = $"m"^2$ // FIXME units
 
 // Funzione per nota
 
@@ -139,7 +138,7 @@
 
 // Macro per tabelle // FIXME
 
-#let ta(header: none, columns: none, footer: none, caption: none, ..args) = {
+#let tab(header: none, columns: none, footer: none, caption: none, ..args) = {
   let cells = args.pos()
 
   // Add header to cells
@@ -162,7 +161,7 @@
   )
 }
 
-#let ta-livelli-prestazione(caption: [Livelli di prestazione], ..args) = ta(
+#let tab-livelli-prestazione(caption: [Livelli di prestazione], ..args) = tab(
   columns: (auto, 1fr),
   align: (center + horizon, left + horizon),
   header: ([Livello di \ prestazione], [Descrizione]),
@@ -170,7 +169,7 @@
   caption: caption,
 )
 
-#let ta-criteri-attribuzione(caption: [Criteri di attribuzione], ..args) = ta(
+#let tab-criteri-attribuzione(caption: [Criteri di attribuzione], ..args) = tab(
   columns: (auto, 1fr),
   align: (center + horizon, left + horizon),
   header: ([Livello di \ prestazione], [Criteri di attribuzione]),
@@ -178,7 +177,7 @@
   caption: caption,
 )
 
-#let ta-soluzioni-alternative(caption: [Modalità progettuali per soluzioni alternative], ..args) = ta(
+#let tab-soluzioni-alternative(caption: [Modalità progettuali per soluzioni alternative], ..args) = tab(
   columns: (1fr, 2fr),
   align: (left, left),
   header: ([Oggetto della soluzione], [Modalità progettuale]),

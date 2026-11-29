@@ -2,7 +2,7 @@
 
 == Aree a rischio specifico <ch_aree_a_rischio_specifico>
 
-=== Campo di applicazione <ch_aree_a_rischio_specifico_campo_di_applicazione>
+=== Campo di applicazione
 
 + La presente regola tecnica reca le indicazioni di prevenzione incendi che si applicano alle aree a rischio specifico.
 + Le aree a rischio specifico possono essere fissate dalle regole tecniche verticali applicabili all'attività. Sono inoltre individuate dal progettista sulla base della _valutazione del rischio d'incendio_ e dei seguenti criteri:
@@ -16,7 +16,7 @@
   + ambiti dell'attività con #Rambiente significativo.
 + Lo stoccaggio di _limitate quantità_ di liquidi infiammabili in armadi metallici per impieghi funzionali all'attività principale non è generalmente considerato _rischio specifico_.
 
-=== Strategia antincendio <ch_aree_a_rischio_specifico_strategia_antincendio>
+=== Strategia antincendio
 
 + Per la valutazione del rischio e delle caratteristiche delle aree a rischio specifico, devono essere considerate almeno le informazioni desumibili dalle seguenti documentazioni:
   + schede di sicurezza di sostanze o miscele pericolose;

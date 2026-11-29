@@ -1,8 +1,8 @@
 #import "../../codicepi-template.typ": Rvita, nota, qf, qty, tf, th
 
-== Chiusure d'ambito degli edifici civili <ch_rtv_chiusure_ambito>
+== Chiusure d'ambito degli edifici civili
 
-=== Campo di applicazione <ch_chiusure_dambito_campo_di_applicazione>
+=== Campo di applicazione
 
 + La presente regola tecnica verticale si applica alle chiusure d'ambito degli _edifici civili_ (es.~strutture sanitarie, scolastiche, alberghiere, commerciali, uffici, residenziali~...) e persegue i seguenti obiettivi di sicurezza antincendio:
   + limitare la probabilità di propagazione di un incendio originato all'interno dell'edificio, attraverso le sue chiusure d'ambito;
@@ -14,7 +14,7 @@
 
 #nota[La presente regola tecnica verticale può costituire utile riferimento per la progettazione di chiusure d'ambito di altre opere da costruzione (es.~edifici industriali,~...).]
 
-=== Definizioni <ch_chiusure_dambito_definizioni>
+=== Definizioni
 
 + Chiusura d'ambito dell'edificio: frontiera esterna dell'edificio ad andamento orizzontale o verticale.
 
@@ -45,7 +45,7 @@
 + Facciata aperta: facciata costituita, per almeno il #qty("50", "%") della sua superficie, da giunti, griglie fisse o mobili, che si aprono automaticamente in caso di incendio di almeno #qty("60", "deg") rispetto alla posizione di chiusura, distribuiti in modo uniforme, o da elementi di chiusura permanenti (es.~lastre in polimero PMMA, policarbonato, superfici vetrate,~...) che ne consentono l'apertura nelle effettive condizioni d'incendio (es.~condizioni termiche generate da incendio naturale sufficienti a fondere o rompere efficacemente l'elemento di chiusura,~...).
 + Facciata chiusa: facciata che non rispetta i criteri della facciata aperta.
 
-=== Classificazione <ch_chiusure_dambito_classificazione>
+=== Classificazione
 
 + Ai fini della presente regola tecnica, le chiusure d'ambito sono classificate come segue in relazione alle _caratteristiche dell'edificio_ su cui sono installate:
 
@@ -59,14 +59,14 @@
 
 #nota[Ad esempio, la chiusura d'ambito di un edificio avente massima quota dei piani h = #qty("10", "m") con affollamento pari a 400~occupanti è classificata SB; qualsiasi edificio in cui sono inclusi compartimenti con Rvita pari a~D1, D2 è classificato SC.]
 
-=== Strategia antincendio <ch_chiusure_dambito_strategia_antincendio>
+=== Strategia antincendio
 
 + Nei paragrafi che seguono sono riportate soluzioni conformi.
 + Sono comunque ammesse soluzioni alternative (capitolo~G.2), ad esempio relative alla valutazione del comportamento al fuoco dell'intero sistema di chiusure d'ambito, che limiti la probabilità di propagazione dell'incendio attraverso le chiusure d'ambito stesse.
 
-==== Reazione al fuoco <ch_chiusure_dambito_reazione_al_fuoco>
+==== Reazione al fuoco
 
-+ I seguenti componenti delle _facciate_ di tipo SB ed SC, comunque realizzate, devono possedere i requisiti di reazione al fuoco (capitolo~S.1) di cui a @ref_v13_reftable0:
++ I seguenti componenti delle _facciate_ di tipo SB ed SC, comunque realizzate, devono possedere i requisiti di reazione al fuoco (capitolo~S.1) di cui a @tab_reazione_fuoco:
   + isolanti termici (es.~cappotti non in kit,~...);
   + sistemi di isolamento esterno in kit (es.~ETICS, cappotti in kit,~...);
   + guarnizioni, sigillanti e materiali di tenuta, qualora occupino complessivamente una superficie \>~#qty("10", "%") dell'intera superficie lorda della chiusura d'ambito;
@@ -88,9 +88,9 @@
     [SC], [GM1],
   ),
   caption: [Gruppi di materiali per la reazione al fuoco degli elementi delle chiusure d'ambito],
-) <ref_v13_reftable0>
+) <tab_reazione_fuoco>
 
-==== Resistenza al fuoco e compartimentazione <ch_chiusure_dambito_resistenza_al_fuoco_e_compartimentazione>
+==== Resistenza al fuoco e compartimentazione
 
 + Le _chiusure d'ambito_ di tipo SB ed SC devono possedere i requisiti di resistenza al fuoco di cui ai seguenti paragrafi.
 + Non sono richiesti requisiti di resistenza al fuoco per le chiusure d'ambito di edifici:
@@ -100,19 +100,19 @@
 + Le _fasce di separazione_ devono essere realizzate con le caratteristiche e la geometria descritte a @ch_chiusure_dambito_realizzazione_di_fasce_di_separazione.
 + La conformità della chiusura d'ambito ai requisiti di resistenza al fuoco è comprovata con riferimento ad uno dei metodi indicati in @ch_chiusure_dambito_verifica_dei_requisiti_di_resistenza_al_fuoco.
 
-===== Copertura <ch_chiusure_dambito_copertura>
+===== Copertura
 
 + In corrispondenza delle proiezioni degli elementi costruttivi di compartimentazione orizzontale e verticale sulla copertura, devono essere realizzate le _fasce di_ _separazione_.
 + Le _coperture_ di tipo SC devono essere interamente realizzate con le caratteristiche descritte in @ch_chiusure_dambito_realizzazione_di_fasce_di_separazione.
 
-===== Facciata semplice e curtain walling <ch_chiusure_dambito_facciata_semplice_e_curtain_walling>
+===== Facciata semplice e curtain walling
 
 + In corrispondenza delle proiezioni degli elementi costruttivi di compartimentazione orizzontale e verticale sulle chiusure d'ambito, nelle facciate semplici e nelle _curtain walling_ devono essere realizzate le _fasce di_ _separazione_.
 + Se l'elemento di facciata non poggia direttamente sul solaio e nelle _curtain walling_, deve essere realizzato un elemento di giunzione tra la facciata e le compartimentazioni orizzontali e verticali con classe di resistenza al fuoco almeno EI~30. Per _chiusure d'ambito_ di tipo~SC, detto elemento di giunzione deve avere classe di resistenza al fuoco almeno EI~60.
 
-===== Facciata a doppia pelle ventilata <ch_chiusure_dambito_facciata_a_doppia_pelle_ventilata>
+===== Facciata a doppia pelle ventilata
 
-+ Per le _facciate_ _a doppia_ _pelle_ _ventilata_ sono ammesse le soluzioni conformi di cui a @ref_v13_reftable1.
++ Per le _facciate_ _a doppia_ _pelle_ _ventilata_ sono ammesse le soluzioni conformi di cui a @tab_facciata_doppia_pelle_ventilata.
 
 
 #figure(
@@ -146,15 +146,15 @@
     )[[1] Sono ammesse aperture nella compartimentazione se provviste di serranda tagliafuoco o sistema equivalente a chiusura automatica in caso di incendio, con i medesimi requisiti di resistenza al fuoco della facciata. \\ [2] Se l'elemento di facciata non poggia direttamente sul solaio e nelle facciate _curtain walling_, l'elemento di giunzione tra la facciata e le compartimentazioni, orizzontali e verticali, deve avere classe di resistenza al fuoco EI~30, o EI~60 per chiusure d'ambito di tipo SC. \\ [3] Se ad acqua, dimensionato per densità di scarica ≥~#qty("10", "L/min/m^2"). Sono ammesse superfici vetrate in vetro temperato. La portata dell'impianto è aggiuntiva a quella di altri eventuali impianti di spegnimento previsti. Deve essere garantito il funzionamento contemporaneo in erogazione degli ugelli del piano immediatamente superiore a quello interessato dall'incendio, per una durata pari a #qty("60", "min"). I dispositivi di erogazione devono essere orientati verso la pelle interna. \\ [4] Ad esempio tramite superfici di ventilazione naturale, alla base ed in sommità della facciata, ciascuna di area pari al~#qty("10", "%") della sezione orizzontale dell'intercapedine stessa.],
   ),
   caption: [Caratteristiche di resistenza al fuoco per facciate a doppia pelle ventilate],
-) <ref_v13_reftable1>
+) <tab_facciata_doppia_pelle_ventilata>
 
-===== Presenza di combustibili <ch_chiusure_dambito_presenza_di_combustibili>
+===== Presenza di combustibili
 
 + Qualora sulla chiusura d'ambito o in adiacenza ad essa possano essere presenti materiali combustibili in quantità significative, la porzione di chiusura d'ambito interessata deve essere protetta con le caratteristiche descritte in @ch_chiusure_dambito_realizzazione_di_fasce_di_separazione e circoscritta da _fasce di_ _separazione_.
 
 #nota[Ad esempio, ove sia ammesso il parcheggio di veicoli o il posizionamento di contenitori di rifiuti.]
 
-==== Sicurezza degli impianti tecnologici e di servizio <ch_chiusure_dambito_sicurezza_degli_impianti_tecnologici_e_di_servizio>
+==== Sicurezza degli impianti tecnologici e di servizio
 
 + Qualora sulla chiusura d'ambito o in adiacenza ad essa siano installati impianti di produzione o trasformazione d'energia (es.~impianti fotovoltaici, impianti di produzione calore, impianti di condizionamento,~...) la porzione di chiusura d'ambito interessata deve essere protetta con le caratteristiche descritte in @ch_chiusure_dambito_realizzazione_di_fasce_di_separazione e circoscritta da _fasce di_ _separazione_ delle medesime caratteristiche.
 + Le canne fumarie devono essere dotate di adeguato isolamento termico o distanza di separazione da elementi combustibili negli attraversamenti al fine di non costituire causa d'incendio.
@@ -163,24 +163,24 @@
 
 === Realizzazione di fasce di separazione <ch_chiusure_dambito_realizzazione_di_fasce_di_separazione>
 
-==== Caratteristiche <ch_chiusure_dambito_caratteristiche>
+==== Caratteristiche
 
 + In _facciata_, le fasce di separazione ed eventuali altre protezioni devono avere le seguenti caratteristiche:
   + realizzate con materiali in classe di reazione al fuoco non inferiore a A2-s1,d0;
   + costituite da uno o più elementi costruttivi aventi classe di resistenza al fuoco E~30-ef (o→i) o, se portanti, RE~30-ef (o→i).
 + In _copertura_, le fasce di separazione ed eventuali altre protezioni devono avere classe di comportamento al fuoco esterno~BROOF (t2), BROOF (t3), BROOF (t4) oppure essere di classe di resistenza al fuoco EI~30.
 
-#nota[Nell'@ref_v13_refillustration0 si riporta un esempio di realizzazione di fasce di separazione e protezioni.]
+#nota[Nell'@fig_esempio_fasce_separazione_protezioni_impianti_combustibili si riporta un esempio di realizzazione di fasce di separazione e protezioni.]
 
 + Le porzioni di _chiusura d'ambito_ comprese nelle fasce di separazione ed in eventuali altre protezioni possono presentare aperture solo se provviste di serranda tagliafuoco o sistema equivalente a chiusura automatica in caso di incendio, con i medesimi requisiti di resistenza al fuoco della fascia di separazione, oppure devono essere testate in configurazione totale come da~EN 1364-3.
 
-==== Geometria <ch_chiusure_dambito_geometria>
+==== Geometria
 
-+ In facciata, la _fascia di separazione orizzontale_ tra compartimenti limita la propagazione verticale dell'incendio ed è realizzata garantendo uno sviluppo~≥~#qty("1,00", "m") in totale (@ref_v13_refillustration1, vista in sezione verticale).
-+ In facciata, la _fascia di separazione_ _verticale_ tra compartimenti limita la propagazione orizzontale dell'incendio ed è realizzata garantendo uno sviluppo~≥~#qty("1,00", "m") (@ref_v13_refillustration2, vista in sezione orizzontale).
++ In facciata, la _fascia di separazione orizzontale_ tra compartimenti limita la propagazione verticale dell'incendio ed è realizzata garantendo uno sviluppo~≥~#qty("1,00", "m") in totale (@fig_esempi_fascia_separazione_orizzontale_facciata, vista in sezione verticale).
++ In facciata, la _fascia di separazione_ _verticale_ tra compartimenti limita la propagazione orizzontale dell'incendio ed è realizzata garantendo uno sviluppo~≥~#qty("1,00", "m") (@fig_esempi_fascia_separazione_verticale_facciata_o_copertura, vista in sezione orizzontale).
 
 Se la separazione forma un diedro di ampiezza~α~\<~#qty("90", "deg"), lo sviluppo deve avere larghezza ≥ 1,00 + (dS.3 - 1) · cos~α, espressa in metri, con dS.3 _distanza di separazione_ tra i compartimenti in metri calcolata secondo paragrafo~S.3.11.
-+ In copertura, la _fascia di separazione_ tra compartimenti limita la propagazione orizzontale dell'incendio ed è realizzata garantendo uno sviluppo~≥~#qty("1,00", "m") (@ref_v13_refillustration2, vista in sezione verticale).
++ In copertura, la _fascia di separazione_ tra compartimenti limita la propagazione orizzontale dell'incendio ed è realizzata garantendo uno sviluppo~≥~#qty("1,00", "m") (@fig_esempi_fascia_separazione_verticale_facciata_o_copertura, vista in sezione verticale).
 
 === Verifica dei requisiti di resistenza al fuoco <ch_chiusure_dambito_verifica_dei_requisiti_di_resistenza_al_fuoco>
 
@@ -200,16 +200,16 @@ Se la separazione forma un diedro di ampiezza~α~\<~#qty("90", "deg"), lo svilup
 + Le sigillature tra la facciata continua (_curtain walling_) e la costruzione possono essere verificate secondo la norma EN 1364-4.
 
 #figure(
-  image("assets/v13-01.png", width: 100%),
+  image("fig/fig_esempio_fasce_separazione_protezioni_impianti_combustibili.png", width: 100%),
   caption: [Esempio di fasce di separazione e protezioni per impianti e combustibili],
-) <ref_v13_refillustration0>
+) <fig_esempio_fasce_separazione_protezioni_impianti_combustibili>
 
 #figure(
-  image("assets/v13-02-03.png", width: 100%),
+  image("fig/fig_esempi_fascia_separazione_orizzontale_verticale_facciata_copertura.png", width: 100%),
   caption: [Esempi di fascia di separazione orizzontale in facciata],
-) <ref_v13_refillustration1>
+) <fig_esempi_fascia_separazione_orizzontale_facciata>
 
 #figure(
-  image("assets/v13-02-03.png", width: 100%),
+  image("fig/fig_esempi_fascia_separazione_orizzontale_verticale_facciata_copertura.png", width: 100%),
   caption: [Esempi di fascia di separazione verticale in facciata o in copertura],
-) <ref_v13_refillustration2>
+) <fig_esempi_fascia_separazione_verticale_facciata_o_copertura>

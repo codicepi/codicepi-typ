@@ -1,18 +1,18 @@
 #import "../../codicepi-template.typ": nota, qf, qty, tf, th
 
-== Asili nido <ch_rtv_asili>
+== Asili nido
 
-=== Campo di applicazione <ch_asili_nido_campo_di_applicazione>
+=== Campo di applicazione
 
 + La presente regola tecnica verticale si applica agli asili nido con numero di occupanti \>~30.
 
-=== Definizioni <ch_asili_nido_definizioni>
+=== Definizioni
 
 + Bambini: occupanti di età compresa tra i~3 ed i 36~mesi.
 + Asili nido: strutture educative destinate ai bambini.
 + Attestato di idoneità tecnica: attestato previsto dall'articolo~3 del decreto legge~1 ottobre 1996 n.~512 convertito, con modificazioni, dalla legge 28~novembre 1996 n.~609.
 
-=== Classificazioni <ch_asili_nido_classificazioni>
+=== Classificazioni
 
 + Ai fini della presente regola tecnica, gli asili nido sono classificati come segue:
 
@@ -46,28 +46,28 @@
 
 + Sono considerate _aree a rischio specifico_ (@ch_aree_a_rischio_specifico) almeno le seguenti aree dell'attività: aree TM2.
 
-=== Valutazione del rischio di incendio <ch_asili_nido_valutazione_del_rischio_di_incendio>
+=== Valutazione del rischio di incendio
 
 + La progettazione della sicurezza antincendio deve essere effettuata attuando la metodologia di cui a @ch_progettazione.
 + I profili di rischio sono determinati secondo la metodologia di cui a @ch_profili_di_rischio.
 + La valutazione del rischio di incendio deve tenere conto della vulnerabilità e delle capacità motorie, che non consentono di raggiungere autonomamente un luogo sicuro, nonché delle condizioni di permanenza dei bambini nella struttura (es.~in culla, nei lettini,~...), soprattutto ai fini della progettazione del sistema di esodo (@ch_esodo) e della gestione della sicurezza antincendio (@ch_gestione_sicurezza).
 
-=== Strategia antincendio <ch_asili_nido_strategia_antincendio>
+=== Strategia antincendio
 
 + Devono essere applicate tutte le misure antincendio della _regola tecnica orizzontale_ (RTO) attribuendo i livelli di prestazione secondo i criteri in esse definiti, fermo restando quanto indicato al successivo punto~4.
 + Devono essere applicate le prescrizioni di @ch_aree_a_rischio_specifico in merito alle aree a rischio specifico e le prescrizioni delle altre _regole tecniche verticali_, ove pertinenti.
 + Non sono ammesse aree a rischio per _atmosfere esplosive_.
 + Nei paragrafi che seguono sono riportate le indicazioni complementari o sostitutive delle _soluzioni conformi_ previste dai corrispondenti livelli di prestazione della RTO.
 
-==== Reazione al fuoco <ch_asili_nido_reazione_al_fuoco>
+==== Reazione al fuoco
 
 + Nelle aree TA sono ammessi solo materiali del gruppo GM1.
 
 #nota[I corredi personali dei bambini (es.~coperte, copriletti, cuscini,~...) ed i giochi non sono da considerarsi materiali.]
 
-==== Resistenza al fuoco <ch_asili_nido_resistenza_al_fuoco>
+==== Resistenza al fuoco
 
-+ La classe di resistenza al fuoco dei compartimenti (@ch_resistenza_al_fuoco) non può essere comunque inferiore a quanto previsto in @ref_v09_reftable0.
++ La classe di resistenza al fuoco dei compartimenti (@ch_resistenza_al_fuoco) non può essere comunque inferiore a quanto previsto in @tab_v09_resistenza_fuoco.
 
 
 #figure(
@@ -82,12 +82,12 @@
     [Interrati], table.cell(colspan: 3)[60], [90],
   ),
   caption: [Classe di resistenza al fuoco],
-) <ref_v09_reftable0>
+) <tab_v09_resistenza_fuoco>
 
-==== Compartimentazione <ch_asili_nido_compartimentazione>
+==== Compartimentazione
 
 + Le aree~TA devono essere ubicate _a quota di piano_ ≥~#qty("-1", "m").
-+ Le aree dell'attività devono avere le caratteristiche di compartimentazione (@ch_compartimentazione) previste in @ref_v09_reftable1.
++ Le aree dell'attività devono avere le caratteristiche di compartimentazione (@ch_compartimentazione) previste in @tab_v09_compartimentazione.
 
 
 #figure(
@@ -106,9 +106,9 @@
     [TZ], table.cell(colspan: 4)[Secondo risultanze della valutazione del rischio],
   ),
   caption: [Compartimentazione],
-) <ref_v09_reftable1>
+) <tab_v09_compartimentazione>
 
-==== Esodo <ch_asili_nido_esodo>
+==== Esodo
 
 + Nelle aree TA l'affollamento è pari al numero massimo di occupanti previsto.
 + Da ciascuna area TA e TO è ammessa lunghezza di corridoio cieco Lcc~≤~#qty("20", "m") ed affollamento degli ambiti serviti ≤~50~occupanti.
@@ -116,7 +116,7 @@
 
 #nota[La segnaletica a pavimento può essere di tipo retroilluminato o catarifrangente.]
 
-==== Gestione della sicurezza antincendio <ch_asili_nido_gestione_della_sicurezza_antincendio>
+==== Gestione della sicurezza antincendio
 
 + Ai soli fini dell'attribuzione del livello di prestazione della gestione della sicurezza antincendio, il _numero di posti letto_ è da assumersi pari al numero dei bambini.
 + La frequenza delle prove di attuazione del piano di emergenza deve essere ≥~3~volte l'anno e, comunque, la prima prova deve essere effettuata entro due mesi dall'apertura dell'anno educativo.
@@ -125,9 +125,9 @@
 
 + Tutto il personale addetto all'attività deve ricevere formazione antincendio specifica secondo la normativa vigente. Di esso, un numero ≥~4 fino a 50~_occupanti_ deve essere in possesso di specifico attestato di idoneità tecnica. In caso di più di 50~_occupanti_, la necessità di un numero superiore di addetti in possesso di _attestato di idoneità tecnica_ è frutto di specifica valutazione del rischio.
 
-==== Controllo dell'incendio <ch_asili_nido_controllo_dellincendio>
+==== Controllo dell'incendio
 
-+ Le aree dell'attività devono essere dotate di misure di controllo dell'incendio (@ch_controllo_incendio) secondo i livelli di prestazione previsti in @ref_v09_reftable2.
++ Le aree dell'attività devono essere dotate di misure di controllo dell'incendio (@ch_controllo_incendio) secondo i livelli di prestazione previsti in @tab_v09_controllo_incendio.
 
 #nota[È preferibile l'impiego di estintori con agente estinguente a base d'acqua.]
 
@@ -152,14 +152,14 @@
     table.cell(colspan: 5)[[1] È ammesso il livello di prestazione~II se il numero di occupanti è \<~100.],
   ),
   caption: [Livelli di prestazione per controllo dell'incendio],
-) <ref_v09_reftable2>
+) <tab_v09_controllo_incendio>
 
-==== Rivelazione ed allarme <ch_asili_nido_rivelazione_ed_allarme>
+==== Rivelazione ed allarme
 
 + L'attività deve essere dotata di misure di rivelazione ed allarme (@ch_irai) di livello di prestazione~IV.
 
 #nota[Non è richiesto il sistema EVAC.]
 
-==== Sicurezza degli impianti tecnologici e di servizio <ch_asili_nido_sicurezza_degli_impianti_tecnologici_e_di_servizio>
+==== Sicurezza degli impianti tecnologici e di servizio
 
 + I gas refrigeranti negli impianti di climatizzazione e condizionamento (@ch_sicurezza_impianti) inseriti in aree TA o TO devono essere classificati A1 o A2L secondo ISO~817.

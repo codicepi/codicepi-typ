@@ -2,7 +2,7 @@
 
 == Metodologia per l'ingegneria \\ della sicurezza antincendio <ch_fse>
 
-=== Premessa <ch_metodologia_per_lingegneria_della_sicurezza_antincendio_premessa>
+=== Premessa
 
 + L'applicazione dei principi dell'ingegneria della sicurezza antincendio consente, analogamente alle altre discipline ingegneristiche, di definire soluzioni idonee al raggiungimento di obiettivi progettuali mediante analisi di tipo _quantitativo_.
 
@@ -18,7 +18,7 @@ Dopodiché, grazie a strumenti di modellazione analitici o numerici, descrive o 
   + @ch_fse_vita _#ref(<ch_fse_vita>)_.
 + Per gli aspetti della progettazione antincendio prestazionale non esplicitamente definiti nel presente documento si può fare riferimento alla regola dell'arte internazionale.
 
-=== Fasi della metodologia <ch_metodologia_per_lingegneria_della_sicurezza_antincendio_fasi_della_metodologia>
+=== Fasi della metodologia
 
 + La metodologia di progettazione prestazionale si compone di due fasi:
   + prima fase, _analisi preliminare:_
@@ -28,7 +28,7 @@ Dopodiché, grazie a strumenti di modellazione analitici o numerici, descrive o 
 
     impiegando modelli di calcolo, si esegue l'analisi quali-quantitativa degli effetti dell'incendio in relazione agli obiettivi assunti, confrontando i risultati ottenuti con le _soglie di prestazione_ già individuate e definendo il progetto da sottoporre a definitiva approvazione.
 
-=== Prima fase: analisi preliminare <ch_metodologia_per_lingegneria_della_sicurezza_antincendio_prima_fase_analisi_preliminare>
+=== Prima fase: analisi preliminare
 
 + La fase di analisi preliminare si compone delle seguenti sotto-fasi necessarie per definire i rischi da contrastare e, di conseguenza, i criteri oggettivi di quantificazione degli stessi necessari per la successiva analisi numerica.
 
@@ -45,14 +45,14 @@ Dopodiché, grazie a strumenti di modellazione analitici o numerici, descrive o 
   + condizioni al contorno per l'individuazione dei dati necessari per la valutazione degli effetti che si potrebbero produrre;
   + caratteristiche degli occupanti in relazione alla tipologia di edificio ed alla destinazione d'uso prevista.
 
-==== Identificazione degli obiettivi di sicurezza antincendio <ch_metodologia_per_lingegneria_della_sicurezza_antincendio_identificazione_degli_obiettivi_di_sicurezza_antincendio>
+==== Identificazione degli obiettivi di sicurezza antincendio
 
 #nota[Nei riferimenti internazionali, _Identify goals, define objectives_]
 
 + Dopo aver stabilito lo scopo del progetto, in particolare la destinazione e le modalità di impiego dell'attività, il professionista antincendio specifica gli _obiettivi di sicurezza antincendio_, tra quelli previsti nel presente documento, in relazione alle specifiche esigenze dell'attività in esame ed alle finalità della progettazione.
 + Con gli obiettivi di sicurezza antincendio si specificano qualitativamente, ad esempio, il livello di salvaguardia dell'incolumità degli occupanti, il massimo danno tollerabile all'attività ed al suo contenuto, la continuità d'esercizio a seguito di un evento incidentale.
 
-==== Definizione delle soglie di prestazione <ch_metodologia_per_lingegneria_della_sicurezza_antincendio_definizione_delle_soglie_di_prestazione>
+==== Definizione delle soglie di prestazione
 
 #nota[Nei riferimenti internazionali, _Develop performance criteria_]
 
@@ -63,24 +63,24 @@ Dopodiché, grazie a strumenti di modellazione analitici o numerici, descrive o 
 + Per definizione, gli occupanti raggiungono l'_incapacitazione_ quando diventano inabili a mettersi al sicuro autonomamente. A tale condizione segue, in breve tempo, il decesso del soggetto.
 + @ch_resistenza_al_fuoco definisce le _soglie di prestazione_ per le progettazioni la cui finalità sia il mantenimento della capacità portante di tutta o parte di un'opera da costruzione.
 
-==== Individuazione degli scenari di incendio di progetto <ch_metodologia_per_lingegneria_della_sicurezza_antincendio_individuazione_degli_scenari_di_incendio_di_progetto>
+==== Individuazione degli scenari di incendio di progetto
 
 #nota[Nei riferimenti internazionali,_ Develop fire scenarios_]
 
 + Gli scenari di incendio rappresentano la schematizzazione dei più gravosi eventi che possono ragionevolmente verificarsi nell'attività (_credible worst-case scenarios_), in relazione alle caratteristiche del focolare, dell'edificio e degli occupanti.
 + La procedura di identificazione, selezione e quantificazione degli scenari di incendio di progetto è descritta in @ch_fse_scenari.
 
-=== Seconda fase: analisi quantitativa <ch_metodologia_per_lingegneria_della_sicurezza_antincendio_seconda_fase_analisi_quantitativa>
+=== Seconda fase: analisi quantitativa
 
 + La fase di analisi quantitativa si compone di alcune sotto-fasi necessarie per effettuare le verifiche di sicurezza degli scenari individuati nella fase preliminare.
 
-==== Elaborazione delle soluzioni progettuali <ch_metodologia_per_lingegneria_della_sicurezza_antincendio_elaborazione_delle_soluzioni_progettuali>
+==== Elaborazione delle soluzioni progettuali
 
 #nota[Nei riferimenti internazionali, _Develop trial designs_]
 
 + Il professionista antincendio elabora una o più soluzioni progettuali per l'attività, congruenti con le finalità già definite a @ch_metodologia_per_lingegneria_della_sicurezza_antincendio_definizione_del_progetto, da sottoporre alla successiva verifica di soddisfacimento degli obiettivi di sicurezza antincendio.
 
-==== Valutazione delle soluzioni progettuali <ch_metodologia_per_lingegneria_della_sicurezza_antincendio_valutazione_delle_soluzioni_progettuali>
+==== Valutazione delle soluzioni progettuali
 
 #nota[Nei riferimenti internazionali, _Evaluate trial designs_]
 
@@ -90,13 +90,13 @@ Dopodiché, grazie a strumenti di modellazione analitici o numerici, descrive o 
 + I risultati della modellazione sono utilizzati per la verifica del rispetto delle soglie di prestazione per le soluzioni progettuali per ciascuno scenario d'incendio di progetto.
 + Le soluzioni progettuali che non rispettano tutte le soglie di prestazione per ogni scenario di incendio di progetto devono essere scartate.
 
-==== Selezione delle soluzioni progettuali idonee <ch_metodologia_per_lingegneria_della_sicurezza_antincendio_selezione_delle_soluzioni_progettuali_idonee>
+==== Selezione delle soluzioni progettuali idonee
 
 #nota[Nei riferimenti internazionali, _Select final design_]
 
 + Il professionista antincendio seleziona la soluzione progettuale finale tra quelle che sono state verificate positivamente rispetto agli scenari di incendio di progetto.
 
-=== Documentazione di progetto <ch_metodologia_per_lingegneria_della_sicurezza_antincendio_documentazione_di_progetto>
+=== Documentazione di progetto
 
 + La documentazione di progetto deve essere integrata da:
   + per la prima fase (analisi preliminare):
@@ -146,7 +146,7 @@ Dopodiché, grazie a strumenti di modellazione analitici o numerici, descrive o 
 
 #nota[La definizione di _sistema a disponibilità superiore_ è riportata in @ch_definizioni.]
 
-=== Criteri di scelta e d'uso dei modelli e dei codici di calcolo <ch_metodologia_per_lingegneria_della_sicurezza_antincendio_criteri_di_scelta_e_duso_dei_modelli_e_dei_codici_di_calcolo>
+=== Criteri di scelta e d'uso dei modelli e dei codici di calcolo
 
 + Il professionista antincendio può optare tra i modelli di calcolo che le conoscenze tecniche di settore mettono a disposizione, sulla base di valutazioni inerenti la complessità del progetto.
 + Il professionista antincendio che adotta modelli di calcolo sofisticati, deve possedere una particolare competenza nel loro utilizzo, nonché un'approfondita conoscenza sia dei fondamenti teorici che ne sono alla base che della dinamica dell'incendio.
@@ -178,7 +178,7 @@ Dopodiché, grazie a strumenti di modellazione analitici o numerici, descrive o 
   + si possono usare modelli specifici per la valutazione del tempo di attivazione di un impianto di rivelazione o di spegnimento e della rottura di un vetro in funzione della temperatura, per poi inserire i dati ricavati in una modellazione effettuata con modelli di campo;
   + si può utilizzare un modello a zone per valutare in una prima fase le condizioni di maggiore criticità del fenomeno, per poi approfondire la trattazione degli effetti con modelli di campo.
 
-=== Riferimenti <ch_metodologia_per_lingegneria_della_sicurezza_antincendio_riferimenti>
+=== Riferimenti
 
 + Il principali riferimenti sull'argomento sono i seguenti:
   + ISO 23932 "_FSE - General principles_";

@@ -1,10 +1,10 @@
 #import "../../codicepi-template.typ": (
-  nota, qf, qty, ta-criteri-attribuzione, ta-livelli-prestazione, ta-soluzioni-alternative, tf, th,
+  nota, qf, qty, tab-criteri-attribuzione, tab-livelli-prestazione, tab-soluzioni-alternative, tf, th,
 )
 
 == Controllo di fumi e calore <ch_sefc>
 
-=== Premessa <ch_controllo_di_fumi_e_calore_premessa>
+=== Premessa
 
 + La presente misura antincendio ha come scopo l'individuazione dei presidi antincendio da installare nell'attività per consentire il _controllo_, l'_evacuazione_ o lo _smaltimento_ dei prodotti della combustione in caso di incendio.
 
@@ -15,12 +15,12 @@
   + _sistemi di ventilazione orizzontale forzata del fumo e del calore_ (SVOF) di cui a @ch_controllo_di_fumi_e_calore_sistemi_di_ventilazione_forzata_orizzontale_del_fumo_e_del_calore;
   + _sistemi per l'evacuazione di fumo e calore_ (SEFC) descritti a @ch_controllo_di_fumi_e_calore_sistemi_per_levacuazione_di_fumo_e_calore.
 
-=== Livelli di prestazione <ch_controllo_di_fumi_e_calore_livelli_di_prestazione>
+=== Livelli di prestazione
 
-+ @ref_s08_reftable0 riporta i livelli di prestazione attribuibili ai _compartimenti_ dell'attività per la presente misura antincendio.
++ @tab_s08_livelli_prestazione riporta i livelli di prestazione attribuibili ai _compartimenti_ dell'attività per la presente misura antincendio.
 
 
-#ta-livelli-prestazione(
+#tab-livelli-prestazione(
   [I],
   [Nessun requisito],
   [II],
@@ -29,14 +29,14 @@
   [III],
   [Deve essere mantenuto nel compartimento uno strato libero dai fumi che permetta: \\ ● la salvaguardia degli occupanti e delle squadre di soccorso, \\ ● la protezione dei beni, se richiesta. \\ Fumi e calore generati nel compartimento non devono propagarsi ai compartimenti limitrofi.],
   caption: [Livelli di prestazione],
-) <ref_s08_reftable0>
+) <tab_s08_livelli_prestazione>
 
-=== Criteri di attribuzione dei livelli di prestazione <ch_controllo_di_fumi_e_calore_criteri_di_attribuzione_dei_livelli_di_prestazione>
+=== Criteri di attribuzione dei livelli di prestazione
 
-+ @ref_s08_reftable1 riporta i criteri _generalmente accettati_ per l'attribuzione dei singoli livelli di prestazione.
++ @tab_s08_criteri_attribuzione_livelli_prestazione riporta i criteri _generalmente accettati_ per l'attribuzione dei singoli livelli di prestazione.
 
 
-#ta-criteri-attribuzione(
+#tab-criteri-attribuzione(
   [I],
   [Compartimenti dove siano verificate _tutte_ le seguenti condizioni: \\ ● carico di incendio specifico #qf ≤~#qty("600", "MJ/m^2"); \\ ● per compartimenti con #qf~>~#qty("200", "MJ/m^2"): superficie lorda ≤~#qty("25", "m^2"); \\ ● per compartimenti con #qf~≤~#qty("200", "MJ/m^2"): superficie lorda ≤~#qty("100", "m^2"); \\ ● non si detengono o trattano sostanze o miscele pericolose in quantità significative; \\ ● non si effettuano lavorazioni pericolose ai fini dell'incendio.],
 
@@ -45,32 +45,32 @@
   [III],
   [In relazione alle risultanze della valutazione del rischio nell'ambito e in ambiti limitrofi della stessa attività (es.~attività con elevato affollamento, attività con geometria complessa o piani interrati, elevato carico di incendio specifico #qf, presenza di sostanze o miscele pericolose in quantità significative, presenza di lavorazioni pericolose ai fini dell'incendio, ...).],
   caption: [Criteri di attribuzione dei livelli di prestazione],
-) <ref_s08_reftable1>
+) <tab_s08_criteri_attribuzione_livelli_prestazione>
 
-=== Soluzioni progettuali <ch_controllo_di_fumi_e_calore_soluzioni_progettuali>
+=== Soluzioni progettuali
 
 #nota[Il livello di prestazione~I della presente misura antincendio non richiede l'applicazione di soluzioni progettuali.]
 
 + La presente misura antincendio è progettata secondo le indicazioni di @ch_controllo_di_fumi_e_calore_aperture_di_smaltimento_di_fumo_e_calore_demergenza, @ch_controllo_di_fumi_e_calore_sistemi_di_ventilazione_forzata_orizzontale_del_fumo_e_del_calore o~@ch_controllo_di_fumi_e_calore_sistemi_per_levacuazione_di_fumo_e_calore.
 + Devono essere rispettate le indicazioni di @ch_controllo_di_fumi_e_calore_segnaletica in merito alla segnaletica.
 
-==== Soluzioni conformi per il livello di prestazione II <ch_controllo_di_fumi_e_calore_soluzioni_conformi_per_il_livello_di_prestazione_ii>
+==== Soluzioni conformi per il livello di prestazione II
 
 + Per ogni compartimento deve essere prevista la possibilità di effettuare lo _smaltimento di fumo e calore d'emergenza_ secondo quanto indicato a @ch_controllo_di_fumi_e_calore_aperture_di_smaltimento_di_fumo_e_calore_demergenza.
 + In esito alle risultanze della valutazione del rischio, è ammesso installare _sistemi di ventilazione forzata orizzontale del fumo e del calore_ (SVOF) secondo quanto indicato a @ch_controllo_di_fumi_e_calore_sistemi_di_ventilazione_forzata_orizzontale_del_fumo_e_del_calore, anche in luogo delle aperture di smaltimento di fumo e calore d'emergenza, in particolare in attività complesse dove risulti necessario garantire la sicurezza delle squadre di soccorso creando una via da accesso libera da fumi e calore sino alla posizione dell'incendio.
 
-==== Soluzioni conformi per il livello di prestazione III <ch_controllo_di_fumi_e_calore_soluzioni_conformi_per_il_livello_di_prestazione_iii>
+==== Soluzioni conformi per il livello di prestazione III
 
 + Deve essere installato un _sistema di evacuazione di fumi e calore_ (SEFC), _naturale_ (SENFC) o _forzato_ (SEFFC) secondo quanto indicato a @ch_controllo_di_fumi_e_calore_sistemi_per_levacuazione_di_fumo_e_calore.
 
-==== Soluzioni alternative <ch_controllo_di_fumi_e_calore_soluzioni_alternative>
+==== Soluzioni alternative
 
 + Sono ammesse _soluzioni alternative_ per tutti i livelli di prestazione.
 + Al fine di dimostrare il raggiungimento del _livello di prestazione_, il progettista deve impiegare uno dei metodi di @ch_progettazione_metodi.
-+ In @ref_s08_reftable2 sono riportate alcune modalità _generalmente accettate_ per la progettazione di soluzioni alternative. Il progettista può comunque impiegare modalità diverse da quelle elencate.
++ In @tab_s08_soluzioni_alternative sono riportate alcune modalità _generalmente accettate_ per la progettazione di soluzioni alternative. Il progettista può comunque impiegare modalità diverse da quelle elencate.
 
 
-#ta-soluzioni-alternative(
+#tab-soluzioni-alternative(
   [Aperture di smaltimento di fumo e calore d'emergenza (@ch_controllo_di_fumi_e_calore_aperture_di_smaltimento_di_fumo_e_calore_demergenza)],
   [Si dimostri, anche con metodi analitici, che i soccorritori possano smaltire fumo e calore dell'incendio nella configurazione considerata o grazie ad un impianto di smaltimento meccanico. \\ Possono essere impiegati i metodi di progettazione descritti nell'Appendice~G "_Smaltimento di fumo e calore di emergenza_" della norma UNI~9494-1 e nell'Appendice~H "_Requisiti del sistemi meccanici per lo smaltimento del fumo e calore di emergenza_" della norma UNI~9494-2.],
 
@@ -83,21 +83,21 @@
   [Tutti i casi],
   [Si dimostri il raggiungimento degli obiettivi di sicurezza per gli occupanti ed i soccorritori impiegando i metodi di cui a @ch_fse_vita.],
   caption: [Modalità progettuali per soluzioni alternative],
-) <ref_s08_reftable2>
+) <tab_s08_soluzioni_alternative>
 
 === Aperture di smaltimento di fumo e calore d'emergenza <ch_controllo_di_fumi_e_calore_aperture_di_smaltimento_di_fumo_e_calore_demergenza>
 
 + A differenza dei SEFC, correttamente dimensionati, lo _smaltimento di fumo e calore d'emergenza_ non ha la funzione di creare un adeguato strato libero dai fumi durante lo sviluppo dell'incendio, ma solo quello di facilitare l'opera di estinzione dei soccorritori.
 + Lo _smaltimento di fumo e calore d'emergenza_ può essere realizzato per mezzo di _aperture di smaltimento_ dei prodotti della combustione verso l'esterno dell'edificio. Tali aperture coincidono generalmente con quelle già ordinariamente disponibili per la funzionalità dell'attività (es.~finestre, lucernari, porte,~...).
 
-==== Caratteristiche <ch_controllo_di_fumi_e_calore_caratteristiche>
+==== Caratteristiche
 
 + Le _aperture di smaltimento_ devono essere realizzate in modo che:
   + sia possibile smaltire fumo e calore da tutti gli ambiti del compartimento;
   + fumo e calore smaltiti non interferiscano con il sistema delle vie d'esodo, non propaghino l'incendio verso altri locali, piani o compartimenti.
 + Le _aperture di smaltimento_ devono essere protette dall'ostruzione accidentale durante l'esercizio dell'attività.
 + Devono essere previste indicazioni specifiche per la gestione in emergenza delle aperture di smaltimento (@ch_gestione_sicurezza).
-+ Le _aperture di smaltimento_ sono realizzate secondo uno dei tipi d'impiego previsti in @ref_s08_reftable3.
++ Le _aperture di smaltimento_ sono realizzate secondo uno dei tipi d'impiego previsti in @tab_caratteristiche.
 
   In relazione agli esiti della valutazione del rischio, una porzione della superficie utile delle _aperture di smaltimento_ dovrebbe essere realizzata con una modalità di tipo~SEa, SEb, SEc.
 
@@ -121,11 +121,11 @@
     [Provviste di elementi di chiusura permanenti (es.~lastre in polimero PMMA, policarbonato,~...) per cui sia possibile l'apertura nelle effettive condizioni d'incendio (es.~condizioni termiche generate da incendio naturale sufficienti a fondere efficacemente l'elemento di chiusura,~...) o la possibilità di immediata demolizione da parte delle squadre di soccorso.],
   ),
   caption: [Tipi di realizzazione delle aperture di smaltimento],
-) <ref_s08_reftable3>
+) <tab_caratteristiche>
 
-==== Dimensionamento <ch_controllo_di_fumi_e_calore_dimensionamento>
+==== Dimensionamento
 
-+ La _superficie_ _utile_ _minima_ _complessiva_ SE delle aperture di smaltimento di piano è calcolata come indicato in @ref_s08_reftable4 in funzione del carico di incendio specifico #qf (@ch_resistenza_al_fuoco) e della superficie lorda di ciascun piano del compartimento~A.
++ La _superficie_ _utile_ _minima_ _complessiva_ SE delle aperture di smaltimento di piano è calcolata come indicato in @tab_dimensionamento in funzione del carico di incendio specifico #qf (@ch_resistenza_al_fuoco) e della superficie lorda di ciascun piano del compartimento~A.
 + La superficie utile SE può essere suddivisa in più aperture. Ciascuna apertura dovrebbe avere forma regolare e superficie utile ≥~#qty("0,10", "m^2").
 
 
@@ -134,10 +134,7 @@
     columns: (1fr, 1fr, 1fr, 1fr),
     align: (left + horizon, left + horizon, left + horizon, left + horizon),
     table.header(
-      th[Tipo di \\ dimensionamento],
-      th[Carico di incendio \\ specifico #qf],
-      th[SE [1] [2]],
-      th[Requisiti aggiuntivi],
+      th[Tipo di \\ dimensionamento], th[Carico di incendio \\ specifico #qf], th[SE [1] [2]], th[Requisiti aggiuntivi]
     ),
     [SE1], [#qf~≤~#qty("600", "MJ/m^2")], [A / 40], [-],
     [SE2], [600~<~#qf~≤~#qty("1200", "MJ/m^2")], [A · #qf / 40000 + A / 100], [-],
@@ -147,17 +144,17 @@
     )[[1] Con SE superficie utile delle aperture di smaltimento in m#super[2] \\ [2] Con A superficie lorda di ciascun piano del compartimento in m#super[2]],
   ),
   caption: [Tipi di dimensionamento per le aperture di smaltimento],
-) <ref_s08_reftable4>
+) <tab_dimensionamento>
 
 ==== Verifica della distribuzione uniforme delle aperture di smaltimento <ch_controllo_di_fumi_e_calore_verifica_della_distribuzione_uniforme_delle_aperture_di_smaltimento>
 
 + Le _aperture di smaltimento_ dovrebbero essere distribuite uniformemente nella porzione superiore di tutti i locali, al fine di facilitare lo smaltimento dei fumi caldi dagli ambiti del compartimento.
-+ L'uniforme distribuzione _in pianta_ delle aperture di smaltimento può essere verificata imponendo che il compartimento sia completamente coperto in pianta dalle _aree di influenza_ delle aperture di smaltimento ad esso pertinenti (@ref_s08_refillustration0), imponendo nel calcolo un _raggio di influenza_ r#sub[offset] pari a #qty("20", "m") o altrimenti determinato secondo le risultanze della valutazione del rischio.
++ L'uniforme distribuzione _in pianta_ delle aperture di smaltimento può essere verificata imponendo che il compartimento sia completamente coperto in pianta dalle _aree di influenza_ delle aperture di smaltimento ad esso pertinenti (@fig_verifica_uniforme_distribuzione_pianta_aperture_smaltimento), imponendo nel calcolo un _raggio di influenza_ r#sub[offset] pari a #qty("20", "m") o altrimenti determinato secondo le risultanze della valutazione del rischio.
 
 #figure(
-  image("assets/s08-01-uniforme-distribuzione.png", width: 100%),
+  image("fig/fig_verifica_uniforme_distribuzione_pianta_aperture_smaltimento.png", width: 100%),
   caption: [Verifica dell'uniforme distribuzione in pianta delle aperture di smaltimento],
-) <ref_s08_refillustration0>
+) <fig_verifica_uniforme_distribuzione_pianta_aperture_smaltimento>
 
 === Sistemi di ventilazione forzata orizzontale del fumo e del calore <ch_controllo_di_fumi_e_calore_sistemi_di_ventilazione_forzata_orizzontale_del_fumo_e_del_calore>
 
@@ -194,7 +191,7 @@
 
 + I presidi antincendio devono essere indicati da segnaletica di sicurezza UNI EN ISO~7010.
 
-=== Riferimenti <ch_controllo_di_fumi_e_calore_riferimenti>
+=== Riferimenti
 
 + Si indicano i seguenti riferimenti:
   + UNI 9494-1 "_Sistemi per il controllo di fumo e calore - Parte 1: Progettazione ed installazione dei sistemi di evacuazione naturale di fumo e calore (SENFC)_";

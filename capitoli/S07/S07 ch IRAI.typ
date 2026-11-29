@@ -1,22 +1,22 @@
 #import "../../codicepi-template.typ": (
-  Rambiente, Rbeni, Rvita, nota, qf, qty, ta-criteri-attribuzione, ta-livelli-prestazione, ta-soluzioni-alternative, tf,
-  th,
+  Rambiente, Rbeni, Rvita, nota, qf, qty, tab-criteri-attribuzione, tab-livelli-prestazione, tab-soluzioni-alternative,
+  tf, th,
 )
 
 == Rivelazione ed allarme <ch_irai>
 
-=== Premessa <ch_rivelazione_ed_allarme_premessa>
+=== Premessa
 
 + Gli _impianti di rivelazione incendio e segnalazione allarme incendi_ (IRAI) sono realizzati con l'obiettivo di sorvegliare gli ambiti di una attività, rivelare precocemente un incendio e diffondere l'allarme al fine di:
   + attivare le misure protettive (es.~impianti automatici di inibizione, controllo o estinzione, ripristino della compartimentazione, evacuazione di fumi e calore,~controllo o arresto di impianti tecnologici di servizio e di processo,~...);
   + attivare le misure gestionali (es.~piano e procedure di emergenza e di esodo,~...) progettate e programmate in relazione all'incendio rivelato ed all'ambito ove tale principio di incendio si è sviluppato rispetto all'intera attività sorvegliata.
 
-=== Livelli di prestazione <ch_rivelazione_ed_allarme_livelli_di_prestazione>
+=== Livelli di prestazione
 
-+ @ref_s07_reftable0 riporta i livelli di prestazione attribuibili agli _ambiti_ dell'attività per la presente misura antincendio.
++ @tab_s07_livelli_prestazione riporta i livelli di prestazione attribuibili agli _ambiti_ dell'attività per la presente misura antincendio.
 
 
-#ta-livelli-prestazione(
+#tab-livelli-prestazione(
   [I],
   [Rivelazione e diffusione dell'allarme di incendio mediante sorveglianza degli ambiti da parte degli occupanti dell'attività.],
 
@@ -29,14 +29,14 @@
   [IV],
   [Rivelazione automatica dell'incendio e diffusione dell'allarme mediante sorveglianza dell'intera attività.],
   caption: [Livelli di prestazione],
-) <ref_s07_reftable0>
+) <tab_s07_livelli_prestazione>
 
-=== Criteri di attribuzione dei livelli di prestazione <ch_rivelazione_ed_allarme_criteri_di_attribuzione_dei_livelli_di_prestazione>
+=== Criteri di attribuzione dei livelli di prestazione
 
-+ @ref_s07_reftable1 riporta i criteri _generalmente accettati_ per l'attribuzione dei singoli livelli di prestazione.
++ @tab_s07_criteri_attribuzione_livelli_prestazione riporta i criteri _generalmente accettati_ per l'attribuzione dei singoli livelli di prestazione.
 
 
-#ta-criteri-attribuzione(
+#tab-criteri-attribuzione(
   [I],
   [Ambiti dove siano verificate _tutte_ le seguenti condizioni: \\ ● profili di rischio: \\ #h(1em)○ #Rvita compresi in A1, A2; \\ #h(1em)○ #Rbeni pari a 1; \\ #h(1em)○ #Rambiente non significativo; \\ ● attività non aperta al pubblico; \\ ● densità di affollamento ≤~0,2~persone/m#super[2]; \\ ● non prevalentemente destinata ad occupanti con disabilità; \\ ● tutti i piani dell'attività situati a quota compresa tra #qty("-5", "m") e #qty("12", "m"); \\ ● carico di incendio specifico #qf ≤~#qty("600", "MJ/m^2"); \\ ● superficie lorda di ciascun compartimento ≤~#qty("4000", "m^2"); \\ ● non si detengono o trattano sostanze o miscele pericolose in quantità significative; \\ ● non si effettuano lavorazioni pericolose ai fini dell'incendio.],
 
@@ -48,38 +48,38 @@
   [IV],
   [In relazione alle risultanze della valutazione del rischio nell'ambito e in ambiti limitrofi della stessa attività (es.~ambiti o attività con elevato affollamento, ambiti o attività con geometria complessa o piani interrati, elevato carico di incendio specifico #qf, presenza di sostanze o miscele pericolose in quantità significative, presenza di lavorazioni pericolose ai fini dell'incendio,~presenza di inneschi significativi,...).],
   caption: [Criteri di attribuzione dei livelli di prestazione],
-) <ref_s07_reftable1>
+) <tab_s07_criteri_attribuzione_livelli_prestazione>
 
-=== Soluzioni progettuali <ch_rivelazione_ed_allarme_soluzioni_progettuali>
+=== Soluzioni progettuali
 
 + La presente misura antincendio conduce all'individuazione ed alla progettazione dei sistemi più adatti alla rivelazione dell'incendio negli ambiti sorvegliati ed alla successiva diffusione dell'allarme incendio all'attività.
-+ Qualora l'IRAI sia impiegato esclusivamente al fine della salvaguardia dei beni in ambiti caratterizzati da presenza occasionale e di breve durata di personale addetto, possono essere omesse le prescrizioni di @ref_s07_reftable2 dedicate esclusivamente alla salvaguardia degli occupanti (es.~sistema EVAC,~...).
++ Qualora l'IRAI sia impiegato esclusivamente al fine della salvaguardia dei beni in ambiti caratterizzati da presenza occasionale e di breve durata di personale addetto, possono essere omesse le prescrizioni di @tab_s07_soluzioni_conformi_livello_prestazione_iv dedicate esclusivamente alla salvaguardia degli occupanti (es.~sistema EVAC,~...).
 + Devono essere rispettate le indicazioni di @ch_rivelazione_ed_allarme_segnaletica in merito alla segnaletica.
 + Per i compartimenti aventi #Rvita compreso in Ci1, Ci2, Ci3, tenendo conto della maggiore familiarità degli occupanti con l'attività e dello specifico rischio di incendio, può essere omessa l'installazione di IRAI e possono essere impiegati _rivelatori autonomi di fumo con avvisatore acustico_ secondo la norma UNI~EN~14604, installati ed eserciti secondo norma UNI~11497.
 
 #nota[I _rivelatori autonomi di fumo con avvisatore acustico_ non sono considerati IRAI.]
 
-==== Soluzioni conformi per il livello di prestazione I <ch_rivelazione_ed_allarme_soluzioni_conformi_per_il_livello_di_prestazione_i>
+==== Soluzioni conformi per il livello di prestazione I
 
 + Per la rivelazione e la diffusione dell'allarme incendio demandata alla sorveglianza da parte degli occupanti devono essere codificate idonee procedure finalizzate al rapido e sicuro allertamento degli occupanti in caso di incendio, nelle procedure di emergenza previste in @ch_gestione_sicurezza.
-+ Devono inoltre essere soddisfatte le prescrizioni aggiuntive indicate in @ref_s07_reftable2, ove pertinenti, secondo valutazione del rischio d'incendio.
++ Devono inoltre essere soddisfatte le prescrizioni aggiuntive indicate in @tab_s07_soluzioni_conformi_livello_prestazione_iv, ove pertinenti, secondo valutazione del rischio d'incendio.
 
-==== Soluzioni conformi per il livello di prestazione II <ch_rivelazione_ed_allarme_soluzioni_conformi_per_il_livello_di_prestazione_ii>
+==== Soluzioni conformi per il livello di prestazione II
 
 + Deve essere installato un IRAI progettato secondo le indicazioni di @ch_rivelazione_ed_allarme_impianti_di_rivelazione_ed_allarme_incendio, implementando la funzione principale~D (_segnalazione manuale di incendio da parte degli occupanti_) e la funzione principale~C (_allarme incendio)_ estesa a tutta l'attività.
-+ Devono inoltre essere soddisfatte le prescrizioni aggiuntive indicate in @ref_s07_reftable2, ove pertinenti, secondo valutazione del rischio d'incendio.
++ Devono inoltre essere soddisfatte le prescrizioni aggiuntive indicate in @tab_s07_soluzioni_conformi_livello_prestazione_iv, ove pertinenti, secondo valutazione del rischio d'incendio.
 
-==== Soluzioni conformi per il livello di prestazione III <ch_rivelazione_ed_allarme_soluzioni_conformi_per_il_livello_di_prestazione_iii>
+==== Soluzioni conformi per il livello di prestazione III
 
 + Devono essere rispettate le prescrizioni del livello di prestazione~II.
 + Deve essere implementata la funzione principale~A (_rivelazione automatica dell'incendio_) estesa a porzioni dell'attività.
 + Qualora sia richiesta la protezione dei beni (es.~beni tutelati, _business continuity_,~...), devono essere sorvegliate anche quelle aree ove l'incendio possa compromettere la produzione dei beni o servizi dell'attività.
-+ In esito alle risultanze della valutazione del rischio, facendo riferimento alle funzioni secondarie di cui a @ref_s07_reftable5, può essere previsto:
++ In esito alle risultanze della valutazione del rischio, facendo riferimento alle funzioni secondarie di cui a @tab_s07_impianti_rivelazione_allarme_incendio_2, può essere previsto:
   + l'avvio automatico di sistemi di protezione attiva, compresi i sistemi di ripristino delle compartimentazione (es.~chiusura delle serrande tagliafuoco, sgancio delle porte tagliafuoco,~...);
   + il controllo o arresto degli impianti tecnologici, di servizio o di processo non destinati a funzionare in caso di incendio.
-+ Devono inoltre essere soddisfatte le prescrizioni aggiuntive indicate in @ref_s07_reftable2, ove pertinenti, secondo valutazione del rischio d'incendio.
++ Devono inoltre essere soddisfatte le prescrizioni aggiuntive indicate in @tab_s07_soluzioni_conformi_livello_prestazione_iv, ove pertinenti, secondo valutazione del rischio d'incendio.
 
-==== Soluzioni conformi per il livello di prestazione IV <ch_rivelazione_ed_allarme_soluzioni_conformi_per_il_livello_di_prestazione_iv>
+==== Soluzioni conformi per il livello di prestazione IV
 
 + Devono essere rispettate le prescrizioni del livello di prestazione~III.
 + La funzione principale~A (_rivelazione automatica dell'incendio_) deve essere estesa a tutta l'attività.
@@ -87,7 +87,7 @@
   + il controllo e l'avvio automatico di sistemi di protezione attiva, compresi i sistemi di chiusura dei varchi nella compartimentazione (es.~chiusura delle serrande tagliafuoco, sgancio delle porte tagliafuoco,~...);
   + il controllo e l'arresto degli impianti tecnologici, di servizio o di processo non destinati a funzionare in caso di incendio.
 + In esito alle risultanze della valutazione del rischio, in attività con affollamenti elevati o geometrie complesse può essere prevista l'installazione di un sistema EVAC secondo le indicazioni di @ch_rivelazione_ed_allarme_sistema_di_diffusione_dei_messaggi_di_emergenza_ad_altoparlante.
-+ Devono inoltre essere soddisfatte le prescrizioni aggiuntive indicate in @ref_s07_reftable2, ove pertinenti, secondo valutazione del rischio d'incendio.
++ Devono inoltre essere soddisfatte le prescrizioni aggiuntive indicate in @tab_s07_soluzioni_conformi_livello_prestazione_iv, ove pertinenti, secondo valutazione del rischio d'incendio.
 
 
 #figure(
@@ -125,16 +125,16 @@
     )[[1] Funzioni di avvio protezione attiva ed arresto o controllo di altri impianti o sistemi. \\ [2] Non sono previste funzioni, la rivelazione e l'allarme sono demandate agli occupanti. \\ [3] L'allarme è trasmesso tramite segnali convenzionali codificati nelle procedure di emergenza (es.~a voce, suono di campana, accensione di segnali luminosi,~...) comunque percepibili da parte degli occupanti. \\ [4] Demandate a procedure operative nella pianificazione d'emergenza. \\ [5] Funzioni E ed F previste solo quando è necessario trasmettere e ricevere l'allarme incendio. \\ [6] Funzioni G, H ed N non previste ove l'avvio dei sistemi di protezione attiva e controllo o arresto altri impianti sia demandato a procedure operative nella pianificazione d'emergenza. \\ [7] Funzione M prevista solo se richiesta l'installazione di un EVAC. \\ [8] Funzione O prevista solo in attività dove si prevedono applicazioni domotiche (_building automation_). \\ [9] Con dispositivi di diffusione visuale e sonora o altri dispositivi adeguati alle capacità percettive degli occupanti ed alle condizioni ambientali (es.~segnalazione di allarme ottica, a vibrazione,~...). \\ [10] Per elevati affollamenti, geometrie complesse, può essere previsto un sistema EVAC secondo norma UNI ISO~7240-19. \\ [11] Automatiche su comando della centrale o mediante centrali autonome di azionamento (asservite alla centrale master), richiede le funzioni secondarie E, F, G, H ed N della EN 54-1. \\ [12] Spazi comuni, percorsi d'esodo (anche facenti parte di sistema d'esodo comune) e spazi limitrofi, compartimenti con profili di rischio #Rvita in Cii1, Cii2, Cii3, Ciii1, Ciii2, Ciii3, D1 e D2, aree dei beni da proteggere, aree a rischio specifico.],
   ),
   caption: [Soluzioni conformi per rivelazione ed allarme incendio],
-) <ref_s07_reftable2>
+) <tab_s07_soluzioni_conformi_livello_prestazione_iv>
 
-==== Soluzioni alternative <ch_rivelazione_ed_allarme_soluzioni_alternative>
+==== Soluzioni alternative
 
 + Sono ammesse _soluzioni alternative_ per tutti i livelli di prestazione.
 + Al fine di dimostrare il raggiungimento del _livello di prestazione_, il progettista deve impiegare uno dei metodi di @ch_progettazione_metodi.
-+ In @ref_s07_reftable3 sono riportate alcune modalità _generalmente accettate_ per la progettazione di soluzioni alternative. Il progettista può comunque impiegare modalità diverse da quelle elencate.
++ In @tab_s07_soluzioni_alternative sono riportate alcune modalità _generalmente accettate_ per la progettazione di soluzioni alternative. Il progettista può comunque impiegare modalità diverse da quelle elencate.
 
 
-#ta-soluzioni-alternative(
+#tab-soluzioni-alternative(
   [IRAI funzione A (@ch_rivelazione_ed_allarme_impianti_di_rivelazione_ed_allarme_incendio)],
   [Si descriva come l'ambito considerato possa essere sorvegliato, impiegando altri sistemi automatici (es.~videosorveglianza,~...) o dagli occupanti stessi, specificamente formati, presenti con continuità nell'ambito medesimo.],
 
@@ -147,11 +147,11 @@
   [IRAI funzioni M (@ch_rivelazione_ed_allarme_impianti_di_rivelazione_ed_allarme_incendio), \\ EVAC (@ch_rivelazione_ed_allarme_sistema_di_diffusione_dei_messaggi_di_emergenza_ad_altoparlante)],
   [Si descriva come nell'ambito considerato possano essere efficacemente impiegati sistemi esistenti o procedure gestionali per la diffusione dell'allarme vocale in modo affidabile e continuativo.],
   caption: [Modalità progettuali per soluzioni alternative],
-) <ref_s07_reftable3>
+) <tab_s07_soluzioni_alternative>
 
 === Impianti di rivelazione ed allarme incendio <ch_rivelazione_ed_allarme_impianti_di_rivelazione_ed_allarme_incendio>
 
-+ Gli _impianti di rivelazione ed allarme incendio_ (IRAI) progettati ed installati secondo la norma UNI~9795 sono considerati soluzione conforme. Le soluzioni conformi sono descritte in relazione alle funzioni principali e secondarie descritte nella norma UNI~EN~54-1 e riportate in @ref_s07_reftable4 e~@ref_s07_reftable5.
++ Gli _impianti di rivelazione ed allarme incendio_ (IRAI) progettati ed installati secondo la norma UNI~9795 sono considerati soluzione conforme. Le soluzioni conformi sono descritte in relazione alle funzioni principali e secondarie descritte nella norma UNI~EN~54-1 e riportate in @tab_s07_impianti_rivelazione_allarme_incendio_1 e~@tab_s07_impianti_rivelazione_allarme_incendio_2.
 + Per la corretta progettazione, installazione ed esercizio di un IRAI deve essere prevista, in conformità alla vigente regolamentazione e alle norme adottate dall'ente di normazione nazionale, la _verifica della compatibilità_ e della _corretta interconnessione dei componenti_, compresa la specifica sequenza operativa delle funzioni da svolgere. I componenti degli IRAI verificati secondo la norma UNI~EN~54-13 sono considerati soluzione conforme.
 + Per consentire a tutti gli occupanti, anche a quelli che impiegano ausili di movimento, di inviare l'allarme d'incendio, i pulsanti manuali della funzione~D dovrebbero essere collocati ad una quota pari a circa #qty("110", "cm") dal piano di calpestio.
 
@@ -175,7 +175,7 @@
     [C, Funzione di allarme incendio],
   ),
   caption: [Funzioni principali degli IRAI secondo EN~54-1 e UNI~9795],
-) <ref_s07_reftable4>
+) <tab_s07_impianti_rivelazione_allarme_incendio_1>
 
 
 #figure(
@@ -193,12 +193,12 @@
     [O, Funzione di gestione ausiliaria (_building management_)],
   ),
   caption: [Funzioni secondarie degli IRAI secondo EN~54-1 e UNI~9795],
-) <ref_s07_reftable5>
+) <tab_s07_impianti_rivelazione_allarme_incendio_2>
 
 === Sistema di diffusione dei messaggi di emergenza ad altoparlante <ch_rivelazione_ed_allarme_sistema_di_diffusione_dei_messaggi_di_emergenza_ad_altoparlante>
 
 + Si considera soluzione conforme un _sistema di diffusione dei messaggi di emergenza ad altoparlante_ (EVAC) progettato ed installato secondo la norma UNI ISO~7240-19 o UNI CEN/TS~54-32.
-+ La selezione della categoria del sistema EVAC da installare nell'attività deve essere effettuata tenendo conto del livello di prestazione della GSA (@ch_gestione_sicurezza) come indicato in @ref_s07_reftable6.
++ La selezione della categoria del sistema EVAC da installare nell'attività deve essere effettuata tenendo conto del livello di prestazione della GSA (@ch_gestione_sicurezza) come indicato in @tab_sistema_diffusione_messaggi_emergenza_altoparlante.
 
 
 #figure(
@@ -211,13 +211,13 @@
     [III], [4],
   ),
   caption: [Relazione fra categoria dell'EVAC e livello di prestazione della GSA],
-) <ref_s07_reftable6>
+) <tab_sistema_diffusione_messaggi_emergenza_altoparlante>
 
 === Segnaletica <ch_rivelazione_ed_allarme_segnaletica>
 
 + I presidi antincendio devono essere indicati da segnaletica di sicurezza UNI EN ISO~7010.
 
-=== Riferimenti <ch_rivelazione_ed_allarme_riferimenti>
+=== Riferimenti
 
 + Si indicano i seguenti riferimenti:
   + ISO 7240-1 "_Fire detection and alarm systems - Part 1: General and definitions_";
