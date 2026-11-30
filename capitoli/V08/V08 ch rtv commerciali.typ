@@ -136,11 +136,16 @@
     [#qty("-1", "m") ≤ h ≤ #qty("12", "m")], [Nessuna], [Nessun requisito aggiuntivo],
     [h \> #qty("12", "m")],
     [Nessuna],
-    [● Rivelazione ed allarme (@ch_irai) di livello di prestazione~IV; \\ ● Tutte le vie d'esodo verticali di tipo protetto~[1].],
+    [
+      - Rivelazione ed allarme (@ch_irai) di livello di prestazione~IV;
+      - Tutte le vie d'esodo verticali di tipo protetto~[1].],
     [#qty("-5", "m") ≤ h \< #qty("-1", "m") [3]], [AA con \ #qf~≤~#qty("600", "MJ/m^2")], [Nessun requisito aggiuntivo],
     [#qty("-5", "m") ≤ h \< #qty("-1", "m") [3]],
     [Nessuna],
-    [● Controllo dell'incendio (@ch_controllo_incendio) di livello di prestazione~IV [2]; \\ ● Rivelazione ed allarme (@ch_irai) di livello di prestazione~IV; \\ ● Controllo di fumi e calore (@ch_sefc) di livello di prestazione~III.],
+    [
+      - Controllo dell'incendio (@ch_controllo_incendio) di livello di prestazione~IV [2];
+      - Rivelazione ed allarme (@ch_irai) di livello di prestazione~IV;
+      - Controllo di fumi e calore (@ch_sefc) di livello di prestazione~III.],
     table.cell(
       colspan: 3,
     )[[1] Per attività con quota dei piani h~\>~#qty("24", "m"), vie di esodo verticali di tipo a prova di fumo. \\ [2] Per attività con carico d'incendio specifico #qf ≤~#qty("600", "MJ/m^2") è ammesso il livello di prestazione~III per il controllo dell'incendio (@ch_controllo_incendio). \\ [3] Nel caso di un solo piano interrato è ammessa quota dei piani~h sino a #qty("-7,5", "m").],

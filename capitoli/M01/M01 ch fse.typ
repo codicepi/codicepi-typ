@@ -1,6 +1,6 @@
 #import "../../codicepi-template.typ": nota, tf, th
 
-== Metodologia per l'ingegneria \\ della sicurezza antincendio <ch_fse>
+== Metodologia per l'ingegneria della sicurezza antincendio <ch_fse>
 
 === Premessa
 

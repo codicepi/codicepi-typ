@@ -233,11 +233,11 @@
       [Soluzioni progettuali che prevedono l'impiego di prodotti o tecnologie di tipo innovativo],
       [
         L'impiego di prodotti o tecnologie di tipo _innovativo_, frutto della evoluzione tecnologica, è consentito in tutti i casi in cui l'idoneità all'impiego possa essere attestata dal _professionista antincendio_, in sede di verifica ed analisi sulla base di una valutazione del rischio connessa all'impiego dei medesimi prodotti o tecnologie, supportata da pertinenti certificazioni di prova riferite a:
+
         - norme o specifiche di prova nazionali;
         - norme o specifiche di prova internazionali;
         - specifiche di prova adottate da laboratori a tale fine autorizzati.
       ],
-      // FIXME punti elenco in tabella
 
       [Ingegneria della sicurezza antincendio],
       [Il _professionista antincendio_ applica i metodi dell'ingegneria della sicurezza antincendio, secondo procedure, ipotesi e limiti indicati in particolare nei Capitoli #ref-num(<ch_fse>), #ref-num(<ch_fse_scenari>) e #ref-num(<ch_fse_vita>) oppure in base a principi tecnico-scientifici riconosciuti a livello nazionale o internazionale.],

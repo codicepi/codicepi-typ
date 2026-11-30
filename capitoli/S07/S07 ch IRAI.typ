@@ -38,10 +38,31 @@
 
 #tab-criteri-attribuzione(
   [I],
-  [Ambiti dove siano verificate _tutte_ le seguenti condizioni: \\ ● profili di rischio: \\ #h(1em)○ #Rvita compresi in A1, A2; \\ #h(1em)○ #Rbeni pari a 1; \\ #h(1em)○ #Rambiente non significativo; \\ ● attività non aperta al pubblico; \\ ● densità di affollamento ≤~0,2~persone/m#super[2]; \\ ● non prevalentemente destinata ad occupanti con disabilità; \\ ● tutti i piani dell'attività situati a quota compresa tra #qty("-5", "m") e #qty("12", "m"); \\ ● carico di incendio specifico #qf ≤~#qty("600", "MJ/m^2"); \\ ● superficie lorda di ciascun compartimento ≤~#qty("4000", "m^2"); \\ ● non si detengono o trattano sostanze o miscele pericolose in quantità significative; \\ ● non si effettuano lavorazioni pericolose ai fini dell'incendio.],
+  [Ambiti dove siano verificate _tutte_ le seguenti condizioni:
+      - profili di rischio:
+        - #Rvita compresi in A1, A2;
+        - #Rbeni pari a 1;
+        - #Rambiente non significativo;
+      - attività non aperta al pubblico;
+      - densità di affollamento ≤~0,2~persone/m#super[2];
+      - non prevalentemente destinata ad occupanti con disabilità;
+      - tutti i piani dell'attività situati a quota compresa tra #qty("-5", "m") e #qty("12", "m");
+      - carico di incendio specifico #qf ≤~#qty("600", "MJ/m^2");
+      - superficie lorda di ciascun compartimento ≤~#qty("4000", "m^2");
+      - non si detengono o trattano sostanze o miscele pericolose in quantità significative;
+      - non si effettuano lavorazioni pericolose ai fini dell'incendio.],
 
   [II],
-  [Ambiti dove siano verificate _tutte_ le seguenti condizioni: \\ ● profili di rischio: \\ #h(1em)○ #Rvita compresi in A1, A2, B1, B2; \\ #h(1em)○ #Rbeni pari a 1; \\ #h(1em)○ #Rambiente non significativo; \\ ● densità di affollamento ≤~0,7~persone/m#super[2]; \\ ● tutti i piani dell'attività situati a quota compresa tra #qty("-10", "m") e #qty("54", "m"); \\ ● carico di incendio specifico #qf ≤~#qty("600", "MJ/m^2"); \\ ● non si detengono o trattano sostanze o miscele pericolose in quantità significative; \\ ● non si effettuano lavorazioni pericolose ai fini dell'incendio.],
+  [Ambiti dove siano verificate _tutte_ le seguenti condizioni:
+      - profili di rischio:
+        - #Rvita compresi in A1, A2, B1, B2;
+        - #Rbeni pari a 1;
+        - #Rambiente non significativo;
+      - densità di affollamento ≤~0,7~persone/m#super[2];
+      - tutti i piani dell'attività situati a quota compresa tra #qty("-10", "m") e #qty("54", "m");
+      - carico di incendio specifico #qf ≤~#qty("600", "MJ/m^2");
+      - non si detengono o trattano sostanze o miscele pericolose in quantità significative;
+      - non si effettuano lavorazioni pericolose ai fini dell'incendio.],
 
   [III],
   [Ambiti non ricompresi negli altri criteri di attribuzione.],

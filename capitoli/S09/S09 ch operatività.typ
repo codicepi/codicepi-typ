@@ -36,12 +36,29 @@
   [I],
   [Non ammesso nelle attività soggette],
   [II],
-  [Opere da costruzione dove siano verificate _tutte_ le seguenti condizioni: \\ ● profili di rischio: \\ #h(1em)○ #Rvita compresi in A1, A2, B1, B2; \\ #h(1em)○ #Rbeni pari a 1; \\ #h(1em)○ #Rambiente non significativo; \\ ● densità di affollamento ≤~0,2~persone/m#super[2]; \\ ● tutti i piani dell'attività situati a quota compresa tra #qty("-5", "m") e #qty("12", "m"); \\ ● carico di incendio specifico #qf ≤~#qty("600", "MJ/m^2"); \\ ● per compartimenti con #qf~>~#qty("200", "MJ/m^2"): superficie lorda ≤~#qty("4000", "m^2"); \\ ● per compartimenti con #qf~≤~#qty("200", "MJ/m^2"): superficie lorda qualsiasi; \\ ● non si detengono o trattano sostanze o miscele pericolose in quantità significative; \\ ● non si effettuano lavorazioni pericolose ai fini dell'incendio.],
+  [Opere da costruzione dove siano verificate _tutte_ le seguenti condizioni:
+      - profili di rischio:
+        - #Rvita compresi in A1, A2, B1, B2;
+        - #Rbeni pari a 1;
+        - #Rambiente non significativo;
+      - densità di affollamento ≤~0,2~persone/m#super[2];
+      - tutti i piani dell'attività situati a quota compresa tra #qty("-5", "m") e #qty("12", "m");
+      - carico di incendio specifico #qf ≤~#qty("600", "MJ/m^2");
+      - per compartimenti con #qf~>~#qty("200", "MJ/m^2"): superficie lorda ≤~#qty("4000", "m^2");
+      - per compartimenti con #qf~≤~#qty("200", "MJ/m^2"): superficie lorda qualsiasi;
+      - non si detengono o trattano sostanze o miscele pericolose in quantità significative;
+      - non si effettuano lavorazioni pericolose ai fini dell'incendio.],
 
   [III],
   [Opere da costruzione non ricomprese negli altri criteri di attribuzione.],
   [IV],
-  [Opere da costruzione dove sia verificata _almeno una_ delle seguenti condizioni: \\ ● profilo di rischio #Rbeni compreso in 3, 4; \\ ● se aperta al pubblico: affollamento complessivo >~300~occupanti; \\ ● se non aperta al pubblico: affollamento complessivo >~1000~occupanti; \\ ● numero totale di posti letto >~100 e profili di rischio #Rvita compresi in D1, D2, Ciii1, Ciii2, Ciii3; \\ ● si detengono o trattano sostanze o miscele pericolose in quantità significative ed affollamento complessivo >~25~occupanti; \\ ● si effettuano lavorazioni pericolose ai fini dell'incendio ed affollamento complessivo~>~25~occupanti.],
+  [Opere da costruzione dove sia verificata _almeno una_ delle seguenti condizioni:
+      - profilo di rischio #Rbeni compreso in 3, 4;
+      - se aperta al pubblico: affollamento complessivo >~300~occupanti;
+      - se non aperta al pubblico: affollamento complessivo >~1000~occupanti;
+      - numero totale di posti letto >~100 e profili di rischio #Rvita compresi in D1, D2, Ciii1, Ciii2, Ciii3;
+      - si detengono o trattano sostanze o miscele pericolose in quantità significative ed affollamento complessivo >~25~occupanti;
+      - si effettuano lavorazioni pericolose ai fini dell'incendio ed affollamento complessivo~>~25~occupanti.],
   caption: [Criteri di attribuzione dei livelli di prestazione],
 ) <tab_s09_criteri_attribuzione_livelli_prestazione>
 

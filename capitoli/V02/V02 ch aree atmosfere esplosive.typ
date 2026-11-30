@@ -172,7 +172,16 @@ Ove non fosse possibile prevenire la formazione di atmosfere esplosive o elimina
     columns: 1fr,
     align: (left + horizon),
     table.header(th[Misure di prevenzione]),
-    [Riduzione del numero di sorgenti di emissione presenti sui sistemi di contenimento, della probabilità di rilascio in ambiente o della durata del rilascio di sostanze infiammabili. \\ Realizzazione di sistemi di dispersione, diluizione o bonifica dei rilasci di sostanze infiammabili in ambiente in modo da conseguire uno dei seguenti obiettivi: \\ ● mantenere la concentrazione delle miscele potenzialmente esplosive al di fuori dei limiti di esplosività; \\ ● ridurre l'estensione dell'atmosfera pericolosa a volumi trascurabili, secondo le norme applicabili, ai fini delle conseguenze in caso di accensione; \\ ● confinare l'atmosfera pericolosa in aree dove non sono presenti sorgenti di accensione efficaci. \\ Installazione di impianti di rivelazione sostanze infiammabili per: \\ ● attivazione delle misure di messa in sicurezza delle sorgenti di emissione e delle sorgenti d'accensione; \\ ● evacuazione delle persone preventivamente all'accensione dell'atmosfera esplosiva. \\ Installazione all'interno delle zone con pericolo di esplosione di impianti, attrezzature e relativi sistemi di connessione non in grado di provocarne l'accensione. \\ Installazione di impianti di rivelazione delle sorgenti d'accensione (es.~scintille, superfici calde,~...). \\ Installazione di sistemi di inertizzazione delle apparecchiature in modo da ridurre la concentrazione di ossigeno al di sotto della concentrazione limite (LOC). \\ Installazione di prodotti conformi alla legislazione comunitaria sui luoghi con pericolo di esplosione.],
+    [Riduzione del numero di sorgenti di emissione presenti sui sistemi di contenimento, della probabilità di rilascio in ambiente o della durata del rilascio di sostanze infiammabili. \\ Realizzazione di sistemi di dispersione, diluizione o bonifica dei rilasci di sostanze infiammabili in ambiente in modo da conseguire uno dei seguenti obiettivi:
+      - mantenere la concentrazione delle miscele potenzialmente esplosive al di fuori dei limiti di esplosività;
+      - ridurre l'estensione dell'atmosfera pericolosa a volumi trascurabili, secondo le norme applicabili, ai fini delle conseguenze in caso di accensione;
+      - confinare l'atmosfera pericolosa in aree dove non sono presenti sorgenti di accensione efficaci.
+
+      Installazione di impianti di rivelazione sostanze infiammabili per:
+      - attivazione delle misure di messa in sicurezza delle sorgenti di emissione e delle sorgenti d'accensione;
+      - evacuazione delle persone preventivamente all'accensione dell'atmosfera esplosiva.
+
+      Installazione all'interno delle zone con pericolo di esplosione di impianti, attrezzature e relativi sistemi di connessione non in grado di provocarne l'accensione. \\ Installazione di impianti di rivelazione delle sorgenti d'accensione (es.~scintille, superfici calde,~...). \\ Installazione di sistemi di inertizzazione delle apparecchiature in modo da ridurre la concentrazione di ossigeno al di sotto della concentrazione limite (LOC). \\ Installazione di prodotti conformi alla legislazione comunitaria sui luoghi con pericolo di esplosione.],
   ),
   caption: [Misure di prevenzione],
 ) <tab_v02_misure_prevenzione_protezione_gestionali_1>
@@ -183,7 +192,18 @@ Ove non fosse possibile prevenire la formazione di atmosfere esplosive o elimina
     columns: 1fr,
     align: (left + horizon),
     table.header(th[Misure di protezione]),
-    [Installazione di sistemi di mitigazione degli effetti di un'esplosione per ridurre al minimo i rischi rappresentati per gli occupanti dalle conseguenze fisiche di un'esplosione, scelti tra i seguenti: \\ ● sistemi di protezione mediante sfogo dell'esplosione di gas; \\ ● sistemi di protezione mediante sfogo dell'esplosione di polveri; \\ ● sistemi di isolamento dell'esplosione; \\ ● sistemi di soppressione dell'esplosione; \\ ● apparecchi resistenti alle esplosioni. \\ Adozione di un layout dell'opera da costruzione e degli impianti con l'obiettivo di ridurre il numero di occupanti esposti agli effetti di un'esplosione (es.~sovrappressione, calore, proiezione di frammenti,~...), installando le lavorazioni pericolose: \\ ● all'esterno dei fabbricati occupati dalle persone, opportunamente schermate o distanziate; \\ ● all'interno di fabbricati dove è prevista solo la presenza occasionale e di breve durata di occupanti; \\ ● in locali dotati di misure (es.~impianto di rivelazione di sostanze infiammabili,~...) tali da consentire agli occupanti di raggiungere un luogo sicuro ai fini dell'esplosione prima dell'accensione; \\ ● all'interno di opere da costruzione resistenti alle esplosioni, in posizione opportunamente schermata rispetto alle postazioni fisse di lavoro.],
+    [Installazione di sistemi di mitigazione degli effetti di un'esplosione per ridurre al minimo i rischi rappresentati per gli occupanti dalle conseguenze fisiche di un'esplosione, scelti tra i seguenti:
+      - sistemi di protezione mediante sfogo dell'esplosione di gas;
+      - sistemi di protezione mediante sfogo dell'esplosione di polveri;
+      - sistemi di isolamento dell'esplosione;
+      - sistemi di soppressione dell'esplosione;
+      - apparecchi resistenti alle esplosioni.
+
+      Adozione di un layout dell'opera da costruzione e degli impianti con l'obiettivo di ridurre il numero di occupanti esposti agli effetti di un'esplosione (es.~sovrappressione, calore, proiezione di frammenti,~...), installando le lavorazioni pericolose:
+      - all'esterno dei fabbricati occupati dalle persone, opportunamente schermate o distanziate;
+      - all'interno di fabbricati dove è prevista solo la presenza occasionale e di breve durata di occupanti;
+      - in locali dotati di misure (es.~impianto di rivelazione di sostanze infiammabili,~...) tali da consentire agli occupanti di raggiungere un luogo sicuro ai fini dell'esplosione prima dell'accensione;
+      - all'interno di opere da costruzione resistenti alle esplosioni, in posizione opportunamente schermata rispetto alle postazioni fisse di lavoro.],
   ),
   caption: [Misure di protezione],
 ) <tab_v02_misure_prevenzione_protezione_gestionali_2>
@@ -280,17 +300,28 @@ Tali prodotti devono essere rispondenti alla direttiva ATEX di prodotto, che pre
     [1],
     [Effetti trascurabili sulle strutture],
     [CC1],
-    [● Opere da costruzione con presenza solo occasionale di occupanti, edifici agricoli.],
+    [
+      - Opere da costruzione con presenza solo occasionale di occupanti, edifici agricoli.],
     table.cell(rowspan: 2)[2],
     table.cell(rowspan: 2)[Effetti localizzati su parte delle strutture],
     [CC2 \\ rischio \\ inferiore],
-    [● Opere da costruzione il cui uso preveda normali affollamenti, senza contenuti pericolosi per l'ambiente e senza funzioni pubbliche e sociali essenziali. \\ ● Industrie con attività non pericolose per l'ambiente. \\ ● Ponti, opere infrastrutturali, reti viarie non ricadenti nelle classi di conseguenza superiori.],
+    [
+      - Opere da costruzione il cui uso preveda normali affollamenti, senza contenuti pericolosi per l'ambiente e senza funzioni pubbliche e sociali essenziali.
+      - Industrie con attività non pericolose per l'ambiente.
+      - Ponti, opere infrastrutturali, reti viarie non ricadenti nelle classi di conseguenza superiori.],
     [CC2 \\ rischio \\ superiore],
-    [● Opere da costruzione il cui uso preveda affollamenti significativi. \\ ● Industrie con attività pericolose per l'ambiente. \\ ● Reti viarie extraurbane non ricadenti in classe di conseguenza~3. \\ ● Ponti e reti ferroviarie la cui interruzione provochi situazioni di emergenza.],
+    [
+      - Opere da costruzione il cui uso preveda affollamenti significativi.
+      - Industrie con attività pericolose per l'ambiente.
+      - Reti viarie extraurbane non ricadenti in classe di conseguenza~3.
+      - Ponti e reti ferroviarie la cui interruzione provochi situazioni di emergenza.],
     [3],
     [Effetti generalizzati sulle strutture],
     [CC3],
-    [● Opere da costruzione con funzioni pubbliche o strategiche impostanti, anche con riferimento alla gestione della protezione civile in caso di calamità. \\ ● Industrie con attività particolarmente pericolose per l'ambiente. \\ ● Ponti e reti ferroviarie di importanza critica per il mantenimento delle vie di comunicazione.],
+    [
+      - Opere da costruzione con funzioni pubbliche o strategiche impostanti, anche con riferimento alla gestione della protezione civile in caso di calamità.
+      - Industrie con attività particolarmente pericolose per l'ambiente.
+      - Ponti e reti ferroviarie di importanza critica per il mantenimento delle vie di comunicazione.],
   ),
   caption: [Classificazione delle azioni dovute alle esplosioni (NTC) e delle relative classi di conseguenze (NAD EN~1991-1-7)],
 ) <tab_opere_costruzione_progettate_resistere_esplosioni>

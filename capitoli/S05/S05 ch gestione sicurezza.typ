@@ -33,12 +33,27 @@
 
 #tab-criteri-attribuzione(
   [I],
-  [Attività ove siano verificate _tutte_ le seguenti condizioni: \\ ● profili di rischio: \\ #h(1em)○ #Rvita compresi in A1, A2; \\ #h(1em)○ #Rbeni pari a 1; \\ #h(1em)○ #Rambiente non significativo; \\ ● non prevalentemente destinata ad occupanti con disabilità; \\ ● tutti i piani dell'attività situati a quota compresa tra #qty("-10", "m") e #qty("54", "m"); \\ ● carico di incendio specifico #qf ≤~#qty("1200", "MJ/m^2"); \\ ● non si detengono o trattano sostanze o miscele pericolose in quantità significative; \\ ● non si effettuano lavorazioni pericolose ai fini dell'incendio.],
+  [Attività ove siano verificate _tutte_ le seguenti condizioni:
+      - profili di rischio:
+        - #Rvita compresi in A1, A2;
+        - #Rbeni pari a 1;
+        - #Rambiente non significativo;
+      - non prevalentemente destinata ad occupanti con disabilità;
+      - tutti i piani dell'attività situati a quota compresa tra #qty("-10", "m") e #qty("54", "m");
+      - carico di incendio specifico #qf ≤~#qty("1200", "MJ/m^2");
+      - non si detengono o trattano sostanze o miscele pericolose in quantità significative;
+      - non si effettuano lavorazioni pericolose ai fini dell'incendio.],
 
   [II],
   [Attività non ricomprese negli altri criteri di attribuzione],
   [III],
-  [Attività ove sia verificato _almeno una_ delle seguenti condizioni: \\ ● profilo di rischio #Rbeni compreso in 3, 4; \\ ● se aperta al pubblico: affollamento complessivo >~300~occupanti; \\ ● se non aperta al pubblico: affollamento complessivo >~1000~occupanti; \\ ● numero complessivo di posti letto >~100 e profili di rischio #Rvita compresi in D1, D2, Ciii1, Ciii2, Ciii3; \\ ● si detengono o trattano sostanze o miscele pericolose in quantità significative ed affollamento complessivo >~25~occupanti; \\ ● si effettuano lavorazioni pericolose ai fini dell'incendio ed affollamento complessivo >~25~occupanti.],
+  [Attività ove sia verificato _almeno una_ delle seguenti condizioni:
+      - profilo di rischio #Rbeni compreso in 3, 4;
+      - se aperta al pubblico: affollamento complessivo >~300~occupanti;
+      - se non aperta al pubblico: affollamento complessivo >~1000~occupanti;
+      - numero complessivo di posti letto >~100 e profili di rischio #Rvita compresi in D1, D2, Ciii1, Ciii2, Ciii3;
+      - si detengono o trattano sostanze o miscele pericolose in quantità significative ed affollamento complessivo >~25~occupanti;
+      - si effettuano lavorazioni pericolose ai fini dell'incendio ed affollamento complessivo >~25~occupanti.],
   caption: [Criteri di attribuzione dei livelli di prestazione],
 ) <tab_s05_criteri_attribuzione_livelli_prestazione>
 
@@ -55,7 +70,12 @@
     align: (left + horizon, left + horizon),
     table.header(th[Struttura organizzativa minima], th[Compiti e funzioni]),
     [Responsabile \\ dell'attività],
-    [● organizza la GSA in esercizio; \\ ● organizza la GSA in emergenza; \\ ● [1] predispone, attua e verifica periodicamente il piano d'emergenza; \\ ● [1] provvede alla formazione ed informazione del personale su procedure ed attrezzature; \\ ● [1] nomina le figure della struttura organizzativa.],
+    [
+      - organizza la GSA in esercizio;
+      - organizza la GSA in emergenza;
+      - [1] predispone, attua e verifica periodicamente il piano d'emergenza;
+      - [1] provvede alla formazione ed informazione del personale su procedure ed attrezzature;
+      - [1] nomina le figure della struttura organizzativa.],
     [[1] Addetti al servizio antincendio], [Attuano la GSA in esercizio ed in emergenza.],
     [GSA in esercizio],
     [Come prevista a @ch_gestione_della_sicurezza_antincendio_gestione_della_sicurezza_nellattivit_in_esercizio, limitatamente a @ch_gestione_della_sicurezza_antincendio_registro_dei_controlli, @ch_gestione_della_sicurezza_antincendio_controllo_e_manutenzione_di_impianti_ed_attrezzature_antincendio, @ch_gestione_della_sicurezza_antincendio_preparazione_allemergenza, @ch_gestione_della_sicurezza_antincendio_preparazione_allemergenza_in_attivit_caratterizzate_da_promiscuit_strutturale_impiantistica_dei_sistemi_di_vie_desodo e~@ch_gestione_della_sicurezza_antincendio_revisione_periodica.],
@@ -73,9 +93,17 @@
     align: (left + horizon, left + horizon),
     table.header(th[Struttura organizzativa minima], th[Compiti e funzioni]),
     [Responsabile \\ dell'attività],
-    [● organizza la GSA in esercizio; \\ ● organizza la GSA in emergenza; \\ ● [1] predispone, attua e verifica periodicamente il piano d'emergenza; \\ ● [1] provvede alla formazione ed informazione del personale su procedure ed attrezzature.],
+    [
+      - organizza la GSA in esercizio;
+      - organizza la GSA in emergenza;
+      - [1] predispone, attua e verifica periodicamente il piano d'emergenza;
+      - [1] provvede alla formazione ed informazione del personale su procedure ed attrezzature.],
     [[1] Coordinatore degli addetti del servizio antincendio],
-    [Addetto al servizio antincendio, individuato dal responsabile dell'attività, che: \\ ● sovraintende ai servizi relativi all'attuazione delle misure antincendio previste; \\ ● coordina operativamente gli interventi degli addetti al servizio antincendio e la messa in sicurezza degli impianti; \\ ● si interfaccia con i responsabili delle squadre dei soccorritori; \\ ● segnala al responsabile dell'attività eventuali necessità di modifica delle procedure di emergenza.],
+    [Addetto al servizio antincendio, individuato dal responsabile dell'attività, che:
+      - sovraintende ai servizi relativi all'attuazione delle misure antincendio previste;
+      - coordina operativamente gli interventi degli addetti al servizio antincendio e la messa in sicurezza degli impianti;
+      - si interfaccia con i responsabili delle squadre dei soccorritori;
+      - segnala al responsabile dell'attività eventuali necessità di modifica delle procedure di emergenza.],
     [[1] Addetti al servizio antincendio], [Attuano la GSA in esercizio ed in emergenza.],
     [GSA in esercizio],
     [Come prevista a @ch_gestione_della_sicurezza_antincendio_gestione_della_sicurezza_nellattivit_in_esercizio, escluse le prescrizioni di @ch_gestione_della_sicurezza_antincendio_unit_gestionale_gsa, con possibilità di prevedere il centro di gestione delle emergenze di cui a @ch_gestione_della_sicurezza_antincendio_centro_di_gestione_delle_emergenze.],
@@ -93,11 +121,22 @@
     align: (left + horizon, left + horizon),
     table.header(th[Struttura organizzativa minima], th[Compiti e funzioni]),
     [Responsabile \\ dell'attività],
-    [● organizza la GSA in esercizio; \\ ● organizza la GSA in emergenza; \\ ● [1] predispone, attua e verifica periodicamente il piano d'emergenza; \\ ● [1] provvede alla formazione ed informazione del personale su procedure ed attrezzature; \\ ● [1] nomina le figure della struttura organizzativa; \\ ● istituisce l'_unità gestionale GSA_ (@ch_gestione_della_sicurezza_antincendio_unit_gestionale_gsa).],
+    [
+      - organizza la GSA in esercizio;
+      - organizza la GSA in emergenza;
+      - [1] predispone, attua e verifica periodicamente il piano d'emergenza;
+      - [1] provvede alla formazione ed informazione del personale su procedure ed attrezzature;
+      - [1] nomina le figure della struttura organizzativa;
+      - istituisce l'_unità gestionale GSA_ (@ch_gestione_della_sicurezza_antincendio_unit_gestionale_gsa).],
     [[1] Coordinatore unità gestionale GSA],
     [Coordina le attività di cui a @ch_gestione_della_sicurezza_antincendio_unit_gestionale_gsa.],
     [[1] Coordinatore degli addetti del servizio antincendio],
-    [Addetto al servizio antincendio, individuato dal responsabile dell'attività, che: \\ ● sovraintende ai servizi relativi all'attuazione delle misure antincendio previste; \\ ● programma la turnazione degli addetti del servizio antincendio; \\ ● coordina operativamente gli interventi degli addetti al servizio antincendio e la messa in sicurezza degli impianti; \\ ● si interfaccia con i responsabili delle squadre dei soccorritori; \\ ● segnala al _coordinatore dell'unità gestionale GSA_ eventuali necessità di modifica delle procedure di emergenza.],
+    [Addetto al servizio antincendio, individuato dal responsabile dell'attività, che:
+      - sovraintende ai servizi relativi all'attuazione delle misure antincendio previste;
+      - programma la turnazione degli addetti del servizio antincendio;
+      - coordina operativamente gli interventi degli addetti al servizio antincendio e la messa in sicurezza degli impianti;
+      - si interfaccia con i responsabili delle squadre dei soccorritori;
+      - segnala al _coordinatore dell'unità gestionale GSA_ eventuali necessità di modifica delle procedure di emergenza.],
     [[1] Addetti al servizio antincendio], [Attuano la GSA in esercizio ed in emergenza.],
     [GSA in esercizio],
     [Come prevista a @ch_gestione_della_sicurezza_antincendio_gestione_della_sicurezza_nellattivit_in_esercizio],
@@ -281,10 +320,27 @@
     align: (left + horizon, left + horizon),
     table.header(th[Livello di prestazione], th[Preparazione all'emergenza]),
     [I],
-    [La preparazione all'emergenza può essere limitata all'informazione al personale ed agli occupanti sui comportamenti da tenere. Essa deve comprendere: \\ ● istruzioni per la chiamata del soccorso pubblico e le informazioni da fornire per consentire un efficace soccorso; \\ ● istruzioni di primo intervento antincendio, attraverso: \\ #h(1em)○ azioni del responsabile dell'attività in rapporto alle squadre di soccorso; \\ #h(1em)○ azioni degli eventuali addetti antincendio in riferimento alla lotta antincendio ed all'esodo, ivi compreso l'impiego di dispositivi di protezione ed attrezzature; \\ #h(1em)○ azioni per la messa in sicurezza di apparecchiature ed impianti; \\ ● istruzioni per l'esodo degli occupanti, anche per mezzo di idonea segnaletica; \\ ● istruzioni generali per prestare assistenza agli occupanti con specifiche necessità; \\ ● istruzioni specifiche per prestare assistenza agli occupanti con specifiche necessità, in caso di presenza non occasionale; \\ ● Istruzioni per il ripristino delle condizioni di sicurezza dopo l'emergenza.],
+    [La preparazione all'emergenza può essere limitata all'informazione al personale ed agli occupanti sui comportamenti da tenere. Essa deve comprendere:
+      - istruzioni per la chiamata del soccorso pubblico e le informazioni da fornire per consentire un efficace soccorso;
+      - istruzioni di primo intervento antincendio, attraverso:
+        - azioni del responsabile dell'attività in rapporto alle squadre di soccorso;
+        - azioni degli eventuali addetti antincendio in riferimento alla lotta antincendio ed all'esodo, ivi compreso l'impiego di dispositivi di protezione ed attrezzature;
+        - azioni per la messa in sicurezza di apparecchiature ed impianti;
+      - istruzioni per l'esodo degli occupanti, anche per mezzo di idonea segnaletica;
+      - istruzioni generali per prestare assistenza agli occupanti con specifiche necessità;
+      - istruzioni specifiche per prestare assistenza agli occupanti con specifiche necessità, in caso di presenza non occasionale;
+      - Istruzioni per il ripristino delle condizioni di sicurezza dopo l'emergenza.],
 
     [II, III],
-    [La preparazione all'emergenza deve prevedere le procedure per la gestione dell'emergenza. In particolare: \\ ● procedure di allarme: modalità di allarme, informazione agli occupanti, modalità di diffusione dell'ordine di evacuazione; \\ ● procedure di attivazione del centro di gestione delle emergenze, se previsto; \\ ● procedure di comunicazione interna e verso gli enti di soccorso pubblico: devono essere chiaramente definite le modalità e strumenti di comunicazione tra gli addetti del servizio antincendio e il centro di gestione dell'emergenza, ove previsto, individuate le modalità di chiamata del soccorso pubblico e le informazioni da fornire alle squadre di soccorso; \\ ● procedure di primo intervento antincendio, che devono prevedere le azioni della squadra antincendio per lo spegnimento di un principio di incendio, per l'assistenza degli occupanti nella evacuazione, per la messa in sicurezza delle apparecchiature o impianti; \\ ● procedure per l'esodo degli occupanti e le azioni di facilitazione dell'esodo; \\ ● procedure per assistere occupanti con ridotte o impedite capacità motorie, sensoriali e cognitive o con specifiche necessità; \\ ● procedure di messa in sicurezza di apparecchiature ed impianti: in funzione della tipologia di impianto e della natura dell'attività, occorre definire apposite sequenze e operazioni per la messa in sicurezza delle apparecchiature o impianti; \\ ● procedure di ripristino delle condizioni di sicurezza al termine dell'emergenza: in funzione della complessità della struttura devono essere definite le modalità con le quali garantire il rientro in condizioni di sicurezza degli occupanti ed il ripristino dei processi ordinari dell'attività.],
+    [La preparazione all'emergenza deve prevedere le procedure per la gestione dell'emergenza. In particolare:
+      - procedure di allarme: modalità di allarme, informazione agli occupanti, modalità di diffusione dell'ordine di evacuazione;
+      - procedure di attivazione del centro di gestione delle emergenze, se previsto;
+      - procedure di comunicazione interna e verso gli enti di soccorso pubblico: devono essere chiaramente definite le modalità e strumenti di comunicazione tra gli addetti del servizio antincendio e il centro di gestione dell'emergenza, ove previsto, individuate le modalità di chiamata del soccorso pubblico e le informazioni da fornire alle squadre di soccorso;
+      - procedure di primo intervento antincendio, che devono prevedere le azioni della squadra antincendio per lo spegnimento di un principio di incendio, per l'assistenza degli occupanti nella evacuazione, per la messa in sicurezza delle apparecchiature o impianti;
+      - procedure per l'esodo degli occupanti e le azioni di facilitazione dell'esodo;
+      - procedure per assistere occupanti con ridotte o impedite capacità motorie, sensoriali e cognitive o con specifiche necessità;
+      - procedure di messa in sicurezza di apparecchiature ed impianti: in funzione della tipologia di impianto e della natura dell'attività, occorre definire apposite sequenze e operazioni per la messa in sicurezza delle apparecchiature o impianti;
+      - procedure di ripristino delle condizioni di sicurezza al termine dell'emergenza: in funzione della complessità della struttura devono essere definite le modalità con le quali garantire il rientro in condizioni di sicurezza degli occupanti ed il ripristino dei processi ordinari dell'attività.],
   ),
   caption: [Preparazione all'emergenza],
 ) <tab_preparazione_all_emergenza>

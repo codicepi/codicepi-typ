@@ -168,15 +168,28 @@ $
 
       th[Δt#sub[pre (99th) \\ ]ultimi occupanti \\ in fuga],
     ),
-    [Esempio 1: albergo di media complessità \\ ● occupanti: _Ciii, sleeping and unfamiliar;_ \\ ● sistema di allarme: rivelazione automatica ed allarme generale mediato dall'intervento di verifica dei dipendenti; \\ ● complessità geometrica edificio: _edificio multipiano e layout semplice;_ \\ ● gestione della sicurezza: _ordinaria_.],
+    [Esempio 1: albergo di media complessità
+      - occupanti: _Ciii, sleeping and unfamiliar;_
+      - sistema di allarme: rivelazione automatica ed allarme generale mediato dall'intervento di verifica dei dipendenti;
+      - complessità geometrica edificio: _edificio multipiano e layout semplice;_
+      - gestione della sicurezza: _ordinaria_.],
     [20'],
     [40'],
 
-    [Esempio 2: grande attività produttiva \\ ● occupanti: _A, awake and familiar;_ \\ ● sistema di allarme: rivelazione automatica ed allarme generale mediato dall'intervento di verifica dei dipendenti; \\ ● complessità geometrica edificio: _edificio multipiano e layout complesso;_ \\ ● gestione della sicurezza: _ordinaria._],
+    [Esempio 2: grande attività produttiva
+      - occupanti: _A, awake and familiar;_
+      - sistema di allarme: rivelazione automatica ed allarme generale mediato dall'intervento di verifica dei dipendenti;
+      - complessità geometrica edificio: _edificio multipiano e layout complesso;_
+      - gestione della sicurezza: _ordinaria._],
     [1' 30"],
     [3' 30"],
 
-    [Esempio 3: residenza sanitaria assistenziale \\ ● occupanti: _D, sleeping and unfamiliar;_ \\ ● sistema di allarme: rivelazione automatica ed allarme generale mediato dall'intervento di verifica dei dipendenti; \\ ● complessità geometrica edificio: _edificio multipiano e layout semplice;_ \\ ● gestione della sicurezza: _ordinaria;_ \\ ● presenza di addetti in quantità sufficiente a gestire l'evacuazione dei diversamente abili.],
+    [Esempio 3: residenza sanitaria assistenziale
+      - occupanti: _D, sleeping and unfamiliar;_
+      - sistema di allarme: rivelazione automatica ed allarme generale mediato dall'intervento di verifica dei dipendenti;
+      - complessità geometrica edificio: _edificio multipiano e layout semplice;_
+      - gestione della sicurezza: _ordinaria;_
+      - presenza di addetti in quantità sufficiente a gestire l'evacuazione dei diversamente abili.],
     [5'],
     [10'],
   ),

@@ -27,7 +27,11 @@
   [Deve essere possibile smaltire fumi e calore dell'incendio dai compartimenti al fine di facilitare le operazioni delle squadre di soccorso.],
 
   [III],
-  [Deve essere mantenuto nel compartimento uno strato libero dai fumi che permetta: \\ ● la salvaguardia degli occupanti e delle squadre di soccorso, \\ ● la protezione dei beni, se richiesta. \\ Fumi e calore generati nel compartimento non devono propagarsi ai compartimenti limitrofi.],
+  [Deve essere mantenuto nel compartimento uno strato libero dai fumi che permetta:
+      - la salvaguardia degli occupanti e delle squadre di soccorso,
+      - la protezione dei beni, se richiesta.
+
+      Fumi e calore generati nel compartimento non devono propagarsi ai compartimenti limitrofi.],
   caption: [Livelli di prestazione],
 ) <tab_s08_livelli_prestazione>
 
@@ -38,7 +42,12 @@
 
 #tab-criteri-attribuzione(
   [I],
-  [Compartimenti dove siano verificate _tutte_ le seguenti condizioni: \\ ● carico di incendio specifico #qf ≤~#qty("600", "MJ/m^2"); \\ ● per compartimenti con #qf~>~#qty("200", "MJ/m^2"): superficie lorda ≤~#qty("25", "m^2"); \\ ● per compartimenti con #qf~≤~#qty("200", "MJ/m^2"): superficie lorda ≤~#qty("100", "m^2"); \\ ● non si detengono o trattano sostanze o miscele pericolose in quantità significative; \\ ● non si effettuano lavorazioni pericolose ai fini dell'incendio.],
+  [Compartimenti dove siano verificate _tutte_ le seguenti condizioni:
+      - carico di incendio specifico #qf ≤~#qty("600", "MJ/m^2");
+      - per compartimenti con #qf~>~#qty("200", "MJ/m^2"): superficie lorda ≤~#qty("25", "m^2");
+      - per compartimenti con #qf~≤~#qty("200", "MJ/m^2"): superficie lorda ≤~#qty("100", "m^2");
+      - non si detengono o trattano sostanze o miscele pericolose in quantità significative;
+      - non si effettuano lavorazioni pericolose ai fini dell'incendio.],
 
   [II],
   [Compartimento non ricompreso negli altri criteri di attribuzione.],

@@ -1,6 +1,6 @@
 #import "../../codicepi-template.typ": nota, qf, qty, qtyrange, tf, th
 
-== Scenari di incendio \\ per la progettazione prestazionale <ch_fse_scenari>
+== Scenari di incendio per la progettazione prestazionale <ch_fse_scenari>
 
 === Premessa
 
@@ -116,7 +116,7 @@
     [Dall'evento iniziatore fino al momento in cui tutti gli occupanti dell'attività raggiungono o permangono in un luogo sicuro. \\ Se il luogo sicuro è prossimo o interno all'opera da costruzione, devono essere valutate eventuali interazioni tra il mantenimento della capacità portante dell'opera da costruzione ed il luogo sicuro.],
 
     [Salvaguardia della vita dei soccorritori],
-    [Dall'evento iniziatore fino a #qty("5", "min") dopo il termine delle operazioni previste per i soccorritori o l'arrivo delle squadre dei Vigili del fuoco presso l'attività. \\ Il tempo di riferimento per l'arrivo dei Vigili del fuoco può essere assunto pari alla media dei tempi d'arrivo desunti dall'_Annuario statistico dei Vigili del fuoco_ (http://www.vigilfuoco.it), considerando i dati dell'ultimo anno disponibile, riferiti all'ambito provinciale.],
+    [Dall'evento iniziatore fino a #qty("5", "min") dopo il termine delle operazioni previste per i soccorritori o l'arrivo delle squadre dei Vigili del fuoco presso l'attività. \ Il tempo di riferimento per l'arrivo dei Vigili del fuoco può essere assunto pari alla media dei tempi d'arrivo desunti dall'_Annuario statistico dei Vigili del fuoco_ (http://www.vigilfuoco.it), considerando i dati dell'ultimo anno disponibile, riferiti all'ambito provinciale.],
 
     [Mantenimento della capacità portante in caso d'incendio],
     [Dall'evento iniziatore fino all'arresto dell'analisi strutturale, in fase di raffreddamento, al momento in cui gli effetti dell'incendio sono ritenuti non significativi in termini di variazione temporale delle caratteristiche della sollecitazione e degli spostamenti],

@@ -41,7 +41,17 @@
   [I],
   [Non ammesso nelle attività soggette],
   [II],
-  [Ambiti dove siano verificate _tutte_ le seguenti condizioni: \\ ● profili di rischio: \\ #h(1em)○ #Rvita compresi in A1, A2, B1, B2, Cii1, Cii2, Ciii1, Ciii2; \\ #h(1em)○ #Rbeni pari a 1, 2; \\ #h(1em)○ #Rambiente non significativo; \\ ● tutti i piani dell'attività situati a quota compresa tra #qty("-5", "m") e #qty("32", "m"); \\ ● carico di incendio specifico #qf ≤~#qty("600", "MJ/m^2"); \\ ● per compartimenti con #qf~>~#qty("200", "MJ/m^2"): superficie lorda ≤~#qty("4000", "m^2"); \\ ● per compartimenti con #qf~≤~#qty("200", "MJ/m^2"): superficie lorda qualsiasi; \\ ● non si detengono o trattano sostanze o miscele pericolose in quantità significative; \\ ● non si effettuano lavorazioni pericolose ai fini dell'incendio.],
+  [Ambiti dove siano verificate _tutte_ le seguenti condizioni:
+      - profili di rischio:
+        - #Rvita compresi in A1, A2, B1, B2, Cii1, Cii2, Ciii1, Ciii2;
+        - #Rbeni pari a 1, 2;
+        - #Rambiente non significativo;
+      - tutti i piani dell'attività situati a quota compresa tra #qty("-5", "m") e #qty("32", "m");
+      - carico di incendio specifico #qf ≤~#qty("600", "MJ/m^2");
+      - per compartimenti con #qf~>~#qty("200", "MJ/m^2"): superficie lorda ≤~#qty("4000", "m^2");
+      - per compartimenti con #qf~≤~#qty("200", "MJ/m^2"): superficie lorda qualsiasi;
+      - non si detengono o trattano sostanze o miscele pericolose in quantità significative;
+      - non si effettuano lavorazioni pericolose ai fini dell'incendio.],
 
   [III],
   [Ambiti non ricompresi negli altri criteri di attribuzione.],

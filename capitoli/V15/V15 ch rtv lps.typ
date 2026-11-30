@@ -178,7 +178,11 @@
     [Controllo di fumi e calore (capitolo~S.8) di livello di prestazione~III~[2] ed almeno due vie d'esodo verticali di tipo protetto.],
     [#qty("-10", "m") ≤ h \< #qty("-5", "m") [3]],
     [Tutte],
-    [● Gestione dell'emergenza (capitolo~S.5) di livello di prestazione~III; \\ ● Controllo dell'incendio (capitolo~S.6) di livello di prestazione~IV; \\ ● Controllo di fumi e calore (capitolo~S.8) di livello di prestazione~III~[2]; \\ ● Almeno due vie d'esodo verticali a prova di fumo.],
+    [
+      - Gestione dell'emergenza (capitolo~S.5) di livello di prestazione~III;
+      - Controllo dell'incendio (capitolo~S.6) di livello di prestazione~IV;
+      - Controllo di fumi e calore (capitolo~S.8) di livello di prestazione~III~[2];
+      - Almeno due vie d'esodo verticali a prova di fumo.],
     [h \> #qty("24", "m")], [Tutte eccetto OA], [Tutte le vie d'esodo a prova di fumo],
     table.cell(
       colspan: 3,
