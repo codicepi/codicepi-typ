@@ -1,4 +1,4 @@
-#import "../../codicepi-template.typ": Rambiente, Rbeni, Rvita, nota, qf, qfd, qty, tf, th, ref-num
+#import "../../codicepi-template.typ": Rambiente, Rbeni, Rvita, nota, qf, qfd, qty, ref-num, tab, tf, th
 
 == Termini, definizioni e simboli grafici <ch_definizioni>
 
@@ -569,28 +569,25 @@
 
 + Valori delle tolleranze ammissibili: salvo indicazioni specifiche da parte di norme, specificazioni tecniche o regole tecniche, le tolleranze ammissibili per le misure di vario tipo, ai fini dell'applicazione del presente documento, sono riportate nella @tab_tolleranze.
 
-  #figure(
-    table(
-      columns: (1fr, auto, auto),
-      align: (left + horizon, left + horizon, center + horizon),
-      table.header(th(colspan: 2)[Grandezza misurata], th[Tolleranza ammissibile]),
-      table.cell(rowspan: 2)[Lunghezza [1], [2]],
-      [≤ #qty("2,40", "m")],
-      [±#qty("5", "%")],
-      [per la porzione eccedente la lunghezza di #qty("2,40", "m")],
-      [±#qty("2", "%")],
-      table.cell(colspan: 2)[Superficie, volume, illuminamento, tempo, massa, temperatura, portata [1]],
-      [±#qty("5", "%")],
-      table.cell(colspan: 2)[Pressione [1]],
-      [±#qty("5", "%")],
-      table.footer(
-        tf(colspan: 3)[
-          [1] Si intendono le grandezze definite nel Sistema internazionale di misura.
+  #tab(
+    columns: (1fr, auto, auto),
+    align: (left + horizon, left + horizon, center + horizon),
+    table.header(th(colspan: 2)[Grandezza misurata], th[Tolleranza ammissibile]),
+    table.cell(rowspan: 2)[Lunghezza [1], [2]],
+    [≤ #qty("2,40", "m")],
+    [±#qty("5", "%")],
+    [per la porzione eccedente la lunghezza di #qty("2,40", "m")],
+    [±#qty("2", "%")],
+    table.cell(colspan: 2)[Superficie, volume, illuminamento, tempo, massa, temperatura, portata [1]],
+    [±#qty("5", "%")],
+    table.cell(colspan: 2)[Pressione [1]],
+    [±#qty("5", "%")],
+    table.footer(
+      tf(colspan: 3)[
+        [1] Si intendono le grandezze definite nel Sistema internazionale di misura.
 
-          [2] I valori della tolleranza ammissibile si applicano anche alle misure lineari che concorrono alla determinazione della pendenza delle rampe.
-        ],
-        // FIXME riduci distanza verticale paragrafi nel table footer
-      ),
+        [2] I valori della tolleranza ammissibile si applicano anche alle misure lineari che concorrono alla determinazione della pendenza delle rampe.
+      ],
     ),
     caption: [Tolleranze ammissibili per grandezza misurata],
   ) <tab_tolleranze>
@@ -603,78 +600,74 @@
 
 + Qualora sia necessario impiegare ulteriore simbologia per elementi ritenuti significativi ai fini della sicurezza antincendio, tale simbologia deve essere chiaramente riportata nella legenda degli elaborati tecnici.
 
-  #figure(
-    table(
-      columns: (auto, auto, 1fr),
-      align: (left + horizon, center + horizon, left + horizon),
-      table.header(th[Tipologia], th[Simbolo], th[Descrizione]),
-      [Elementi costruttivi \ e relative aperture],
-      image("fig/tab_g01_simboli_grafici_1_1.svg"),
-      [Porta resistente al fuoco. \ Per tali porte la sporgenza indica il verso di apertura [1].],
-      [Distanziamenti],
-      image("fig/tab_g01_simboli_grafici_1_2.svg"),
-      [Distanza di separazione [2]],
-      table.cell(rowspan: 3)[Vie d'esodo],
-      image("fig/tab_g01_simboli_grafici_1_3.svg"),
-      [Porzione della via di esodo verso l'alto],
-      image("fig/tab_g01_simboli_grafici_1_4.svg"),
-      [Porzione della via di esodo orizzontale],
-      image("fig/tab_g01_simboli_grafici_1_5.svg"),
-      [Porzione della via di esodo verso il basso],
-      table.cell(rowspan: 2)[Estintori],
-      image("fig/tab_g01_simboli_grafici_1_6.svg"),
-      [Estintore portatile [3]],
-      image("fig/tab_g01_simboli_grafici_1_7.svg"),
-      [Estintore carrellato [3]],
-      table.cell(rowspan: 5)[Sistemi idrici \ antincendio],
-      image("fig/tab_g01_simboli_grafici_1_8.svg"),
-      [Naspo],
-      image("fig/tab_g01_simboli_grafici_1_9.svg"),
-      [Idrante a muro],
-      image("fig/tab_g01_simboli_grafici_1_10.svg"),
-      [Idrante sottosuolo [4]],
-      image("fig/tab_g01_simboli_grafici_1_11.svg"),
-      [Idrante a colonna soprassuolo [4]],
-      image("fig/tab_g01_simboli_grafici_1_12.svg"),
-      [Attacco di mandata per autopompa [5]],
-      table.footer(
-        tf(colspan: 3)[
-          [1] Accanto al simbolo grafico devono indicarsi il simbolo e la classe di resistenza al fuoco (es.~EI 120-$"S"_"a"$). // FIXME macro resist fuoco?
+  #tab(
+    columns: (auto, auto, 1fr),
+    align: (left + horizon, center + horizon, left + horizon),
+    table.header(th[Tipologia], th[Simbolo], th[Descrizione]),
+    [Elementi costruttivi \ e relative aperture],
+    image("fig/tab_g01_simboli_grafici_1_1.svg"),
+    [Porta resistente al fuoco. \ Per tali porte la sporgenza indica il verso di apertura [1].],
+    [Distanziamenti],
+    image("fig/tab_g01_simboli_grafici_1_2.svg"),
+    [Distanza di separazione [2]],
+    table.cell(rowspan: 3)[Vie d'esodo],
+    image("fig/tab_g01_simboli_grafici_1_3.svg"),
+    [Porzione della via di esodo verso l'alto],
+    image("fig/tab_g01_simboli_grafici_1_4.svg"),
+    [Porzione della via di esodo orizzontale],
+    image("fig/tab_g01_simboli_grafici_1_5.svg"),
+    [Porzione della via di esodo verso il basso],
+    table.cell(rowspan: 2)[Estintori],
+    image("fig/tab_g01_simboli_grafici_1_6.svg"),
+    [Estintore portatile [3]],
+    image("fig/tab_g01_simboli_grafici_1_7.svg"),
+    [Estintore carrellato [3]],
+    table.cell(rowspan: 5)[Sistemi idrici \ antincendio],
+    image("fig/tab_g01_simboli_grafici_1_8.svg"),
+    [Naspo],
+    image("fig/tab_g01_simboli_grafici_1_9.svg"),
+    [Idrante a muro],
+    image("fig/tab_g01_simboli_grafici_1_10.svg"),
+    [Idrante sottosuolo [4]],
+    image("fig/tab_g01_simboli_grafici_1_11.svg"),
+    [Idrante a colonna soprassuolo [4]],
+    image("fig/tab_g01_simboli_grafici_1_12.svg"),
+    [Attacco di mandata per autopompa [5]],
+    table.footer(
+      tf(colspan: 3)[
+        [1] Accanto al simbolo grafico devono indicarsi il simbolo e la classe di resistenza al fuoco (es.~EI 120-$"S"_"a"$). // FIXME macro resist fuoco?
 
-          [2] Deve essere specificato, anche tramite colori, se la distanza è esterna, interna o di protezione.
+        [2] Deve essere specificato, anche tramite colori, se la distanza è esterna, interna o di protezione.
 
-          [3] Accanto al simbolo grafico devono essere indicate le classi di spegnimento dell'estintore.
+        [3] Accanto al simbolo grafico devono essere indicate le classi di spegnimento dell'estintore.
 
-          [4] Accanto al simbolo grafico devono essere indicati il diametro e il numero degli attacchi di uscita.
+        [4] Accanto al simbolo grafico devono essere indicati il diametro e il numero degli attacchi di uscita.
 
-          [5] Accanto al simbolo grafico deve essere indicato il numero degli attacchi di immissione.
-        ],
-      ),
+        [5] Accanto al simbolo grafico deve essere indicato il numero degli attacchi di immissione.
+      ],
     ),
     caption: [Simboli grafici],
   ) <tab_g01_simboli_grafici_1>
 
-  #figure(
-    table(
-      columns: (auto, auto, 1fr),
-      align: (left + horizon, center + horizon, left + horizon),
-      table.header(th[Tipologia], th[Simbolo], th[Descrizione]),
-      table.cell(rowspan: 2)[Sistemi di \ segnalazione],
-      image("fig/tab_g01_simboli_grafici_2_1.svg"),
-      [Pulsante di allarme],
-      image("fig/tab_g01_simboli_grafici_2_2.svg"),
-      [Rivelatore di incendio (o rivelatore) [1]],
-      table.cell(rowspan: 2)[Impianti fissi di \ estinzione],
-      image("fig/tab_g01_simboli_grafici_2_3.svg"),
-      [Erogatore di impianto ad attivazione automatica [2]],
-      image("fig/tab_g01_simboli_grafici_2_4.svg"),
-      [Erogatore di impianto ad attivazione manuale [2]],
-      tf(colspan: 3)[
-        [1] All'interno del cerchio deve essere riportato il simbolo del tipo di rivelatore.
+  #tab(
+    columns: (auto, auto, 1fr),
+    align: (left + horizon, center + horizon, left + horizon),
+    table.header(th[Tipologia], th[Simbolo], th[Descrizione]),
+    table.cell(rowspan: 2)[Sistemi di \ segnalazione],
+    image("fig/tab_g01_simboli_grafici_2_1.svg"),
+    [Pulsante di allarme],
+    image("fig/tab_g01_simboli_grafici_2_2.svg"),
+    [Rivelatore di incendio (o rivelatore) [1]],
+    table.cell(rowspan: 2)[Impianti fissi di \ estinzione],
+    image("fig/tab_g01_simboli_grafici_2_3.svg"),
+    [Erogatore di impianto ad attivazione automatica [2]],
+    image("fig/tab_g01_simboli_grafici_2_4.svg"),
+    [Erogatore di impianto ad attivazione manuale [2]],
+    tf(colspan: 3)[
+      [1] All'interno del cerchio deve essere riportato il simbolo del tipo di rivelatore.
 
-        [2] All'interno del cerchio e del quadrato deve essere riportato un simbolo rappresentativo della sostanza estinguente (da richiamare in legenda).
-      ],
-    ),
+      [2] All'interno del cerchio e del quadrato deve essere riportato un simbolo rappresentativo della sostanza estinguente (da richiamare in legenda).
+    ],
     caption: [Simboli grafici],
   ) <tab_g01_simboli_grafici_2>
 
