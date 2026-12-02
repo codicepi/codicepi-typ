@@ -1,4 +1,4 @@
-#import "../../codicepi-template.typ": Rambiente, Rbeni, Rvita, nota, qf, qfd, qty, tf, th
+#import "../../codicepi-template.typ": Rambiente, Rbeni, Rvita, nota, qf, qfd, qty, tf, th, ref-num
 
 == Termini, definizioni e simboli grafici <ch_definizioni>
 
@@ -36,7 +36,7 @@
 
 + Misura antincendio: categoria omogenea di strumenti di prevenzione, protezione e gestionali per la riduzione del rischio di incendio.
 
-  #nota[Ad esempio: resistenza al fuoco, reazione al fuoco, compartimentazione, esodo, ...]
+  #nota[Ad esempio: resistenza al fuoco, reazione al fuoco, compartimentazione, esodo,~...]
 
 + Protezione attiva: insieme delle misure antincendio atte a ridurre le conseguenze di un incendio, che richiedono l'azione dell'uomo o l'attivazione di un impianto.
 
@@ -82,7 +82,7 @@
 
   + norma nazionale: norma adottata da un organismo di normazione nazionale.
 
-    #nota[Le organizzazioni di normazione possono essere equivalentemente qualificate come _enti_ o _organismi di standardizzazione_ o _di normalizzazione_. Ad esempio, sono enti di normazione nazionale: DIN e DKE (Germania), AFNOR (Francia), UNI e CEI (Italia), NEN e NEC (Paesi Bassi), BSI (Regno Unito), ...]
+    #nota[Le organizzazioni di normazione possono essere equivalentemente qualificate come _enti_ o _organismi di standardizzazione_ o _di normalizzazione_. Ad esempio, sono enti di normazione nazionale: DIN e DKE (Germania), AFNOR (Francia), UNI e CEI (Italia), NEN e NEC (Paesi Bassi), BSI (Regno Unito),~...]
 
 + Prodotto della normazione europea: qualsiasi altra specifica tecnica, diversa dalle norme europee, adottata da un'organizzazione europea di normazione per applicazione ripetuta o continua, alla quale non è obbligatorio conformarsi.
 
@@ -100,7 +100,7 @@
 
 + Norma riconosciuta a livello internazionale: norma adottata da un organismo riconosciuto a livello internazionale.
 
-  #nota[Sono organismi riconosciuti a livello internazionale tutti gli organismi di normazione extra europei citati nel presente documento e quelli comunque tradizionalmente riconosciuti nel settore antincendio. Ad esempio: NFPA, ANSI/UL, ASTM, API, FM Global, FPA, NIST, SFPE, TNO, VDS, Energy Institute, IGEM, VTT, BRANZ, ...]
+  #nota[Sono organismi riconosciuti a livello internazionale tutti gli organismi di normazione extra europei citati nel presente documento e quelli comunque tradizionalmente riconosciuti nel settore antincendio. Ad esempio: NFPA, ANSI/UL, ASTM, API, FM Global, FPA, NIST, SFPE, TNO, VDS, Energy Institute, IGEM, VTT, BRANZ,~...]
 
 === Attività
 
@@ -164,7 +164,7 @@
 
 + Ambito: porzione delimitata dell'attività avente la caratteristica o la qualità descritta nella specifica misura.
 
-  #nota[L'ambito può riferirsi all'intera attività o a parte di essa. Ad esempio: piano, compartimento, opera da costruzione, area a rischio specifico, area all'aperto, area sotto tettoia, ...]
+  #nota[L'ambito può riferirsi all'intera attività o a parte di essa. Ad esempio: piano, compartimento, opera da costruzione, area a rischio specifico, area all'aperto, area sotto tettoia,~...]
 
 + Superficie lorda di un ambito: superficie in pianta compresa entro il perimetro interno che delimita l'ambito.
 
@@ -172,7 +172,7 @@
 
 + Superficie utile di un ambito: porzione di superficie di un ambito efficace ai fini della funzionalità richiesta.
 
-  #nota[Ad esempio, per _superficie utile delle aperture di ventilazione_ si intende la superficie del varco misurata al netto di eventuali ostruzioni (es.~telaio, grata, alette, ...).]
+  #nota[Ad esempio, per _superficie utile delle aperture di ventilazione_ si intende la superficie del varco misurata al netto di eventuali ostruzioni (es.~telaio, grata, alette,~...).]
 
 + Altezza media di un locale ($h_m$): media pesata delle altezze $h_i$ di un locale con la proiezione in pianta della porzione di superficie $A_i$ della superficie di altezza $h_i$:
 
@@ -241,17 +241,17 @@
 
 + Di tipo protetto (o protetto): qualificazione di un volume dell'attività costituente compartimento antincendio.
 
-  #nota[Si riportano alcune esempi di applicazione della definizione: scala protetta, locale protetto, vano protetto, percorso protetto, ...]
+  #nota[Si riportano alcune esempi di applicazione della definizione: scala protetta, locale protetto, vano protetto, percorso protetto,~...]
 
-  #nota[Se non riferito ad un volume dell'attività, il termine assume altri significati, ad esempio soccorritore protetto, materiale protetto, elemento portante protetto, apertura protetta da ostruzione, posizione protetta, ...]
+  #nota[Se non riferito ad un volume dell'attività, il termine assume altri significati, ad esempio soccorritore protetto, materiale protetto, elemento portante protetto, apertura protetta da ostruzione, posizione protetta,~...]
 
 + Di tipo a prova di fumo (o a prova di fumo): locuzione che indica la capacità di un compartimento di limitare l'ingresso di fumo generato da incendio che si sviluppi in compartimenti comunicanti.
 
-  #nota[Si riportano alcuni esempi di applicazione della definizione: scala a prova di fumo, vano a prova di fumo, percorso a prova di fumo, ...]
+  #nota[Si riportano alcuni esempi di applicazione della definizione: scala a prova di fumo, vano a prova di fumo, percorso a prova di fumo,~...]
 
 + Di tipo esterno (o esterno): qualificazione di una porzione dell'attività esterna all'opera da costruzione, con caratteristiche tali da contrastare temporaneamente la propagazione dell'incendio proveniente dall'opera da costruzione.
 
-  #nota[Si riportano alcuni esempi di applicazione della definizione: scala esterna, percorso esterno, ...]
+  #nota[Si riportano alcuni esempi di applicazione della definizione: scala esterna, percorso esterno,~...]
 
 + Intercapedine antincendio: vano di distacco, adeguatamente dimensionato per l'aerazione, la ventilazione o lo smaltimento dei prodotti della combustione, superiormente delimitato da spazio scoperto e longitudinalmente delimitato da muri perimetrali (con o senza aperture) appartenenti all'opera da costruzione servita e da terrapieno o da muri di altra opera da costruzione, aventi pari resistenza al fuoco.
 
@@ -261,7 +261,7 @@
 
   #nota[Gli occupanti raggiungono l'_incapacitazione_ quando diventano inabili a mettersi al sicuro a causa degli effetti dell'incendio (@ch_fse_vita).]
 
-  #nota[Il sistema d'esodo è costituito da _luoghi sicuri_, _vie d'esodo_, _uscite_, _porte_, _illuminazione di sicurezza_, _segnaletica_, ...]
+  #nota[Il sistema d'esodo è costituito da _luoghi sicuri_, _vie d'esodo_, _uscite_, _porte_, _illuminazione di sicurezza_, _segnaletica_,~...]
 
 + Luogo sicuro: luogo in cui è _permanentemente_ trascurabile il rischio d'incendio per gli occupanti che vi stazionano o vi transitano; tale rischio è riferito ad un incendio nell'attività.
 
@@ -277,11 +277,11 @@
 
 + Via d'esodo orizzontale: porzione di via d'esodo a quota costante o con pendenza ≤ #qty("5", "%").
 
-  #nota[Ad esempio: corridoi, porte, uscite, ...]
+  #nota[Ad esempio: corridoi, porte, uscite,~...]
 
 + Via d'esodo verticale: porzione di via d'esodo che consente agli occupanti variazioni di quota con pendenza > #qty("5", "%").
 
-  #nota[Ad esempio: scale, rampe, ...]
+  #nota[Ad esempio: scale, rampe,~...]
 
 + Scala d'esodo: scala appartenente al sistema d'esodo.
 
@@ -289,7 +289,7 @@
 
 + Percorso d'esodo: parte di via d'esodo che conduce dall'uscita dei locali dedicati all'attività fino all'uscita finale.
 
-  #nota[Il percorso d'esodo non comprende i locali dedicati all'attività ed è costituito da corridoi, scale, rampe, atri, passerelle, camminamenti, ...]
+  #nota[Il percorso d'esodo non comprende i locali dedicati all'attività ed è costituito da corridoi, scale, rampe, atri, passerelle, camminamenti,~...]
 
 + Uscita di piano: varco del sistema di esodo che immette in via d'esodo verticale da una via d'esodo orizzontale.
 
@@ -359,11 +359,11 @@
 
 + Elemento chiave: elemento dalla cui stabilità dipende la stabilità del rimanente aggregato strutturale. Il collasso di un elemento chiave determina un danneggiamento strutturale ritenuto sproporzionato.
 
-+ Robustezza: attitudine di una struttura a resistere ad azioni eccezionali (es.~esplosioni, ...) senza che si determinino danneggiamenti sproporzionati rispetto alla causa.
++ Robustezza: attitudine di una struttura a resistere ad azioni eccezionali (es.~esplosioni,~...) senza che si determinino danneggiamenti sproporzionati rispetto alla causa.
 
 === Resistenza al fuoco
 
-+ Resistenza al fuoco: una delle _misure antincendio_ di protezione da perseguire per garantire un adeguato livello di sicurezza di un'opera da costruzione in condizioni di incendio. Essa riguarda la capacità portante in caso di incendio, per una struttura, per una parte della struttura o per un elemento strutturale nonché la capacità di compartimentazione in caso di incendio per gli elementi di separazione strutturali (es.~muri, solai, ...) e non strutturali (es.~porte, divisori, ...).
++ Resistenza al fuoco: una delle _misure antincendio_ di protezione da perseguire per garantire un adeguato livello di sicurezza di un'opera da costruzione in condizioni di incendio. Essa riguarda la capacità portante in caso di incendio, per una struttura, per una parte della struttura o per un elemento strutturale nonché la capacità di compartimentazione in caso di incendio per gli elementi di separazione strutturali (es.~muri, solai,~...) e non strutturali (es.~porte, divisori,~...).
 
 + Capacità portante in caso di incendio: attitudine della struttura, di una parte della struttura o di un elemento strutturale, a conservare una sufficiente resistenza meccanica sotto l'azione del fuoco, tenendo conto delle altre azioni agenti.
 
@@ -402,7 +402,7 @@
 
 + Strutture vulnerabili in condizioni di incendio: strutture, solitamente di tipo leggero, che per loro natura risultano particolarmente sensibili all'azione del fuoco.
 
-  #nota[Tipici esempi di sistemi costruttivi vulnerabili nei confronti dell'incendio sono: tensostrutture, strutture pressostatiche, strutture strallate, membrane a doppia o semplice curvatura, coperture geodetiche, strutture in lega di alluminio, allestimenti temporanei in tubo e giunto, tunnel mobili, ...]
+  #nota[Tipici esempi di sistemi costruttivi vulnerabili nei confronti dell'incendio sono: tensostrutture, strutture pressostatiche, strutture strallate, membrane a doppia o semplice curvatura, coperture geodetiche, strutture in lega di alluminio, allestimenti temporanei in tubo e giunto, tunnel mobili,~...]
 
 === Reazione al fuoco
 
@@ -418,13 +418,13 @@
 
 + Componente isolante: nei materiali isolanti è l'elemento, o l'insieme di elementi, che hanno come funzione specifica quella di isolare.
 
-+ Condizione d'uso finale (_End-use condition_): applicazione o messa in opera effettiva di un prodotto o materiale, in relazione a tutti gli aspetti che influenzano il comportamento di tale prodotto in diverse condizioni di incendio. Include aspetti quali orientamento, posizione in relazione ad altri prodotti adiacenti (tipologia di substrato, formante una cavità con un substrato, ...) e metodo di fissaggio (incollato, agganciato in maniera meccanica o semplicemente a contatto).
++ Condizione d'uso finale (_End-use condition_): applicazione o messa in opera effettiva di un prodotto o materiale, in relazione a tutti gli aspetti che influenzano il comportamento di tale prodotto in diverse condizioni di incendio. Include aspetti quali orientamento, posizione in relazione ad altri prodotti adiacenti (tipologia di substrato, formante una cavità con un substrato,~...) e metodo di fissaggio (incollato, agganciato in maniera meccanica o semplicemente a contatto).
 
 === Protezione attiva
 
 + Impianto o sistema di protezione attiva contro l'incendio: impianto di rivelazione e segnalazione allarme incendio, impianto di inibizione, controllo o estinzione dell'incendio di tipo automatico o manuale ed impianto di controllo del fumo e del calore.
 
-+ Impianto di rivelazione incendio e segnalazione allarme incendio (IRAI): Impianto in grado di rivelare un incendio quanto prima possibile e di segnalare l'allarme al fine di attivare le misure antincendio tecniche (impianti automatici di controllo o estinzione dell'incendio, compartimentazione, evacuazione dei fumi e del calore, ...) e procedurali (piano e procedure di emergenza e di esodo, ...) progettate e programmate in relazione all'incendio rivelato ed all'area ove tale principio di incendio si è sviluppato rispetto all'intera attività sorvegliata. Tale impianto può comprendere i sistemi di diffusione vocale degli allarmi in emergenza.
++ Impianto di rivelazione incendio e segnalazione allarme incendio (IRAI): Impianto in grado di rivelare un incendio quanto prima possibile e di segnalare l'allarme al fine di attivare le misure antincendio tecniche (impianti automatici di controllo o estinzione dell'incendio, compartimentazione, evacuazione dei fumi e del calore,~...) e procedurali (piano e procedure di emergenza e di esodo,~...) progettate e programmate in relazione all'incendio rivelato ed all'area ove tale principio di incendio si è sviluppato rispetto all'intera attività sorvegliata. Tale impianto può comprendere i sistemi di diffusione vocale degli allarmi in emergenza.
 
 + Impianto di inibizione, controllo o estinzione dell'incendio (automatico o manuale): impianto antincendio in grado di erogare l'agente estinguente secondo appropriate configurazioni o di inibire l'incendio.
 
@@ -444,7 +444,7 @@
 
 + Sistema di allarme vocale per scopi di emergenza (EVAC): impianto destinato principalmente a diffondere informazioni vocali per la salvaguardia della vita durante un'emergenza.
 
-+ Specifica d'impianto: documento di sintesi dei dati tecnici che descrivono le prestazioni dell'impianto di protezione attiva contro l'incendio, le sue caratteristiche dimensionali (es.~portate specifiche, pressioni operative, caratteristiche e durata dell'alimentazione dell'agente estinguente, estensione dettagliata dell'impianto, ...) e le caratteristiche dei componenti da impiegare nella sua realizzazione (es.~tubazioni, erogatori, sensori, riserve di agente estinguente, aperture di evacuazione, aperture di afflusso, ...). La specifica comprende il richiamo della norma di progettazione che si intende applicare, la classificazione del livello di pericolosità, ove previsto, lo schema a blocchi e gli schemi funzionali dell'impianto che si intende realizzare, nonché l'attestazione dell'idoneità in relazione al pericolo di incendio presente nell'attività.
++ Specifica d'impianto: documento di sintesi dei dati tecnici che descrivono le prestazioni dell'impianto di protezione attiva contro l'incendio, le sue caratteristiche dimensionali (es.~portate specifiche, pressioni operative, caratteristiche e durata dell'alimentazione dell'agente estinguente, estensione dettagliata dell'impianto,~...) e le caratteristiche dei componenti da impiegare nella sua realizzazione (es.~tubazioni, erogatori, sensori, riserve di agente estinguente, aperture di evacuazione, aperture di afflusso,~...). La specifica comprende il richiamo della norma di progettazione che si intende applicare, la classificazione del livello di pericolosità, ove previsto, lo schema a blocchi e gli schemi funzionali dell'impianto che si intende realizzare, nonché l'attestazione dell'idoneità in relazione al pericolo di incendio presente nell'attività.
 
   #nota[Generalmente, le norme adottate dall'ente di normazione nazionale riportano le indicazioni minime dei contenuti della documentazione per la fase preliminare e per la fase definitiva di progetto di un impianto di protezione attiva; i contenuti minimi della specifica di impianto possono essere i medesimi richiesti dalla norma tecnica applicata nella fase di progetto preliminare.]
 
@@ -456,12 +456,13 @@
 
 
   + per la rete idranti si applica quanto riportato dalla norma adottata dall'Ente di normazione nazionale;
-  + per gli impianti di rivelazione ed allarme incendio s'intende il numero di rivelatori automatici o di punti di segnalazione manuale;
-  + per gli impianti di estinzione o controllo si intende il numero di erogatori;
-  + per gli impianti di estinzione di tipo speciale (es.~estinguenti gassosi, schiuma, polvere, ...) si intende la quantità di agente estinguente;
-  + per gli impianti di controllo del fumo e del calore si intende la superficie utile totale di evacuazione per i sistemi di evacuazione naturale e la portata volumetrica aspirata per i sistemi di evacuazione forzata.
 
     #nota[L'elenco, non esaustivo, delle norme adottate dall'ente di normazione nazionale è reperibile nel @ch_controllo_incendio_riferimenti.]
+
+  + per gli impianti di rivelazione ed allarme incendio s'intende il numero di rivelatori automatici o di punti di segnalazione manuale;
+  + per gli impianti di estinzione o controllo si intende il numero di erogatori;
+  + per gli impianti di estinzione di tipo speciale (es.~estinguenti gassosi, schiuma, polvere,~...) si intende la quantità di agente estinguente;
+  + per gli impianti di controllo del fumo e del calore si intende la superficie utile totale di evacuazione per i sistemi di evacuazione naturale e la portata volumetrica aspirata per i sistemi di evacuazione forzata.
 
 + Regola dell'arte: stadio dello sviluppo raggiunto in un determinato momento storico dalle capacità tecniche relative a prodotti, processi o servizi, basato su comprovati risultati scientifici, tecnologici o sperimentali. Fermo restando il rispetto delle disposizioni legislative e regolamentari applicabili, la presunzione di regola dell'arte è riconosciuta, di prassi, alle norme adottate da Enti di normazione nazionali, europei o internazionali.
 
@@ -528,7 +529,7 @@
 
 + Alimentazione di sicurezza: sistema elettrico inteso a garantire l'alimentazione di apparecchi utilizzatori o parti dell'impianto elettrico necessari per la sicurezza delle persone.
 
-  #nota[L'alimentazione di sicurezza risulta essere necessaria per alimentare gli impianti significativi ai fini della gestione della sicurezza antincendio e dell'emergenza, quali ad esempio illuminazione di sicurezza, gruppi di pompaggio antincendio, sistemi estrazione fumo, sistemi elettrici di ripristino delle compartimentazioni, impianti di rivelazione di sostanze o miscele pericolose, ascensori antincendio, ...]
+  #nota[L'alimentazione di sicurezza risulta essere necessaria per alimentare gli impianti significativi ai fini della gestione della sicurezza antincendio e dell'emergenza, quali ad esempio illuminazione di sicurezza, gruppi di pompaggio antincendio, sistemi estrazione fumo, sistemi elettrici di ripristino delle compartimentazioni, impianti di rivelazione di sostanze o miscele pericolose, ascensori antincendio,~...]
 
   #nota[I sistemi di sicurezza e gli impianti dotati di alimentazione elettrica di sicurezza sono normalmente alimentati da una sorgente di alimentazione ordinaria che, in caso di indisponibilità o in situazioni di emergenza, viene sostituita automaticamente dalla sorgente di alimentazione di sicurezza.]
 
@@ -596,9 +597,9 @@
 
 === Simboli grafici
 
-+ Nell'esecuzione degli elaborati tecnici il progettista impiega i simboli grafici della norma UNI EN ISO 7010, oppure quelli contenuti nella @tab_g01_simboli_grafici_1 e nella @tab_g01_simboli_grafici_2. Tale simbologia può essere integrata da indicazioni di maggiore dettaglio, utili alla definizione di specifici aspetti antincendio.
++ Nell'esecuzione degli elaborati tecnici il progettista impiega i simboli grafici della norma UNI EN ISO~7010, oppure quelli contenuti nelle Tabelle #ref-num(<tab_g01_simboli_grafici_1>) e #ref-num(<tab_g01_simboli_grafici_2>). Tale simbologia può essere integrata da indicazioni di maggiore dettaglio, utili alla definizione di specifici aspetti antincendio.
 
-  #nota[Ad esempio: dimensioni utili delle porte, presenza di ritegni elettromeccanici, coefficienti k degli erogatori, tipologia dei dispositivi di apertura delle porte, tipologia di rivelatori antincendio, temperature di attivazione di sensori, tipologie di erogatori ad attivazione automatica, ...]
+  #nota[Ad esempio: dimensioni utili delle porte, presenza di ritegni elettromeccanici, coefficienti k degli erogatori, tipologia dei dispositivi di apertura delle porte, tipologia di rivelatori antincendio, temperature di attivazione di sensori, tipologie di erogatori ad attivazione automatica,~...]
 
 + Qualora sia necessario impiegare ulteriore simbologia per elementi ritenuti significativi ai fini della sicurezza antincendio, tale simbologia deve essere chiaramente riportata nella legenda degli elaborati tecnici.
 
@@ -771,9 +772,9 @@
 
 + Nel documento è impiegato il seguente linguaggio.
 
-+ Con il verbo "_dovere_" al modo indicativo (es.~"_deve_", "_devono"_, ...), il congiuntivo esortativo (es.~"_sia installato..._") e l'indicativo presente degli altri verbi (es.~"_l'altezza è..._") si descrivono le prescrizioni cogenti da applicare nel contesto esaminato.
++ Con il verbo "_dovere_" al modo indicativo (es.~"_deve_", "_devono"_,~...), il congiuntivo esortativo (es.~"_sia installato..._") e l'indicativo presente degli altri verbi (es.~"_l'altezza è..._") si descrivono le prescrizioni cogenti da applicare nel contesto esaminato.
 
-+ Con il verbo "_dovere_" al modo condizionale (es.~"_dovrebbe_", "_dovrebbero_", ...), gli avverbi "_generalmente_" e "_di norma_" si descrivono indicazioni non obbligatorie che consentono al progettista di scegliere modalità tecniche diverse da quella indicata nel contesto esaminato; tali modalità diverse devono essere analizzate e descritte nella documentazione progettuale.
++ Con il verbo "_dovere_" al modo condizionale (es.~"_dovrebbe_", "_dovrebbero_",~...), gli avverbi "_generalmente_" e "_di norma_" si descrivono indicazioni non obbligatorie che consentono al progettista di scegliere modalità tecniche diverse da quella indicata nel contesto esaminato; tali modalità diverse devono essere analizzate e descritte nella documentazione progettuale.
 
 + Con il verbo "_potere_" (es.~"_può essere installato_") si suggeriscono opportune valutazioni o modalità tecniche aggiuntive che si considerano efficaci nel contesto esaminato, anche ai fini della valutazione della sicurezza equivalente.
 
@@ -785,6 +786,6 @@
 
 + Con il sostantivo "_esempio_" o con la sua abbreviazione "_es._" si propongono una o più possibilità riportate al mero scopo di indicare applicazioni pratiche di una regola o di un principio. Gli esempi sono quindi da considerare come casi indicativi, non esaustivi, forniti a mero titolo illustrativo e non costituiscono prescrizione.
 
-+ L'applicazione della normazione volontaria citata nel presente documento (es.~ISO, EN, UNI, ...) conferisce presunzione di conformità, ma rimane _volontaria_ e non è _obbligatoria_, a meno che non sia resa cogente da altre disposizioni regolamentari.
++ L'applicazione della normazione volontaria citata nel presente documento (es.~ISO, EN, UNI,~...) conferisce presunzione di conformità, ma rimane _volontaria_ e non è _obbligatoria_, a meno che non sia resa cogente da altre disposizioni regolamentari.
 
 + Le note riportate nel testo hanno carattere _esplicativo_ o _complementare_ nel contesto esaminato.
