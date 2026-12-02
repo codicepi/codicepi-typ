@@ -1,0 +1,14 @@
+{
+    "tinymist.lint.enabled": true,
+    "tinymist.lint.when": "onType",
+    "tinymist.formatterProseWrap": "none",
+    "tinymist.preview.refresh": "onSave",
+    "tinymist.systemFonts": false,
+    "tinymist.fontPaths": [
+        "${workspaceFolder}/fonts",
+    ],
+    "editor.formatOnSave": true,
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 3000,
+    "files.autoSaveWhenNoErrors": false,
+}

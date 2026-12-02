@@ -1,4 +1,4 @@
-#import "../../codicepi-template.typ": Rambiente, Rbeni, Rvita, nota, qf, qfd, qty, ref-num, tab, tf, th
+#import "../../codicepi-template.typ": *
 
 == Termini, definizioni e simboli grafici <ch_definizioni>
 
@@ -90,6 +90,7 @@
 
 
   + _Technical Specification_ (TS): documento tecnico di carattere normativo il cui sviluppo può essere previsto quando varie alternative, non sufficienti a raggiungere un accordo o una norma europea o per la necessità di differenti specifiche sperimentali o a causa dell'evoluzione tecnologica, devono necessariamente coesistere in vista di una futura armonizzazione;
+
   + _Technical Report_ (TR): documento tecnico di carattere informativo che fornisce informazioni sul contenuto tecnico del lavoro di normazione in atto. Generalmente viene predisposto quando si ritiene urgente o necessario fornire agli enti nazionali di normazione informazioni tecniche di dettaglio.
 
     #nota[Le TS devono essere adottate dagli organismi nazionali di normazione, mentre le TR possono non essere adottate a livello nazionale.]
@@ -110,13 +111,13 @@
 
   #nota[Le attività soggette sono riportate nell'allegato I al decreto del presidente della Repubblica 1 agosto 2011 n°151.]
 
-+ Attività con valutazione del progetto: _attività soggetta_ il cui progetto antincendio _è valutato_, anche in deroga, dal Corpo nazionale dei Vigili del fuoco.
++ Attività con valutazione del progetto: _attività soggetta_ il cui progetto antincendio _è valutato_, anche in deroga, dal Corpo nazionale dei Vigili del fuoco. <item:def_attività_con_valutaz_progetto>
 
   #nota[Sono incluse nella definizione sia le attività soggette di categoria B o C dell'allegato III del DM 7 agosto 2012, per le quali è prevista la valutazione del progetto antincendio, che le attività soggette di categoria A, del medesimo allegato, nel caso in cui il progetto antincendio sia sottoposto alla valutazione in deroga secondo le procedure previste dalla vigente normativa.]
 
 + Attività senza valutazione del progetto: _attività soggetta_ il cui progetto antincendio _non è valutato_, neanche in deroga, dal Corpo nazionale dei Vigili del fuoco.
 
-  #nota[Sono incluse nella definizione le attività soggette di categoria A dell'allegato III del DM 7 agosto 2012, non ricomprese nella definizione di cui al comma 3.]
+  #nota[Sono incluse nella definizione le attività soggette di categoria A dell'allegato III del DM 7 agosto 2012, non ricomprese nella definizione di cui al @item:def_attività_con_valutaz_progetto.]
 
 + Attività esistente: attività in esercizio alla data di entrata in vigore della regola tecnica di riferimento.
 
@@ -196,13 +197,10 @@
       image("fig/fig_esempi_determinazione_altezza_media_sezione_4.svg"),
       [$h_m = (H_1 A_1 + H_2 A_2) / (A_1 + A_2)$],
     ),
-    kind: auto,
     caption: [Esempi di determinazione dell'altezza media, in sezione],
   ) <fig_esempi_determinazione_altezza_media_sezione>
 
 + Distanza di sicurezza esterna: distanza minima misurata in pianta tra il perimetro di ciascun elemento pericoloso di un'attività ed i seguenti elementi esterni al confine dell'attività e da preservare:
-
-
   + i confini di aree edificabili,
   + il perimetro del più vicino fabbricato,
   + il perimetro di altre opere pubbliche o private.
@@ -271,15 +269,15 @@
 
 + Affollamento: numero massimo ipotizzabile di occupanti.
 
-+ Densità di affollamento: numero massimo di occupanti assunto per unità di superficie lorda dell'_ambito_ di riferimento (persone/m#super[2]).
++ Densità di affollamento: numero massimo di occupanti assunto per unità di superficie lorda dell'_ambito_ di riferimento (#unit("persone/m^2")).
 
 + Via d'esodo (o via d'emergenza): percorso senza ostacoli al deflusso, appartenente al sistema d'esodo, che consente agli occupanti di raggiungere un luogo sicuro dal luogo in cui si trovano.
 
-+ Via d'esodo orizzontale: porzione di via d'esodo a quota costante o con pendenza ≤ #qty("5", "%").
++ Via d'esodo orizzontale: porzione di via d'esodo a quota costante o con pendenza ≤ 5%.
 
   #nota[Ad esempio: corridoi, porte, uscite,~...]
 
-+ Via d'esodo verticale: porzione di via d'esodo che consente agli occupanti variazioni di quota con pendenza > #qty("5", "%").
++ Via d'esodo verticale: porzione di via d'esodo che consente agli occupanti variazioni di quota con pendenza > 5%.
 
   #nota[Ad esempio: scale, rampe,~...]
 
@@ -299,8 +297,8 @@
 
 + Lunghezza di corridoio cieco: distanza che ciascun occupante deve percorrere lungo una via d'esodo dal punto in cui si trova fino a raggiungere:
 
-
   + un punto in cui diventa possibile l'esodo in più di una direzione,
+
   + oppure un _luogo sicuro_.
 
   La lunghezza di corridoio cieco è valutata con il metodo del filo teso senza tenere conto degli arredi mobili.
@@ -313,7 +311,7 @@
 
   #nota[Ad esempio, la _lunghezza d'esodo_ è usata per limitare il tempo che gli occupanti impiegano per abbandonare qualsiasi compartimento di primo innesco dell'attività.]
 
-+ Larghezza unitaria delle vie d'esodo (o larghezza unitaria): indice quantitativo della potenzialità di una via d'esodo in relazione al profilo di rischio #Rvita dell'attività. È convenzionalmente espressa dalla larghezza in millimetri necessaria all'esodo di un singolo occupante (mm/persona).
++ Larghezza unitaria delle vie d'esodo (o larghezza unitaria): indice quantitativo della potenzialità di una via d'esodo in relazione al profilo di rischio #R_vita dell'attività. È convenzionalmente espressa dalla larghezza in millimetri necessaria all'esodo di un singolo occupante (mm/persona).
 
 + Esodo simultaneo: modalità di esodo che prevede lo spostamento contemporaneo degli occupanti fino a _luogo sicuro_.
 
@@ -369,9 +367,9 @@
 
 + Capacità di compartimentazione in caso d'incendio: attitudine di un elemento costruttivo a conservare, sotto l'azione del fuoco, un sufficiente isolamento termico ed una sufficiente tenuta ai fumi e ai gas caldi della combustione, nonché tutte le altre prestazioni se richieste.
 
-+ Carico di incendio: potenziale termico netto della totalità dei materiali combustibili contenuti in uno spazio, corretto in base ai parametri indicativi della partecipazione alla combustione dei singoli materiali. Limitatamente agli elementi strutturali di legno, è possibile considerarne il contributo tenendo conto del fatto che gli stessi devono altresì garantire la conseguente resistenza al fuoco. Tale contributo deve essere determinato tramite consolidati criteri di interpretazione del fenomeno. Il carico di incendio è espresso in MJ; convenzionalmente #qty("1", "MJ") è assunto pari all'energia sviluppata da #qty("0,057", "kg") di legna equivalente.
++ Carico di incendio: potenziale termico netto della totalità dei materiali combustibili contenuti in uno spazio, corretto in base ai parametri indicativi della partecipazione alla combustione dei singoli materiali. Limitatamente agli elementi strutturali di legno, è possibile considerarne il contributo tenendo conto del fatto che gli stessi devono altresì garantire la conseguente resistenza al fuoco. Tale contributo deve essere determinato tramite consolidati criteri di interpretazione del fenomeno. Il carico di incendio è espresso in #unit("MJ"); convenzionalmente #qty("1", "MJ") è assunto pari all'energia sviluppata da #qty("0,057", "kg") di legna equivalente.
 
-+ Carico d'incendio specifico: carico di incendio riferito all'unità di superficie lorda di piano, espresso in MJ/m#super[2]. // FIXME unit
++ Carico d'incendio specifico: carico di incendio riferito all'unità di superficie lorda di piano, espresso in #unit("MJ/m^2").
 
 + Carico d'incendio specifico di progetto: carico d'incendio specifico corretto in base ai parametri indicatori del rischio di incendio del compartimento antincendio e dei fattori relativi alle _misure antincendio_ presenti. Esso costituisce la grandezza di riferimento per le valutazioni della resistenza al fuoco delle opere da costruzione.
 
@@ -379,8 +377,8 @@
 
 + Incendio convenzionale di progetto: incendio definito attraverso una curva di incendio che rappresenta l'andamento, in funzione del tempo, della temperatura media dei gas di combustione nell'intorno della superficie degli elementi costruttivi. La curva di incendio di progetto può essere:
 
-
   + nominale: curva adottata per la classificazione delle opere da costruzione e per le verifiche di resistenza al fuoco di tipo convenzionale;
+
   + naturale: curva determinata in base a modelli d'incendio e a parametri fisici che definiscono le variabili di stato all'interno del compartimento antincendio.
 
 + Incendio localizzato: focolaio d'incendio che interessa una zona limitata del compartimento antincendio, con sviluppo di calore concentrato in prossimità degli elementi costruttivi posti superiormente al focolaio o immediatamente adiacenti.
@@ -391,11 +389,14 @@
 
 + Elementi strutturali principali: elementi strutturali il cui cedimento per effetto dell'incendio comprometta almeno una delle seguenti capacità:
 
-
   + capacità portante degli altri elementi strutturali della costruzione in condizioni di incendio;
+
   + efficacia di elementi costruttivi di compartimentazione;
+
   + funzionamento dei sistemi di protezione attiva;
+
   + esodo in sicurezza degli occupanti;
+
   + sicurezza dei soccorritori.
 
 + Elementi strutturali secondari: tutti gli elementi strutturali non _principali_.
@@ -448,20 +449,22 @@
 
   #nota[Generalmente, le norme adottate dall'ente di normazione nazionale riportano le indicazioni minime dei contenuti della documentazione per la fase preliminare e per la fase definitiva di progetto di un impianto di protezione attiva; i contenuti minimi della specifica di impianto possono essere i medesimi richiesti dalla norma tecnica applicata nella fase di progetto preliminare.]
 
-+ Modifica sostanziale dell'impianto: trasformazione della tipologia originale dell'impianto di protezione attiva contro l'incendio o ampliamento della sua dimensione tipica oltre il #qty("50", "%") dell'originale, ove non diversamente definito da specifica regolamentazione o norma.
++ Modifica sostanziale dell'impianto: trasformazione della tipologia originale dell'impianto di protezione attiva contro l'incendio o ampliamento della sua dimensione tipica oltre il 50% dell'originale, ove non diversamente definito da specifica regolamentazione o norma.
 
 + Tipologia originale dell'impianto: natura dell'impianto di protezione attiva contro l'incendio o dell'agente estinguente utilizzato.
 
 + Dimensione tipica dell'impianto:
-
 
   + per la rete idranti si applica quanto riportato dalla norma adottata dall'Ente di normazione nazionale;
 
     #nota[L'elenco, non esaustivo, delle norme adottate dall'ente di normazione nazionale è reperibile nel @ch_controllo_incendio_riferimenti.]
 
   + per gli impianti di rivelazione ed allarme incendio s'intende il numero di rivelatori automatici o di punti di segnalazione manuale;
+
   + per gli impianti di estinzione o controllo si intende il numero di erogatori;
+
   + per gli impianti di estinzione di tipo speciale (es.~estinguenti gassosi, schiuma, polvere,~...) si intende la quantità di agente estinguente;
+
   + per gli impianti di controllo del fumo e del calore si intende la superficie utile totale di evacuazione per i sistemi di evacuazione naturale e la portata volumetrica aspirata per i sistemi di evacuazione forzata.
 
 + Regola dell'arte: stadio dello sviluppo raggiunto in un determinato momento storico dalle capacità tecniche relative a prodotti, processi o servizi, basato su comprovati risultati scientifici, tecnologici o sperimentali. Fermo restando il rispetto delle disposizioni legislative e regolamentari applicabili, la presunzione di regola dell'arte è riconosciuta, di prassi, alle norme adottate da Enti di normazione nazionali, europei o internazionali.
@@ -575,20 +578,18 @@
     table.header(th(colspan: 2)[Grandezza misurata], th[Tolleranza ammissibile]),
     table.cell(rowspan: 2)[Lunghezza [1], [2]],
     [≤ #qty("2,40", "m")],
-    [±#qty("5", "%")],
+    [±5%],
     [per la porzione eccedente la lunghezza di #qty("2,40", "m")],
-    [±#qty("2", "%")],
+    [±2%],
     table.cell(colspan: 2)[Superficie, volume, illuminamento, tempo, massa, temperatura, portata [1]],
-    [±#qty("5", "%")],
+    [±5%],
     table.cell(colspan: 2)[Pressione [1]],
-    [±#qty("5", "%")],
-    table.footer(
-      tf(colspan: 3)[
-        [1] Si intendono le grandezze definite nel Sistema internazionale di misura.
+    [±5%],
+    footer: [
+      [1] Si intendono le grandezze definite nel Sistema internazionale di misura.
 
-        [2] I valori della tolleranza ammissibile si applicano anche alle misure lineari che concorrono alla determinazione della pendenza delle rampe.
-      ],
-    ),
+      [2] I valori della tolleranza ammissibile si applicano anche alle misure lineari che concorrono alla determinazione della pendenza delle rampe.
+    ],
     caption: [Tolleranze ammissibili per grandezza misurata],
   ) <tab_tolleranze>
 
@@ -633,19 +634,17 @@
     [Idrante a colonna soprassuolo [4]],
     image("fig/tab_g01_simboli_grafici_1_12.svg"),
     [Attacco di mandata per autopompa [5]],
-    table.footer(
-      tf(colspan: 3)[
-        [1] Accanto al simbolo grafico devono indicarsi il simbolo e la classe di resistenza al fuoco (es.~EI 120-$"S"_"a"$). // FIXME macro resist fuoco?
+    footer: [
+      [1] Accanto al simbolo grafico devono indicarsi il simbolo e la classe di resistenza al fuoco (es.~EI 120-$"S"_"a"$). // FIXME macro resist fuoco?
 
-        [2] Deve essere specificato, anche tramite colori, se la distanza è esterna, interna o di protezione.
+      [2] Deve essere specificato, anche tramite colori, se la distanza è esterna, interna o di protezione.
 
-        [3] Accanto al simbolo grafico devono essere indicate le classi di spegnimento dell'estintore.
+      [3] Accanto al simbolo grafico devono essere indicate le classi di spegnimento dell'estintore.
 
-        [4] Accanto al simbolo grafico devono essere indicati il diametro e il numero degli attacchi di uscita.
+      [4] Accanto al simbolo grafico devono essere indicati il diametro e il numero degli attacchi di uscita.
 
-        [5] Accanto al simbolo grafico deve essere indicato il numero degli attacchi di immissione.
-      ],
-    ),
+      [5] Accanto al simbolo grafico deve essere indicato il numero degli attacchi di immissione.
+    ],
     caption: [Simboli grafici],
   ) <tab_g01_simboli_grafici_1>
 
@@ -663,7 +662,7 @@
     [Erogatore di impianto ad attivazione automatica [2]],
     image("fig/tab_g01_simboli_grafici_2_4.svg"),
     [Erogatore di impianto ad attivazione manuale [2]],
-    tf(colspan: 3)[
+    footer: [
       [1] All'interno del cerchio deve essere riportato il simbolo del tipo di rivelatore.
 
       [2] All'interno del cerchio e del quadrato deve essere riportato un simbolo rappresentativo della sostanza estinguente (da richiamare in legenda).

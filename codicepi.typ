@@ -1,30 +1,34 @@
 //
 // Documento principale del Codice di prevenzione incendi
 //
+// Compila con:
+// typst compile --ignore-system-fonts  --font-path ./fonts codicepi.typ
+//
 
-#import "codicepi-template.typ": codicepi-template, comma-list-style, normal-list-style
+// Template
+
+#import "codicepi-template.typ": *
 #show: codicepi-template
 
-// Pagina di intestazione FIXME
+// Frontespizio
 
-// Pagina allegato FIXME
+#include "frontespizio/frontespizio_web.typ"
+#include "frontespizio/frontespizio_decreto.typ"
 
-// Indice generale FIXME
+#outline(title: [Struttura del documento], depth: 2)
 
-// Mostra la numerazione dei commi
-#show: comma-list-style
+// Sezioni e capitoli
 
-// La sezione generalità è G
-#counter(heading).update(6)
+#show: comma-list-style // attiva numerazione commi
+
+#counter(heading).update(6) // La sezione generalità è G
 = Generalità <sez_generalità>
 
 #include "capitoli/G01/G01 ch definizioni.typ"
 #include "capitoli/G02/G02 ch progettazione.typ"
 #include "capitoli/G03/G03 ch profili di rischio.typ"
 
-// La sezione strategia è S
-#counter(heading).update(18)
-
+#counter(heading).update(18) // La sezione strategia è S
 = Strategia antincendio <sez_strategia>
 
 #include "capitoli/S01/S01 ch reazione al fuoco.typ"
@@ -38,9 +42,7 @@
 #include "capitoli/S09/S09 ch operatività.typ"
 #include "capitoli/S10/S10 ch sicurezza impianti.typ"
 
-// La sezione RTV è V
-#counter(heading).update(21)
-
+#counter(heading).update(21) // La sezione RTV è V
 = Regole tecniche verticali <sez_rtv>
 
 #include "capitoli/V01/V01 ch aree a rischio specifico.typ"
@@ -59,11 +61,10 @@
 //#include "capitoli/V14/V14 ch rtv ed civile abitazione.typ"
 //#include "capitoli/V15/V15 ch rtv lps.typ"
 
-// La sezione metodi è M
-#counter(heading).update(12)
-
+#counter(heading).update(12) // La sezione metodi è M
 = Metodi <sez_metodi>
 
 #include "capitoli/M01/M01 ch fse.typ"
 #include "capitoli/M02/M02 ch fse scenari.typ"
 #include "capitoli/M03/M03 ch fse vita.typ"
+

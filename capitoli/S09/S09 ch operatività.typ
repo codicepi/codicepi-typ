@@ -1,7 +1,5 @@
-#import "../../codicepi-template.typ": (
-  Rambiente, Rbeni, Rvita, nota, qf, qty, tab-criteri-attribuzione, tab-livelli-prestazione, tab-soluzioni-alternative,
-  tf, th,
-)
+#import "../../codicepi-template.typ": *
+
 
 == Operatività antincendio <ch_operatività>
 
@@ -21,7 +19,6 @@
   [Accessibilità per mezzi di soccorso antincendio],
   [III],
   [Accessibilità per mezzi di soccorso antincendio \\ Pronta disponibilità di agenti estinguenti \\ Possibilità di controllare o arrestare gli impianti tecnologici e di servizio dell'attività, compresi gli impianti di sicurezza],
-
   [IV],
   [Accessibilità per mezzi di soccorso antincendio \\ Pronta disponibilità di agenti estinguenti \\ Possibilità di controllare o arrestare gli impianti tecnologici e di servizio dell'attività, compresi gli impianti di sicurezza \\ Accessibilità protetta per i Vigili del fuoco a tutti i piani dell'attività \\ Possibilità di comunicazione affidabile per soccorritori],
   caption: [Livelli di prestazione],
@@ -37,28 +34,29 @@
   [Non ammesso nelle attività soggette],
   [II],
   [Opere da costruzione dove siano verificate _tutte_ le seguenti condizioni:
-      - profili di rischio:
-        - #Rvita compresi in A1, A2, B1, B2;
-        - #Rbeni pari a 1;
-        - #Rambiente non significativo;
-      - densità di affollamento ≤~0,2~persone/m#super[2];
-      - tutti i piani dell'attività situati a quota compresa tra #qty("-5", "m") e #qty("12", "m");
-      - carico di incendio specifico #qf ≤~#qty("600", "MJ/m^2");
-      - per compartimenti con #qf~>~#qty("200", "MJ/m^2"): superficie lorda ≤~#qty("4000", "m^2");
-      - per compartimenti con #qf~≤~#qty("200", "MJ/m^2"): superficie lorda qualsiasi;
-      - non si detengono o trattano sostanze o miscele pericolose in quantità significative;
-      - non si effettuano lavorazioni pericolose ai fini dell'incendio.],
-
+    - profili di rischio:
+      - #R_vita compresi in A1, A2, B1, B2;
+      - #R_beni pari a 1;
+      - #R_ambiente non significativo;
+    - densità di affollamento ≤~#qty("0,2", "persone/m^2");
+    - tutti i piani dell'attività situati a quota compresa tra #qty("-5", "m") e #qty("12", "m");
+    - carico di incendio specifico $#q_f ≤ qty("600", "MJ/m^2")$;
+    - per compartimenti con $#q_f > qty("200", "MJ/m^2")$: superficie lorda ≤~#qty("4000", "m^2");
+    - per compartimenti con $#q_f ≤ qty("200", "MJ/m^2")$: superficie lorda qualsiasi;
+    - non si detengono o trattano sostanze o miscele pericolose in quantità significative;
+    - non si effettuano lavorazioni pericolose ai fini dell'incendio.
+  ],
   [III],
   [Opere da costruzione non ricomprese negli altri criteri di attribuzione.],
   [IV],
   [Opere da costruzione dove sia verificata _almeno una_ delle seguenti condizioni:
-      - profilo di rischio #Rbeni compreso in 3, 4;
-      - se aperta al pubblico: affollamento complessivo >~300~occupanti;
-      - se non aperta al pubblico: affollamento complessivo >~1000~occupanti;
-      - numero totale di posti letto >~100 e profili di rischio #Rvita compresi in D1, D2, Ciii1, Ciii2, Ciii3;
-      - si detengono o trattano sostanze o miscele pericolose in quantità significative ed affollamento complessivo >~25~occupanti;
-      - si effettuano lavorazioni pericolose ai fini dell'incendio ed affollamento complessivo~>~25~occupanti.],
+    - profilo di rischio #R_beni compreso in 3, 4;
+    - se aperta al pubblico: affollamento complessivo >~300~occupanti;
+    - se non aperta al pubblico: affollamento complessivo >~1000~occupanti;
+    - numero totale di posti letto >~100 e profili di rischio #R_vita compresi in D1, D2, Ciii1, Ciii2, Ciii3;
+    - si detengono o trattano sostanze o miscele pericolose in quantità significative ed affollamento complessivo >~25~occupanti;
+    - si effettuano lavorazioni pericolose ai fini dell'incendio ed affollamento complessivo~>~25~occupanti.
+  ],
   caption: [Criteri di attribuzione dei livelli di prestazione],
 ) <tab_s09_criteri_attribuzione_livelli_prestazione>
 
@@ -68,8 +66,9 @@
 
 ==== Soluzioni conformi per il livello di prestazione II
 
-+ Deve essere permanentemente assicurata la possibilità di avvicinare i mezzi di soccorso antincendio, adeguati al rischio d'incendio, a distanza ≤~#qty("50", "m") dagli _accessi_ _per soccorritori_ dell'attività. Il progettista può impiegare i criteri di cui a @tab_accostabilita_autoscala, quali parametri di riferimento per l'accesso dei mezzi dei Vigili del fuoco.
-+ In caso di attività progettata per i livelli di prestazione I o II di resistenza al fuoco previsti in @ch_resistenza_al_fuoco, la distanza di cui al comma~1 non deve comunque essere inferiore alla massima altezza dell'opera da costruzione. Tale distanza deve essere segnalata mediante un cartello UNI EN ISO~7010-M001 riportante il messaggio "_Costruzione progettata per livello di prestazione di resistenza al fuoco inferiore a III_" di cui all'@fig_esempio_segnale_livello_prestazione_resistenza_fuoco_inferiore_iii.
++ Deve essere permanentemente assicurata la possibilità di avvicinare i mezzi di soccorso antincendio, adeguati al rischio d'incendio, a distanza ≤~#qty("50", "m") dagli _accessi_ _per soccorritori_ dell'attività. Il progettista può impiegare i criteri di cui a @tab_accostabilita_autoscala, quali parametri di riferimento per l'accesso dei mezzi dei Vigili del fuoco. <item:distanza_accesso_mezzi_soccorso>
+
++ In caso di attività progettata per i livelli di prestazione I o II di resistenza al fuoco previsti in @ch_resistenza_al_fuoco, la distanza di cui al @item:distanza_accesso_mezzi_soccorso non deve comunque essere inferiore alla massima altezza dell'opera da costruzione. Tale distanza deve essere segnalata mediante un cartello UNI EN ISO~7010-M001 riportante il messaggio "_Costruzione progettata per livello di prestazione di resistenza al fuoco inferiore a III_" di cui all'@fig_esempio_segnale_livello_prestazione_resistenza_fuoco_inferiore_iii.
 
 #figure(
   image("fig/fig_esempio_segnale_livello_prestazione_resistenza_fuoco_inferiore_iii.jpg", width: 40%),
@@ -79,61 +78,62 @@
 ==== Soluzioni conformi per il livello di prestazione III
 
 + Devono essere rispettate le prescrizioni previste per le soluzioni conformi del livello di prestazione~II.
+
 + In assenza di protezione interna della rete idranti, nelle attività a più piani fuori terra o interrati, deve essere prevista la _colonna a secco_ di cui a @ch_operativit_antincendio_colonna_a_secco.
-+ In assenza di protezione esterna della rete idranti propria dell'attività, deve essere disponibile almeno un idrante, derivato dalla rete interna oppure collegato alla rete pubblica, raggiungibile con un percorso massimo di #qty("500", "m") dai confini dell'attività; tale idrante deve assicurare un'erogazione minima di #qty("300", "L/min") per una durata ≥~#qty("60", "min").
+
++ In assenza di protezione esterna della rete idranti propria dell'attività, deve essere disponibile almeno un idrante, derivato dalla rete interna oppure collegato alla rete pubblica, raggiungibile con un percorso massimo di #qty("500", "m") dai confini dell'attività; tale idrante deve assicurare un'erogazione minima di #qty("300", "L/min") per una durata ≥~#qty("60", "minuti").
+
 + I sistemi di controllo e comando dei servizi di sicurezza destinati a funzionare in caso di incendio (es.~quadri di controllo dei SEFC, degli impianti di spegnimento, degli IRAI,~...) devono essere ubicati nel _centro di gestione delle emergenze_, se previsto, e comunque in posizione segnalata e facilmente raggiungibile durante l'incendio. La posizione e le logiche di funzionamento devono essere considerate nella gestione della sicurezza antincendio (@ch_gestione_sicurezza), anche ai fini di agevolare l'operato delle squadre dei Vigili del fuoco.
+
 + Gli organi di intercettazione, controllo, arresto e manovra degli impianti tecnologici e di processo al servizio dell'attività rilevanti ai fini dell'incendio (es.~impianto elettrico, adduzione gas naturale, impianti di ventilazione, impianti di produzione,~...) devono essere ubicati in posizione segnalata e facilmente raggiungibile durante l'incendio. La posizione e le logiche di funzionamento devono essere considerate nella gestione della sicurezza antincendio (@ch_gestione_sicurezza), anche ai fini di agevolare l'operato delle squadre dei Vigili del fuoco.
 
 ==== Soluzioni conformi per il livello di prestazione IV
 
 + Devono essere rispettate le prescrizioni previste per le soluzioni conformi del livello di prestazione~III.
+
 + Deve essere assicurata almeno una delle seguenti soluzioni per consentire ai soccorritori di raggiungere tutti i piani dell'attività:
   + _accostabilità_ a tutti i piani dell'autoscala o mezzo equivalente dei Vigili del fuoco secondo @ch_operativit_antincendio_accostabilit_dellautoscala;
+
   + presenza di _percorsi d'accesso ai piani per soccorritori_ almeno di tipo protetto (es.~scala protetta, scala esterna, scala a prova di fumo,~...) secondo @ch_operatività_accesso.
 
 #nota[La definizione di percorso d'accesso ai piani per soccorritori è riportata in @ch_definizioni.]
 
 + In funzione della geometria dell'attività, devono essere soddisfatte le prescrizioni di cui a @tab_s09_soluzioni_conformi_livello_prestazione_iv.
+
 + Per consentire l'eventuale accesso dei soccorritori dall'alto, nelle attività con massima quota dei piani >~#qty("54", "m") almeno una scala d'esodo deve condurre anche al piano di copertura dell'edificio, qualora praticabile.
 
 
-#figure(
-  table(
-    columns: (1fr, 1fr),
-    align: (left + horizon, left + horizon),
-    table.header(th[Geometria attività], th[Prescrizioni aggiuntive]),
-    [Attività con piani \\ a quota >~#qty("32", "m") e ≤~#qty("54", "m")],
-    [Deve essere installato almeno un ascensore antincendio che raggiunga tutti i piani fuori terra dell'attività.],
-
-    [Attività con piani \\ a quota >~#qty("54", "m")],
-    [Deve essere installato almeno un ascensore di soccorso che raggiunga tutti i piani fuori terra dell'attività. \\ Deve essere installata un'infrastruttura per le comunicazioni in emergenza dei soccorritori in tutti gli ambiti dell'attività],
-
-    [Attività con piani \\ a quota <~#qty("-10", "m") e ≥~#qty("-15", "m")],
-    [Deve essere installato almeno un ascensore antincendio che raggiunga tutti i piani interrati dell'attività.],
-
-    [Attività con piani \\ a quota <~#qty("-15", "m")],
-    [Deve essere installato almeno un ascensore di soccorso che raggiunga tutti i piani interrati dell'attività. \\ Deve essere installata un'infrastruttura per le comunicazioni in emergenza dei soccorritori in tutti gli ambiti dell'attività],
-  ),
+#tab(
+  columns: (1fr, 1fr),
+  align: (left + horizon, left + horizon),
+  table.header(th[Geometria attività], th[Prescrizioni aggiuntive]),
+  [Attività con piani \\ a quota >~#qty("32", "m") e ≤~#qty("54", "m")],
+  [Deve essere installato almeno un ascensore antincendio che raggiunga tutti i piani fuori terra dell'attività.],
+  [Attività con piani \\ a quota >~#qty("54", "m")],
+  [Deve essere installato almeno un ascensore di soccorso che raggiunga tutti i piani fuori terra dell'attività. \\ Deve essere installata un'infrastruttura per le comunicazioni in emergenza dei soccorritori in tutti gli ambiti dell'attività],
+  [Attività con piani \\ a quota <~#qty("-10", "m") e ≥~#qty("-15", "m")],
+  [Deve essere installato almeno un ascensore antincendio che raggiunga tutti i piani interrati dell'attività.],
+  [Attività con piani \\ a quota <~#qty("-15", "m")],
+  [Deve essere installato almeno un ascensore di soccorso che raggiunga tutti i piani interrati dell'attività. \\ Deve essere installata un'infrastruttura per le comunicazioni in emergenza dei soccorritori in tutti gli ambiti dell'attività],
   caption: [Prescrizioni in relazione alla geometria dell'attività],
 ) <tab_s09_soluzioni_conformi_livello_prestazione_iv>
 
 ==== Soluzioni alternative
 
 + Sono ammesse _soluzioni alternative_ per tutti i livelli di prestazione.
+
 + Al fine di dimostrare il raggiungimento del _livello di prestazione_, il progettista deve impiegare uno dei metodi di @ch_progettazione_metodi.
+
 + In @tab_s09_soluzioni_alternative sono riportate alcune modalità _generalmente accettate_ per la progettazione di soluzioni alternative. Il progettista può comunque impiegare modalità diverse da quelle elencate.
 
 
 #tab-soluzioni-alternative(
   [Accessibilità per mezzi di soccorso antincendio],
   [Sia garantita l'accessibilità protetta per i Vigili del fuoco a tutti i piani dell'attività e la disponibilità in prossimità di attrezzature e dispositivi di protezione per l'operatività antincendio.],
-
   [Pronta disponibilità di agenti estinguenti],
   [Si descriva come gli incendi, specifici dell'ambito considerato, possano essere controllati manualmente, oppure inibiti, controllati o estinti automaticamente, impiegando altre soluzioni impiantistiche o altre procedure operative.],
-
   [Accessibilità protetta per i Vigili del fuoco a tutti i piani dell'attività],
   [Si dimostri che gli accessi ai piani per soccorritori non siano investiti da effetti dell'incendio che determinano condizioni incapacitanti durante l'operatività antincendio.],
-
   [Possibilità di comunicazione affidabile per soccorritori],
   [Si descriva come possa essere garantita la comunicazione affidabile per soccorritori con modalità tecniche o procedurali alternative, nelle specifiche condizioni d'incendio dell'attività.],
   caption: [Modalità progettuali per soluzioni alternative],
@@ -147,16 +147,15 @@
 === Accostabilità dell'autoscala <ch_operativit_antincendio_accostabilit_dellautoscala>
 
 + Per consentire l'intervento dell'autoscala dei Vigili del fuoco, gli accessi all'attività dalla via pubblica devono possedere i requisiti minimi di cui a @tab_accostabilita_autoscala.
+
 + Deve essere assicurata la possibilità d'accostamento agli edifici dell'autoscala sviluppata come nell'@fig_sviluppo_autoscala_posizioni_accessibili ad almeno una finestra o balcone di ogni piano a quota >~#qty("12", "m").
 
 
-#figure(
-  table(
-    columns: 1fr,
-    align: (left + horizon),
-    table.header(
-      th[Larghezza: #qty("3,50", "m"); \\ Altezza libera: #qty("4,00", "m"); \\ Raggio di volta: #qty("13,00", "m"); \\ Pendenza: ≤~#qty("10", "%"); \\ Resistenza al carico: almeno #qty("20", "t"), di cui 8 sull'asse anteriore e 12 sull'asse posteriore con passo #qty("4", "m").],
-    ),
+#tab(
+  columns: 1fr,
+  align: (left + horizon),
+  table.header(
+    th[Larghezza: #qty("3,50", "m"); \\ Altezza libera: #qty("4,00", "m"); \\ Raggio di volta: #qty("13,00", "m"); \\ Pendenza: ≤~10%; \\ Resistenza al carico: almeno #qty("20", "t"), di cui 8 sull'asse anteriore e 12 sull'asse posteriore con passo #qty("4", "m").],
   ),
   caption: [Requisiti minimi accessi all'attività da pubblica via per mezzi di soccorso],
 ) <tab_accostabilita_autoscala>
@@ -165,44 +164,48 @@
 
 + Le porzioni di via d'esodo impiegate come _percorso d'accesso ai piani per soccorritori_ devono avere una larghezza maggiorata di #qty("500", "mm") rispetto a quanto calcolato per le finalità dell'esodo (@ch_esodo), al fine di facilitare l'accesso dei soccorritori in senso contrario all'esodo degli occupanti.
 
-#nota[Ad esempio, la larghezza minima di una scala d'esodo al servizio di 4 piani fuori terra di un'attività con #Rvita pari ad A2 ed #Rbeni pari a 3, impiegata da 90 occupanti, che sia anche percorso d'accesso ai piani per soccorritori, è calcolata come segue: L#sub[v] = 90~p · #qty("3,25", "mm")/p + #qty("500", "mm") = #qty("793", "mm"). Poiché L#sub[v] risulta inferiore al minimo ammesso in @ch_esodo, allora L#sub[v] = #qty("900", "mm").]
+#nota[Ad esempio, la larghezza minima di una scala d'esodo al servizio di 4 piani fuori terra di un'attività con #R_vita pari ad A2 ed #R_beni pari a 3, impiegata da 90 occupanti, che sia anche percorso d'accesso ai piani per soccorritori, è calcolata come segue: $L_v$ = 90~p · #qty("3,25", "mm")/p + #qty("500", "mm") = #qty("793", "mm"). Poiché $L_v$ risulta inferiore al minimo ammesso in @ch_esodo, allora $L_v$ = #qty("900", "mm").]
 
 === Colonna a secco <ch_operativit_antincendio_colonna_a_secco>
 
 + La _colonna a secco_ consente ai Vigili del fuoco di evitare di effettuare stendimenti di tubazioni flessibili lungo i percorsi di accesso e le vie di esodo verticali dell'attività.
+
 + La _colonna a secco_ deve essere progettata, realizzata, esercita e manutenuta a regola d'arte, secondo quanto prescritto dalle specifiche regolamentazioni, dalle norme di buona tecnica e dalle istruzioni fornite dal fabbricante.
+
 + All'estremità esterna di ciascuna colonna a secco deve essere installato un attacco di mandata per autopompa dei Vigili del fuoco.
+
 + In corrispondenza dei singoli piani delle vie d'esodo verticali, deve essere installata una valvola manuale di intercettazione con attacco DN~45, munita del relativo tappo di chiusura. Le valvole in corrispondenza dei piani devono essere facilmente accessibili e protette dagli urti e non devono costituire elemento di ostacolo all'esodo.
+
 + Per la progettazione, realizzazione ed esercizio della _colonna a secco,_ si devono impiegare le indicazioni di cui a @tab_s09_colonna_secco_1.
+
 + Gli attacchi di mandata per autopompa per la colonna a secco devono:
   + essere posizionati in modo che sia consentito il sicuro collegamento della motopompa dei Vigili del fuoco ai dispositivi stessi;
+
   + essere contrassegnati in modo da permettere l'immediata individuazione dei dispositivi mediante cartelli recanti la dicitura di @tab_s09_colonna_secco_2 riportante, solo in presenza di più attacchi per autopompa, la specificazione dell'area servita.
+
 + Le valvole manuali di intercettazione con attacco DN~45 presso i piani dell'attività devono essere contrassegnate mediante cartelli UNI EN ISO~7010-F004.
+
 + La colonna a secco deve essere sottoposta a verifiche periodiche di funzionalità e ad operazioni di manutenzione (@ch_gestione_sicurezza). Le modalità di verifica di funzionalità e le operazioni di manutenzione possono essere ricavate dalle indicazioni applicabili delle norme UNI~10779 e UNI TS~11559.
 
 
-#figure(
-  table(
-    columns: 1fr,
-    align: (left + horizon),
-    table.header(th[Siano adottate le indicazioni della UNI~10779 e di UNI TS~11559, per quanto applicabili.]),
-    [Sia garantito il simultaneo impiego, da parte dei Vigili del fuoco, di non meno di 3 valvole DN~45 (o tutte, se meno di~3) nella posizione idraulicamente più sfavorevole, con una portata minima per ciascuna pari a #qty("120", "l")/min ed una pressione residua alla valvola non minore di #qty("0,2", "MPa").],
-    [Siano previsti dispositivi di sfiato dell'aria, in numero, dimensione e posizione, idonei ad assicurare, in relazione alla caratteristiche plano-altimetriche della tubazione, l'utilizzo in sicurezza dell'installazione.],
-    [Le tubazioni devono essere completamente drenabili.],
-    [Si consideri una pressione dell'alimentazione da autopompa dei Vigili del fuoco pari a #qty("0,8", "MPa").],
-  ),
+#tab(
+  columns: 1fr,
+  align: (left + horizon),
+  table.header(th[Siano adottate le indicazioni della UNI~10779 e di UNI TS~11559, per quanto applicabili.]),
+  [Sia garantito il simultaneo impiego, da parte dei Vigili del fuoco, di non meno di 3 valvole DN~45 (o tutte, se meno di~3) nella posizione idraulicamente più sfavorevole, con una portata minima per ciascuna pari a #qty("120", "l")/min ed una pressione residua alla valvola non minore di #qty("0,2", "MPa").],
+  [Siano previsti dispositivi di sfiato dell'aria, in numero, dimensione e posizione, idonei ad assicurare, in relazione alla caratteristiche plano-altimetriche della tubazione, l'utilizzo in sicurezza dell'installazione.],
+  [Le tubazioni devono essere completamente drenabili.],
+  [Si consideri una pressione dell'alimentazione da autopompa dei Vigili del fuoco pari a #qty("0,8", "MPa").],
   caption: [Indicazioni progettuali per la colonna a secco],
 ) <tab_s09_colonna_secco_1>
 
 
-#figure(
-  table(
-    columns: 1fr,
-    align: (left + horizon),
-    table.header(th[ATTACCO DI MANDATA PER AUTOPOMPA]),
-    [Pressione massima #qty("1,2", "MPa")],
-    [COLONNA A SECCO PER VVF \\ AREA SERVITA: ..................],
-  ),
+#tab(
+  columns: 1fr,
+  align: (left + horizon),
+  table.header(th[ATTACCO DI MANDATA PER AUTOPOMPA]),
+  [Pressione massima #qty("1,2", "MPa")],
+  [COLONNA A SECCO PER VVF \\ AREA SERVITA:~..................],
   caption: [Cartello per colonna a secco],
 ) <tab_s09_colonna_secco_2>
 

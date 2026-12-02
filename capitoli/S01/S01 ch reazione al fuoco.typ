@@ -1,6 +1,5 @@
-#import "../../codicepi-template.typ": (
-  Rvita, nota, qty, ref-num, tab, tab-criteri-attribuzione, tab-livelli-prestazione, tab-soluzioni-alternative, tf, th,
-)
+#import "../../codicepi-template.typ": *
+
 
 == Reazione al fuoco <ch_reazione_al_fuoco>
 
@@ -35,12 +34,12 @@
     [I],
     [Vie d'esodo [1] non ricomprese negli altri criteri di attribuzione.],
     [II],
-    [Vie d'esodo [1] dei compartimenti con profilo di rischio #Rvita in B1.],
+    [Vie d'esodo [1] dei compartimenti con profilo di rischio #R_vita in B1.],
     [III],
-    [Vie d'esodo [1] dei compartimenti con profilo di rischio #Rvita in B2, B3, Cii1, Cii2, Cii3, Ciii1, Ciii2, Ciii3, E1, E2, E3.],
+    [Vie d'esodo [1] dei compartimenti con profilo di rischio #R_vita in B2, B3, Cii1, Cii2, Cii3, Ciii1, Ciii2, Ciii3, E1, E2, E3.],
     [IV],
-    [Vie d'esodo [1] dei compartimenti con profilo di rischio #Rvita in D1, D2.],
-    footer: [[1] Limitatamente a vie d'esodo verticali, percorsi d'esodo (corridoi, atri, filtri, ...) e spazi calmi.],
+    [Vie d'esodo [1] dei compartimenti con profilo di rischio #R_vita in D1, D2.],
+    footer: [[1] Limitatamente a vie d'esodo verticali, percorsi d'esodo (corridoi, atri, filtri,~...) e spazi calmi.],
     caption: [Criteri di attribuzione dei livelli di prestazione alle vie d'esodo dell'attività],
   ) <tab_s01_criteri_attribuzione_livelli_prestazione_1>
 
@@ -49,9 +48,9 @@
     [I],
     [Locali non ricompresi negli altri criteri di attribuzione.],
     [II],
-    [Locali di compartimenti con profilo di rischio #Rvita in B2, B3, Cii1, Cii2, Cii3, Ciii1, Ciii2, Ciii3, E1, E2, E3.],
+    [Locali di compartimenti con profilo di rischio #R_vita in B2, B3, Cii1, Cii2, Cii3, Ciii1, Ciii2, Ciii3, E1, E2, E3.],
     [III],
-    [Locali di compartimenti con profilo di rischio #Rvita in D1, D2.],
+    [Locali di compartimenti con profilo di rischio #R_vita in D1, D2.],
     [IV],
     [Su specifica richiesta del committente, previsti da capitolati tecnici di progetto, richiesti dalla autorità competente per costruzioni destinate ad attività di particolare importanza.],
     caption: [Criteri di attribuzione dei livelli di prestazione ad altri locali dell'attività],
@@ -65,7 +64,7 @@
 
 + Sono esclusi da valutazione dei requisiti di reazione al fuoco i materiali indicati nel @ch_reazione_al_fuoco_esclusione.
 
-+ Indipendentemente dalle soluzioni conformi adottate per i rivestimenti, sono comunque ammessi materiali, installati a parete o a pavimento, compresi nel gruppo di materiali GM4, per una superficie ≤ #qty("5", "%") della superficie lorda interna delle vie d'esodo o dei locali dell'attività (es.~somma delle superfici lorde di soffitto, pareti, pavimento ed aperture del locale).
++ Indipendentemente dalle soluzioni conformi adottate per i rivestimenti, sono comunque ammessi materiali, installati a parete o a pavimento, compresi nel gruppo di materiali GM4, per una superficie ≤ 5% della superficie lorda interna delle vie d'esodo o dei locali dell'attività (es.~somma delle superfici lorde di soffitto, pareti, pavimento ed aperture del locale).
 
 ==== Soluzioni conformi per il livello di prestazione II
 + Si considera soluzione conforme l'impiego di materiali compresi nel gruppo GM3.
@@ -95,7 +94,8 @@
 
 
   + alle classi di reazione al fuoco italiane di cui al DM 26/6/1984; le classi italiane indicate con [Ita] sono quelle minime previste per ciascun livello di prestazione;
-  + alle classi di reazione al fuoco europee attribuibili ai soli prodotti da costruzione, con riferimento al DM 10/3/2005; le classi europee indicate con [EU], esplicitate in classi principali e classi aggiuntive (s, d, a), sono quelle minime previste per ciascun livello di prestazione. Sono ammesse classi di reazione al fuoco caratterizzate da numeri cardinali inferiori a quelli indicati in tabella o da lettere precedenti nell'alfabeto (es.~se è consentita la classe C-s2,d1 sono consentite anche le classi B-s2,d1; C-s1,d1; C-s2,d0 ...).
+
+  + alle classi di reazione al fuoco europee attribuibili ai soli prodotti da costruzione, con riferimento al DM 10/3/2005; le classi europee indicate con [EU], esplicitate in classi principali e classi aggiuntive (s, d, a), sono quelle minime previste per ciascun livello di prestazione. Sono ammesse classi di reazione al fuoco caratterizzate da numeri cardinali inferiori a quelli indicati in tabella o da lettere precedenti nell'alfabeto (es.~se è consentita la classe C-s2,d1 sono consentite anche le classi B-s2,d1; C-s1,d1; C-s2,d0~...).
 
 
 + Il gruppo di materiali GM0 è costituito da tutti i materiali aventi classe 0 di reazione al fuoco italiana o classe A1 di reazione al fuoco europea. Questi materiali sono anche denominati materiali incombustibili.
@@ -238,7 +238,6 @@
       th[Ita],
       th[EU],
       th[Ita],
-
       th[EU],
       th[Ita],
       th[EU],
@@ -257,7 +256,7 @@
     [B-s2,d0],
     [[na]],
     [B-s3,d0],
-    [Raccordi e giunti per condotte di \ ventilazione e riscaldamento (L < #qty("1,5", "m"))],
+    [Raccordi e giunti per condotte di \ ventilazione e riscaldamento ($L < qty("1,5", "m")$)],
     [1],
     [B-s1,d0],
     [1],
@@ -285,7 +284,7 @@
 
       [2] Prestazione di reazione al fuoco richiesta solo quando le canalizzazioni, i cavi elettrici o i cavi di segnale non sono incassati in materiali incombustibili.
 
-      [3] La classificazione aggiuntiva relativa al gocciolamento d0 può essere declassata a d1 in presenza di IRAI di livello di prestazione III oppure qualora la condizione d'uso finale dei cavi sia tale da impedire fisicamente il gocciolamento (es.~posa a pavimento, posa in canalizzazioni non forate, posa su controsoffitti non forati, ...).
+      [3] La classificazione aggiuntiva relativa al gocciolamento d0 può essere declassata a d1 in presenza di IRAI di livello di prestazione III oppure qualora la condizione d'uso finale dei cavi sia tale da impedire fisicamente il gocciolamento (es.~posa a pavimento, posa in canalizzazioni non forate, posa su controsoffitti non forati,~...).
 
       [4] La classe 0 può essere declassata a 1 in presenza di IRAI di livello di prestazione III.
 
@@ -301,13 +300,13 @@
 
 + Se non diversamente indicato o determinato in esito a specifica valutazione del rischio, non è richiesta la verifica dei requisiti di reazione al fuoco dei seguenti materiali:
 
+  + materiali stoccati od oggetto di processi produttivi (es.~beni in deposito, in vendita, in esposizione~...);
 
-  + materiali stoccati od oggetto di processi produttivi (es.~beni in deposito, in vendita, in esposizione ...);
-  + elementi strutturali portanti per i quali sia già richiesta la verifica dei requisiti di resistenza al fuoco;
+  + elementi strutturali portanti per i quali sia già richiesta la verifica dei requisiti di resistenza al fuoco; <item:esclusione_requisiti_portanti>
+
   + materiali protetti con separazioni di classe di resistenza al fuoco almeno K 30 o EI 30.
 
-
-+ Per eventuali rivestimenti ed altri materiali applicati sugli elementi strutturali di cui al comma 1 lettera b rimane comunque obbligatoria la verifica dei requisiti di reazione al fuoco in funzione dei pertinenti livelli di prestazione di reazione al fuoco.
++ Per eventuali rivestimenti ed altri materiali applicati sugli elementi strutturali di cui al @item:esclusione_requisiti_portanti rimane comunque obbligatoria la verifica dei requisiti di reazione al fuoco, in funzione dei pertinenti livelli di prestazione di reazione al fuoco.
 
 === Indicazioni complementari
 
@@ -315,13 +314,16 @@
 
 + Sulle facciate devono essere utilizzati materiali di rivestimento che limitino il rischio di incendio delle facciate stesse nonché la sua propagazione, a causa di un eventuale fuoco avente origine esterna o origine interna, per effetto di fiamme e fumi caldi che fuoriescono da vani, aperture, cavità e interstizi.
 
-+ Si richiama la possibilità di prevedere prestazioni di reazione al fuoco anche per altri materiali (es.~porte, lucernari, pannelli fotovoltaici, ...) laddove la valutazione del rischio ne evidenzi la necessità (es.~percorsi di esodo con presenza rilevante di porte, percorsi di esodo con presenza significativa di lucernari, coperture combustibili sottostanti a pannelli fotovoltaici, ...).
++ Si richiama la possibilità di prevedere prestazioni di reazione al fuoco anche per altri materiali (es.~porte, lucernari, pannelli fotovoltaici,~...) laddove la valutazione del rischio ne evidenzi la necessità (es.~percorsi di esodo con presenza rilevante di porte, percorsi di esodo con presenza significativa di lucernari, coperture combustibili sottostanti a pannelli fotovoltaici,~...).
 
 === Riferimenti
 
 + Si indicano i seguenti riferimenti:
 
   + Commissione europea, Direzione generale per le Imprese e l'industria, _"Construction - Harmonised European Standards"_, documentazione da http://ec.europa.eu/enterprise/sectors/construction/declaration-of-performance
+
   + Decreto del Ministero dell'Interno 10 marzo 2005 _"Classi di reazione al fuoco per i prodotti da costruzione da impiegarsi nelle opere per le quali è prescritto il requisito della sicurezza in caso d'incendio"_;
+
   + Decreto del Ministero dell'Interno 26 giugno 1984 _"Classificazione di reazione al fuoco ed omologazione dei materiali ai fini della prevenzione incendi"_;
+
   + sezione _"Prodotti antincendio sicuri"_ della pagina web: http://www.vigilfuoco.it
