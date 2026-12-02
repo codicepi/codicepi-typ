@@ -1,5 +1,5 @@
 #import "../../codicepi-template.typ": (
-  Rambiente, Rbeni, Rvita, delta-alpha, delta-occ, h, nota, qf, qty, ref-num, t-alpha, tf, th,
+  Rambiente, Rbeni, Rvita, delta-alpha, delta-occ, h, nota, qf, qty, ref-num, t-alpha, tab, tf, th,
 )
 
 
@@ -44,7 +44,7 @@
   + dati pubblicati da fonti autorevoli e condivise,
   + determinazione diretta della curva RHR (_rate of heat release_) relativa ai combustibili effettivamente presenti e nella configurazione in cui si trovano, secondo le indicazioni del @ch_fse_scenari o tramite misure presso _laboratorio di prova_, secondo protocolli sperimentali consolidati.
 
-    #nota[Le definizioni di _RHR_ e di _laboratorio di prova_ sono riportate nel @ch_definizioni. Ad esempio, utili riferimenti per la determinazione sperimentale della curva RHR sono le norme della serie ISO 9705, la norma ISO 24473, la norma ISO 16405, ...]
+    #nota[Le definizioni di _RHR_ e di _laboratorio di prova_ sono riportate nel @ch_definizioni. Ad esempio, utili riferimenti per la determinazione sperimentale della curva RHR sono le norme della serie ISO 9705, la norma ISO 24473, la norma ISO 16405,~...]
 
 + Il valore di #delta-alpha, valutato in assenza di sistemi di controllo dell'incendio, può essere ridotto di un livello se l'attività è servita da misure di controllo dell'incendio di livello di prestazione V (@ch_controllo_incendio).
 
@@ -56,160 +56,207 @@
 
 + Ove non previsto nel presente documento, per i compartimenti aventi #Rvita compreso in Ci1, Ci2, Ci3, possono assumersi a riferimento i livelli di prestazione e le soluzioni progettuali rispettivamente per Cii1, Cii2, Cii3, tenendo conto della maggiore familiarità degli occupanti con l'attività e dello specifico rischio di incendio.
 
-  #figure(
-    table(
-      columns: (auto, auto, 1fr),
-      align: (center + horizon, left + horizon, left + horizon),
-      table.header(th(colspan: 2)[Caratteristiche prevalenti \ degli occupanti #delta-occ], th[Esempi]),
-      [A],
-      [Gli occupanti sono in stato di veglia ed \ hanno familiarità con l'edificio],
-      [Ufficio non aperto al pubblico, scuola, autorimessa privata, centro sportivo privato, attività produttive in genere, depositi, capannoni industriali],
+  #tab(
+    columns: (auto, auto, 1fr),
+    align: (center + horizon, left + horizon, left + horizon),
+    table.header(th(colspan: 2)[Caratteristiche prevalenti \ degli occupanti #delta-occ], th[Esempi]),
+    [A],
+    [Gli occupanti sono in stato di veglia ed \ hanno familiarità con l'edificio],
+    [Ufficio non aperto al pubblico, scuola, autorimessa privata, centro sportivo privato, attività produttive in genere, depositi, capannoni industriali],
 
-      [B],
-      [Gli occupanti sono in stato di veglia e \ non hanno familiarità con l'edificio],
-      [Attività commerciale, autorimessa pubblica, attività espositiva e di pubblico spettacolo, centro congressi, ufficio aperto al pubblico, ristorante, studio medico, ambulatorio medico, centro sportivo pubblico],
+    [B],
+    [Gli occupanti sono in stato di veglia e \ non hanno familiarità con l'edificio],
+    [Attività commerciale, autorimessa pubblica, attività espositiva e di pubblico spettacolo, centro congressi, ufficio aperto al pubblico, ristorante, studio medico, ambulatorio medico, centro sportivo pubblico],
 
-      [C], [Gli occupanti possono essere addormentati: [1]], [],
-      [Ci], [- in attività individuale di lunga durata], [Civile abitazione],
-      [Cii],
-      [- in attività gestita di lunga durata],
-      [Dormitorio, residence, studentato, residenza per persone autosufficienti],
+    [C],
+    [Gli occupanti possono essere addormentati: [1]],
+    [],
+    [Ci],
+    [- in attività individuale di lunga durata],
+    [Civile abitazione],
+    [Cii],
+    [- in attività gestita di lunga durata],
+    [Dormitorio, residence, studentato, residenza per persone autosufficienti],
 
-      [Ciii], [- in attività gestita di breve durata], [Albergo, rifugio alpino],
-      [D],
-      [Gli occupanti ricevono cure mediche],
-      [Degenza ospedaliera, terapia intensiva, sala operatoria, residenza per persone non autosufficienti e con assistenza sanitaria],
+    [Ciii],
+    [- in attività gestita di breve durata],
+    [Albergo, rifugio alpino],
+    [D],
+    [Gli occupanti ricevono cure mediche],
+    [Degenza ospedaliera, terapia intensiva, sala operatoria, residenza per persone non autosufficienti e con assistenza sanitaria],
 
-      [E], [Occupanti in transito], [Stazione ferroviaria, aeroporto, stazione metropolitana],
-      table.footer(
-        tf(colspan: 3)[[1] Quando nel presente documento si usa C la relativa indicazione è valida per Ci, Cii, Ciii]
-      ),
+    [E],
+    [Occupanti in transito],
+    [Stazione ferroviaria, aeroporto, stazione metropolitana],
+    table.footer(
+      tf(colspan: 3)[[1] Quando nel presente documento si usa C la relativa indicazione è valida per Ci, Cii, Ciii],
     ),
     caption: [Caratteristiche prevalenti degli occupanti],
   ) <tab_g03_profili_rischio_rvita_alcune_tipologie_destinazione_d_uso_1>
 
-  #figure(
-    table(
-      columns: (auto, auto, 1fr),
-      align: (center + horizon, center + horizon, left + horizon),
-      table.header(th[#delta-alpha], th[#t-alpha [1]], th[Criteri]),
-      [1],
-      [#qty("600", "s") \ lenta],
-      [Ambiti di attività con carico di incendio specifico #qf ≤ #qty("200", "MJ/m^2"), oppure ove siano presenti prevalentemente materiali o altri combustibili che contribuiscono in modo trascurabile all'incendio.],
+  #tab(
+    columns: (auto, auto, 1fr),
+    align: (center + horizon, center + horizon, left + horizon),
+    table.header(th[#delta-alpha], th[#t-alpha [1]], th[Criteri]),
+    [1],
+    [#qty("600", "s") \ lenta],
+    [Ambiti di attività con carico di incendio specifico #qf ≤ #qty("200", "MJ/m^2"), oppure ove siano presenti prevalentemente materiali o altri combustibili che contribuiscono in modo trascurabile all'incendio.],
 
-      [2],
-      [#qty("300", "s") \ media],
-      [Ambiti di attività ove siano presenti prevalentemente materiali o altri combustibili che contribuiscono in modo moderato all'incendio.],
+    [2],
+    [#qty("300", "s") \ media],
+    [Ambiti di attività ove siano presenti prevalentemente materiali o altri combustibili che contribuiscono in modo moderato all'incendio.],
 
-      [3],
-      [#qty("150", "s") \ rapida],
-      [
-        Ambiti con presenza di significative quantità di materiali plastici impilati, prodotti tessili sintetici, apparecchiature elettriche e elettroniche, materiali combustibili non classificati per reazione al fuoco (@ch_reazione_al_fuoco).
+    [3],
+    [#qty("150", "s") \ rapida],
+    [
+      Ambiti con presenza di significative quantità di materiali plastici impilati, prodotti tessili sintetici, apparecchiature elettriche e elettroniche, materiali combustibili non classificati per reazione al fuoco (@ch_reazione_al_fuoco).
 
-        Ambiti ove avvenga impilamento verticale di significative quantità di materiali combustibili con #qty("3,0", "m") < #h ≤ #qty("5,0", "m") [2].
+      Ambiti ove avvenga impilamento verticale di significative quantità di materiali combustibili con #qty("3,0", "m") < #h ≤ #qty("5,0", "m") [2].
 
-        Stoccaggi classificati HHS3 oppure attività classificate HHP1, secondo la norma UNI EN 12845.
+      Stoccaggi classificati HHS3 oppure attività classificate HHP1, secondo la norma UNI EN 12845.
 
-        Ambiti con impianti tecnologici o di processo che impiegano significative quantità di materiali combustibili.
+      Ambiti con impianti tecnologici o di processo che impiegano significative quantità di materiali combustibili.
 
-        Ambiti con contemporanea presenza di materiali combustibili e lavorazioni pericolose ai fini dell'incendio.
+      Ambiti con contemporanea presenza di materiali combustibili e lavorazioni pericolose ai fini dell'incendio.
+    ],
+
+    [4],
+    [#qty("75", "s") \ ultra-rapida],
+    [
+      Ambiti ove avvenga impilamento verticale di significative quantità di materiali combustibili con #h > #qty("5,0", "m") [2].
+
+      Stoccaggi classificati HHS4 oppure attività classificate HHP2, HHP3 o HHP4, secondo la norma UNI EN 12845.
+
+      Ambiti ove siano presenti o in lavorazione significative quantità di sostanze o miscele pericolose ai fini dell'incendio, oppure materiali plastici cellulari/espansi o schiume combustibili non classificati per la reazione al fuoco.
+    ],
+
+    table.footer(
+      tf(colspan: 3)[
+        A meno di valutazioni più approfondite da parte del progettista (es.~dati di letteratura, misure dirette,~...), si ritengono non significative ai fini della presente classificazione almeno le quantità di materiali nei compartimenti con carico di incendio specifico #qf ≤ #qty("200", "MJ/m^2").
+
+        [1] Velocità caratteristica prevalente di crescita dell'incendio.
+
+        [2] Con #h altezza d'impilamento.
       ],
-
-      [4],
-      [#qty("75", "s") \ ultra-rapida],
-      [
-        Ambiti ove avvenga impilamento verticale di significative quantità di materiali combustibili con #h > #qty("5,0", "m") [2].
-
-        Stoccaggi classificati HHS4 oppure attività classificate HHP2, HHP3 o HHP4, secondo la norma UNI EN 12845.
-
-        Ambiti ove siano presenti o in lavorazione significative quantità di sostanze o miscele pericolose ai fini dell'incendio, oppure materiali plastici cellulari/espansi o schiume combustibili non classificati per la reazione al fuoco.
-      ],
-
-      table.footer(
-        tf(colspan: 3)[
-          A meno di valutazioni più approfondite da parte del progettista (es.~dati di letteratura, misure dirette, ...), si ritengono non significative ai fini della presente classificazione almeno le quantità di materiali nei compartimenti con carico di incendio specifico #qf ≤ #qty("200", "MJ/m^2").
-
-          [1] Velocità caratteristica prevalente di crescita dell'incendio.
-
-          [2] Con #h altezza d'impilamento.
-        ],
-      ),
     ),
     caption: [Velocità caratteristica prevalente di crescita dell'incendio],
   ) <tab_g03_profili_rischio_rvita_alcune_tipologie_destinazione_d_uso_2>
 
-  #figure(
-    table(
-      columns: (auto, 1fr, auto, auto, auto, auto),
-      align: (center + horizon, left + horizon, center + horizon, center + horizon, center + horizon, center + horizon),
-      table.header(
-        th(colspan: 2, rowspan: 2)[Caratteristiche prevalenti \ degli occupanti #delta-occ],
-        th(colspan: 4)[Velocità caratteristica prevalente dell'incendio #delta-alpha],
-        th[1 \ lenta],
-        th[2 \ media],
-        th[3 \ rapida],
-        th[4 \ ultra-rapida],
-      ),
-      [A], [Gli occupanti sono in stato di veglia ed \ hanno familiarità con l'edificio], [A1], [A2], [A3], [A4],
-      [B],
-      [Gli occupanti sono in stato di veglia e \ non hanno familiarità con l'edificio],
-      [B1],
-      [B2],
-      [B3],
-      [Non ammesso \ [1]],
+  #tab(
+    columns: (auto, 1fr, auto, auto, auto, auto),
+    align: (center + horizon, left + horizon, center + horizon, center + horizon, center + horizon, center + horizon),
+    table.header(
+      th(colspan: 2, rowspan: 2)[Caratteristiche prevalenti \ degli occupanti #delta-occ],
+      th(colspan: 4)[Velocità caratteristica prevalente dell'incendio #delta-alpha],
+      th[1 \ lenta],
+      th[2 \ media],
+      th[3 \ rapida],
+      th[4 \ ultra-rapida],
+    ),
+    [A],
+    [Gli occupanti sono in stato di veglia ed \ hanno familiarità con l'edificio],
+    [A1],
+    [A2],
+    [A3],
+    [A4],
+    [B],
+    [Gli occupanti sono in stato di veglia e \ non hanno familiarità con l'edificio],
+    [B1],
+    [B2],
+    [B3],
+    [Non ammesso \ [1]],
 
-      [C], [Gli occupanti possono essere addormentati: [2]], [C1], [C2], [C3], [Non ammesso \ [1]],
-      [Ci], [- in attività individuale di lunga durata], [Ci1], [Ci2], [Ci3], [Non ammesso \ [1]],
-      [Cii], [- in attività gestita di lunga durata], [Cii1], [Cii2], [Cii3], [Non ammesso \ [1]],
-      [Ciii], [- in attività gestita di breve durata], [Ciii1], [Ciii2], [Ciii3], [Non ammesso \ [1]],
-      [D], [Gli occupanti ricevono cure mediche], [D1], [D2], [Non ammesso \ [1]], [Non ammesso],
-      [E], [Occupanti in transito], [E1], [E2], [E3], [Non ammesso \ [1]],
-      table.footer(
-        tf(colspan: 6)[
-          [1] Per raggiungere un valore ammesso, #delta-alpha può essere ridotto di un livello come specificato nel comma 3 del @ch_profili_di_rischio_vita_determinazione.
+    [C],
+    [Gli occupanti possono essere addormentati: [2]],
+    [C1],
+    [C2],
+    [C3],
+    [Non ammesso \ [1]],
+    [Ci],
+    [- in attività individuale di lunga durata],
+    [Ci1],
+    [Ci2],
+    [Ci3],
+    [Non ammesso \ [1]],
+    [Cii],
+    [- in attività gestita di lunga durata],
+    [Cii1],
+    [Cii2],
+    [Cii3],
+    [Non ammesso \ [1]],
+    [Ciii],
+    [- in attività gestita di breve durata],
+    [Ciii1],
+    [Ciii2],
+    [Ciii3],
+    [Non ammesso \ [1]],
+    [D],
+    [Gli occupanti ricevono cure mediche],
+    [D1],
+    [D2],
+    [Non ammesso \ [1]],
+    [Non ammesso],
+    [E],
+    [Occupanti in transito],
+    [E1],
+    [E2],
+    [E3],
+    [Non ammesso \ [1]],
+    table.footer(
+      tf(colspan: 6)[
+        [1] Per raggiungere un valore ammesso, #delta-alpha può essere ridotto di un livello come specificato nel comma 3 del @ch_profili_di_rischio_vita_determinazione.
 
-          [2] Quando nel presente documento si usa il valore C1 la relativa indicazione è valida per Ci1, Cii1 e Ciii1. Se si usa C2 l'indicazione è valida per Ci2, Cii2 e Ciii2. Se si usa C3 l'indicazione è valida per Ci3, Cii3 e Ciii3.
-        ],
-        // FIXME
-      ),
+        [2] Quando nel presente documento si usa il valore C1 la relativa indicazione è valida per Ci1, Cii1 e Ciii1. Se si usa C2 l'indicazione è valida per Ci2, Cii2 e Ciii2. Se si usa C3 l'indicazione è valida per Ci3, Cii3 e Ciii3.
+      ],
+      // FIXME
     ),
     caption: [Determinazione di #Rvita],
   ) <tab_g03_profili_rischio_rvita_alcune_tipologie_destinazione_d_uso_3>
 
-  #figure(
-    table(
-      columns: (1fr, auto),
-      align: (left + horizon, center + horizon),
-      table.header(th[Tipologie di destinazione d'uso], th[#Rvita]),
-      [Palestra scolastica], [A1],
-      [Autorimessa privata], [A2],
-      [Ufficio non aperto al pubblico, sala mensa, aula scolastica, sala riunioni aziendale, archivio, deposito librario, centro sportivo privato],
-      [A2-A3],
+  #tab(
+    columns: (1fr, auto),
+    align: (left + horizon, center + horizon),
+    table.header(th[Tipologie di destinazione d'uso], th[#Rvita]),
+    [Palestra scolastica],
+    [A1],
+    [Autorimessa privata],
+    [A2],
+    [Ufficio non aperto al pubblico, sala mensa, aula scolastica, sala riunioni aziendale, archivio, deposito librario, centro sportivo privato],
+    [A2-A3],
 
-      [Attività commerciale non aperta al pubblico (es.~all'ingrosso, ...)], [A2-A4],
-      [Laboratorio scolastico, sala server], [A3],
-      [Attività produttive, attività artigianali, impianti di processo, laboratorio di ricerca, magazzino, officina meccanica],
-      [A1-A4],
+    [Attività commerciale non aperta al pubblico (es.~all'ingrosso,~...)],
+    [A2-A4],
+    [Laboratorio scolastico, sala server],
+    [A3],
+    [Attività produttive, attività artigianali, impianti di processo, laboratorio di ricerca, magazzino, officina meccanica],
+    [A1-A4],
 
-      [Depositi sostanze o miscele pericolose], [A4],
-      [Galleria d'arte, sala d'attesa, ristorante, studio medico, ambulatorio medico], [B1-B2],
-      [Autorimessa pubblica], [B2],
-      [Ufficio aperto al pubblico, centro sportivo pubblico, sala conferenze aperta al pubblico, discoteca, museo, teatro, cinema, locale di trattenimento, area lettura di biblioteca, attività espositiva, autosalone],
-      [B2-B3],
+    [Depositi sostanze o miscele pericolose],
+    [A4],
+    [Galleria d'arte, sala d'attesa, ristorante, studio medico, ambulatorio medico],
+    [B1-B2],
+    [Autorimessa pubblica],
+    [B2],
+    [Ufficio aperto al pubblico, centro sportivo pubblico, sala conferenze aperta al pubblico, discoteca, museo, teatro, cinema, locale di trattenimento, area lettura di biblioteca, attività espositiva, autosalone],
+    [B2-B3],
 
-      [Attività commerciale aperta al pubblico (es.~al dettaglio, ...)], [B2-B4 [1]],
-      [Civile abitazione], [Ci2-Ci3],
-      [Dormitorio, residence, studentato, residenza per persone autosufficienti], [Cii2-Cii3],
-      [Camera d'albergo], [Ciii2-Ciii3],
-      [Degenza ospedaliera, terapia intensiva, sala operatoria, residenza per persone non autosufficienti e con assistenza sanitaria],
-      [D2],
+    [Attività commerciale aperta al pubblico (es.~al dettaglio,~...)],
+    [B2-B4 [1]],
+    [Civile abitazione],
+    [Ci2-Ci3],
+    [Dormitorio, residence, studentato, residenza per persone autosufficienti],
+    [Cii2-Cii3],
+    [Camera d'albergo],
+    [Ciii2-Ciii3],
+    [Degenza ospedaliera, terapia intensiva, sala operatoria, residenza per persone non autosufficienti e con assistenza sanitaria],
+    [D2],
 
-      [Stazione ferroviaria, aeroporto, stazione metropolitana], [E2],
-      table.footer(
-        tf(colspan: 2)[
-          [1] Per raggiungere un valore ammesso fra quelli indicati alla @tab_g03_profili_rischio_rvita_alcune_tipologie_destinazione_d_uso_3, #delta-alpha può essere ridotto di un livello come specificato nel comma 3 del @ch_profili_di_rischio_vita_determinazione.
-        ],
-      ),
+    [Stazione ferroviaria, aeroporto, stazione metropolitana],
+    [E2],
+    table.footer(
+      tf(colspan: 2)[
+        [1] Per raggiungere un valore ammesso fra quelli indicati alla @tab_g03_profili_rischio_rvita_alcune_tipologie_destinazione_d_uso_3, #delta-alpha può essere ridotto di un livello come specificato nel comma 3 del @ch_profili_di_rischio_vita_determinazione.
+      ],
     ),
     caption: [Profilo di rischio #Rvita per alcune tipologie di destinazione d'uso],
   ) <tab_g03_profili_rischio_rvita_alcune_tipologie_destinazione_d_uso_4>
@@ -229,20 +276,24 @@
 
 + La @tab_profilo_rischio_rbeni guida il progettista nella determinazione del profilo di rischio #Rbeni.
 
-  #figure(
-    table(
-      columns: (5.5cm, 2cm, 4.25cm, 4.25cm),
-      align: (center + horizon, center + horizon, center + horizon, center + horizon),
-      table.header(
-        table.cell(colspan: 2, fill: rgb("#dddddd"))[],
-        th(colspan: 2)[Attività o ambito vincolato],
-        table.cell(colspan: 2, fill: rgb("#dddddd"))[],
-        th[No],
-        th[Sì],
-      ),
-      th(rowspan: 2)[Attività o ambito \ strategico], [No], [$"R"_"beni" = 1$], [$"R"_"beni" = 2$],
-      [Sì], [$"R"_"beni" = 3$], [$"R"_"beni" = 4$],
-    ), // FIXME No/Sì in grigio
+  #tab(
+    columns: (5.5cm, 2cm, 4.25cm, 4.25cm),
+    align: (center + horizon, center + horizon, center + horizon, center + horizon),
+    table.header(
+      table.cell(colspan: 2, rowspan: 2)[],
+      th(colspan: 2)[Attività o ambito vincolato],
+      // table.cell(colspan: 2)[],
+      th[No],
+      th[Sì],
+    ),
+    th(rowspan: 2)[Attività o ambito \ strategico],
+    th[No],
+    [$"R"_"beni" = 1$],
+    [$"R"_"beni" = 2$],
+    th[Sì],
+    [$"R"_"beni" = 3$],
+    [$"R"_"beni" = 4$],
+    // FIXME No/Sì in grigio
     caption: [Determinazione di #Rbeni],
   ) <tab_profilo_rischio_rbeni>
 
@@ -262,7 +313,7 @@
 
 
   + negli ambiti protetti da impianti o sistemi automatici di completa estinzione dell'incendio (@ch_controllo_incendio) a _disponibilità superiore_;
-  + nelle attività civili (es.~strutture sanitarie, scolastiche, alberghiere, ...).
+  + nelle attività civili (es.~strutture sanitarie, scolastiche, alberghiere,~...).
 
 
 + Le operazioni di soccorso condotte dal Corpo nazionale dei Vigili del fuoco sono escluse dalla valutazione di cui al comma 1.

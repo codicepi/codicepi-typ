@@ -1,4 +1,4 @@
-#import "../../codicepi-template.typ": Rambiente, Rbeni, Rvita, nota, ref-num, ref-title, th
+#import "../../codicepi-template.typ": Rambiente, Rbeni, Rvita, nota, ref-num, ref-title, tab, th
 
 
 == Progettazione per la sicurezza antincendio <ch_progettazione>
@@ -84,7 +84,7 @@
 
   + _scopo della progettazione_: si descrive qualitativamente e quantitativamente l'attività ed il suo funzionamento, al fine di chiarire lo scopo della progettazione;
 
-    #nota[Ad esempio, la descrizione dell'attività può comprendere: localizzazione e contesto, finalità, vincoli, struttura organizzativa e responsabilità, tipologia e quantità di occupanti, processi produttivi, opere da costruzione, impianti, tipologia e quantità di materiali stoccati o impiegati, ...]
+    #nota[Ad esempio, la descrizione dell'attività può comprendere: localizzazione e contesto, finalità, vincoli, struttura organizzativa e responsabilità, tipologia e quantità di occupanti, processi produttivi, opere da costruzione, impianti, tipologia e quantità di materiali stoccati o impiegati,~...]
 
   + _obiettivi di sicurezza_: sono esplicitati gli obiettivi di sicurezza della progettazione previsti al @ch_progettazione_obiettivi, applicabili all'attività;
 
@@ -119,11 +119,11 @@
 
   + individuazione dei pericoli d'incendio;
 
-    #nota[Ad esempio, si valutano: sorgenti d'innesco, materiali combustibili o infiammabili, carico incendio, interazione inneschi-combustibili, eventuali quantitativi rilevanti di miscele o sostanze pericolose, lavorazioni pericolose ai fini dell'incendio o dell'esplosione, possibile formazione di atmosfere esplosive, ...]
+    #nota[Ad esempio, si valutano: sorgenti d'innesco, materiali combustibili o infiammabili, carico incendio, interazione inneschi-combustibili, eventuali quantitativi rilevanti di miscele o sostanze pericolose, lavorazioni pericolose ai fini dell'incendio o dell'esplosione, possibile formazione di atmosfere esplosive,~...]
 
   + descrizione del contesto e dell'ambiente nei quali i pericoli sono inseriti;
 
-    #nota[Si indicano ad esempio: condizioni di accessibilità e viabilità, layout aziendale, distanziamenti, separazioni, isolamento, caratteristiche degli edifici, tipologia edilizia, complessità geometrica, volumetria, superfici, altezza, piani interrati, articolazione plano-volumetrica, compartimentazione, aerazione, ventilazione e superfici utili allo smaltimento di fumi e di calore, ...]
+    #nota[Si indicano ad esempio: condizioni di accessibilità e viabilità, layout aziendale, distanziamenti, separazioni, isolamento, caratteristiche degli edifici, tipologia edilizia, complessità geometrica, volumetria, superfici, altezza, piani interrati, articolazione plano-volumetrica, compartimentazione, aerazione, ventilazione e superfici utili allo smaltimento di fumi e di calore,~...]
 
   + determinazione di quantità e tipologia degli occupanti esposti al rischio d'incendio;
   + individuazione dei beni esposti al rischio d'incendio;
@@ -138,9 +138,9 @@
 
 + Dopo aver valutato il rischio d'incendio per l'attività, il progettista attribuisce le seguenti tre tipologie di _profili di rischio_:
 
-  #Rvita, _profilo di rischio_ relativo alla salvaguardia della vita umana;
-  #Rbeni, _profilo di rischio_ relativo alla salvaguardia dei _beni economici_;
-  #Rambiente, _profilo di rischio_ relativo alla tutela dell'_ambiente_ dagli effetti dell'incendio.
+  - #Rvita, _profilo di rischio_ relativo alla salvaguardia della vita umana;
+  - #Rbeni, _profilo di rischio_ relativo alla salvaguardia dei _beni economici_;
+  - #Rambiente, _profilo di rischio_ relativo alla tutela dell'_ambiente_ dagli effetti dell'incendio.
 
   #nota[I profili di rischio sono _indicatori speditivi_ e _sintetici_ della tipologia di rischio presente negli ambiti dell'attività e non sono sostitutivi della dettagliata valutazione del rischio d'incendio condotta dal progettista secondo le indicazioni del @ch_progettazione_valutazione_rischio.]
 
@@ -155,7 +155,7 @@
 
 + Nel presente documento le _misure antincendio_ di prevenzione, di protezione e gestionali, di cui al comma~1, sono raggruppate in modo omogeneo nei capitoli compresi nella sezione Strategia antincendio.
 
-+ Per ciascuna _misura antincendio_ sono previsti diversi _livelli di prestazione_, graduati in funzione della complessità crescente delle prestazioni previste ed identificati da numero romano (es.~I, II, III, ...)
++ Per ciascuna _misura antincendio_ sono previsti diversi _livelli di prestazione_, graduati in funzione della complessità crescente delle prestazioni previste ed identificati da numero romano (es.~I, II, III,~...)
 
 + Il progettista applica all'attività tutte le _misure antincendio_, stabilendo per ciascuna i relativi _livelli di prestazione_ in funzione degli _obiettivi di sicurezza_ da raggiungere e della _valutazione del rischio_ dell'attività.
 
@@ -165,7 +165,7 @@
 
 + Ciascun capitolo della sezione Strategia antincendio fornisce al progettista i criteri di attribuzione dei _livelli di prestazione_ alle _misure antincendio_.
 
-+ Qualora disponibili, nelle pertinenti _regole tecniche verticali_ possono essere definiti alcuni dei _livelli di prestazione_ che il progettista è tenuto ad attribuire all'attività in funzione delle sue caratteristiche (es.~numero degli occupanti, quota dei piani, quantità di sostanze e miscele pericolose, ...).
++ Qualora disponibili, nelle pertinenti _regole tecniche verticali_ possono essere definiti alcuni dei _livelli di prestazione_ che il progettista è tenuto ad attribuire all'attività in funzione delle sue caratteristiche (es.~numero degli occupanti, quota dei piani, quantità di sostanze e miscele pericolose,~...).
 
 + Per ogni _misura antincendio_, il progettista può attribuire _livelli di prestazione_ differenti da quelli proposti nel presente documento.
 
@@ -222,37 +222,35 @@
   + la _verifica delle soluzioni alternative_ al fine di dimostrare il raggiungimento del collegato _livello di prestazione_ (@ch_progettazione_soluzioni_alternative);
   + la _verifica del livello di prestazione_ attribuito alle _misure antincendio_ al fine di dimostrare il raggiungimento dei pertinenti obiettivi di sicurezza antincendio (@ch_progettazione_livelli_prestazione).
 
-  #figure(
-    table(
-      columns: (1fr, 3fr),
-      align: (left + horizon, left + horizon),
-      table.header(th[Metodi], th[Descrizione e limiti d'applicazione]),
-      [Applicazione di norme o documenti tecnici],
-      [Il _progettista_ applica norme o documenti tecnici adottati da organismi europei o internazionali, riconosciuti nel settore della sicurezza antincendio. Tale applicazione, fatti salvi gli obblighi connessi all'impiego di prodotti soggetti a normativa comunitaria di armonizzazione e alla regolamentazione nazionale, deve essere attuata nella sua completezza, ricorrendo a soluzioni, configurazioni e componenti richiamati nelle norme o nei documenti tecnici impiegati, evidenziandone specificatamente l'idoneità, per ciascuna configurazione considerata, in relazione ai profili di rischio dell'attività.],
+  #tab(
+    columns: (1fr, 3fr),
+    align: (left + horizon, left + horizon),
+    table.header(th[Metodi], th[Descrizione e limiti d'applicazione]),
+    [Applicazione di norme o documenti tecnici],
+    [Il _progettista_ applica norme o documenti tecnici adottati da organismi europei o internazionali, riconosciuti nel settore della sicurezza antincendio. Tale applicazione, fatti salvi gli obblighi connessi all'impiego di prodotti soggetti a normativa comunitaria di armonizzazione e alla regolamentazione nazionale, deve essere attuata nella sua completezza, ricorrendo a soluzioni, configurazioni e componenti richiamati nelle norme o nei documenti tecnici impiegati, evidenziandone specificatamente l'idoneità, per ciascuna configurazione considerata, in relazione ai profili di rischio dell'attività.],
 
-      [Soluzioni progettuali che prevedono l'impiego di prodotti o tecnologie di tipo innovativo],
-      [
-        L'impiego di prodotti o tecnologie di tipo _innovativo_, frutto della evoluzione tecnologica, è consentito in tutti i casi in cui l'idoneità all'impiego possa essere attestata dal _professionista antincendio_, in sede di verifica ed analisi sulla base di una valutazione del rischio connessa all'impiego dei medesimi prodotti o tecnologie, supportata da pertinenti certificazioni di prova riferite a:
+    [Soluzioni progettuali che prevedono l'impiego di prodotti o tecnologie di tipo innovativo],
+    [
+      L'impiego di prodotti o tecnologie di tipo _innovativo_, frutto della evoluzione tecnologica, è consentito in tutti i casi in cui l'idoneità all'impiego possa essere attestata dal _professionista antincendio_, in sede di verifica ed analisi sulla base di una valutazione del rischio connessa all'impiego dei medesimi prodotti o tecnologie, supportata da pertinenti certificazioni di prova riferite a:
 
-        - norme o specifiche di prova nazionali;
-        - norme o specifiche di prova internazionali;
-        - specifiche di prova adottate da laboratori a tale fine autorizzati.
-      ],
+      - norme o specifiche di prova nazionali;
+      - norme o specifiche di prova internazionali;
+      - specifiche di prova adottate da laboratori a tale fine autorizzati.
+    ],
 
-      [Ingegneria della sicurezza antincendio],
-      [Il _professionista antincendio_ applica i metodi dell'ingegneria della sicurezza antincendio, secondo procedure, ipotesi e limiti indicati in particolare nei Capitoli #ref-num(<ch_fse>), #ref-num(<ch_fse_scenari>) e #ref-num(<ch_fse_vita>) oppure in base a principi tecnico-scientifici riconosciuti a livello nazionale o internazionale.],
+    [Ingegneria della sicurezza antincendio],
+    [Il _professionista antincendio_ applica i metodi dell'ingegneria della sicurezza antincendio, secondo procedure, ipotesi e limiti indicati in particolare nei Capitoli #ref-num(<ch_fse>), #ref-num(<ch_fse_scenari>) e #ref-num(<ch_fse_vita>) oppure in base a principi tecnico-scientifici riconosciuti a livello nazionale o internazionale.],
 
-      [Prove sperimentali],
-      [
-        Il _professionista antincendio_ esegue prove sperimentali in scala reale o in scala adeguatamente rappresentativa, finalizzata a riprodurre ed analizzare dal vero i fenomeni (es.~chimico-fisici e termodinamici, esodo degli occupanti, ...) che caratterizzano la problematica oggetto di valutazione avente influenza sugli obiettivi di prevenzione incendi.
+    [Prove sperimentali],
+    [
+      Il _professionista antincendio_ esegue prove sperimentali in scala reale o in scala adeguatamente rappresentativa, finalizzata a riprodurre ed analizzare dal vero i fenomeni (es.~chimico-fisici e termodinamici, esodo degli occupanti,~...) che caratterizzano la problematica oggetto di valutazione avente influenza sugli obiettivi di prevenzione incendi.
 
-        Le prove sperimentali sono condotte secondo protocolli standardizzati oppure condivisi con la Direzione centrale per la prevenzione e la sicurezza tecnica del Corpo nazionale dei Vigili del fuoco. // FIXME indent???
+      Le prove sperimentali sono condotte secondo protocolli standardizzati oppure condivisi con la Direzione centrale per la prevenzione e la sicurezza tecnica del Corpo nazionale dei Vigili del fuoco. // FIXME indent???
 
-        Le prove sono svolte alla presenza di rappresentanza qualificata del Corpo nazionale dei Vigili del fuoco, su richiesta del responsabile dell'attività.
+      Le prove sono svolte alla presenza di rappresentanza qualificata del Corpo nazionale dei Vigili del fuoco, su richiesta del responsabile dell'attività.
 
-        Le prove devono essere opportunamente documentate. In particolare i rapporti di prova dovranno definire in modo dettagliato le ipotesi di prova ed i limiti d'utilizzo dei risultati. Tali rapporti di prova, ivi compresi filmati o altri dati monitorati durante la prova, sono messi a disposizione del Corpo nazionale dei Vigili del fuoco.
-      ],
-    ),
+      Le prove devono essere opportunamente documentate. In particolare i rapporti di prova dovranno definire in modo dettagliato le ipotesi di prova ed i limiti d'utilizzo dei risultati. Tali rapporti di prova, ivi compresi filmati o altri dati monitorati durante la prova, sono messi a disposizione del Corpo nazionale dei Vigili del fuoco.
+    ],
     caption: [Metodi di progettazione della sicurezza antincendio],
   ) <tab_metodi_progettazione_sicurezza_antincendio>
 
@@ -260,14 +258,12 @@
 
 + Per la verifica di _soluzioni in deroga_ (@ch_progettazione_soluzioni_in_deroga), al fine di dimostrare il raggiungimento dei pertinenti obiettivi di prevenzione incendi indicati al @ch_progettazione_obiettivi, il _professionista antincendio_ può impiegare i metodi per la progettazione della sicurezza antincendio di cui alla @tab_metodi_progettazione_sicurezza_antincendio ed i metodi aggiuntivi della @tab_metodi_aggiuntivi_progettazione_sicurezza_antincendi.
 
-  #figure(
-    table(
-      columns: (1fr, 3fr),
-      align: (left + horizon, left + horizon),
-      table.header(th[Metodi], th[Descrizione e limiti d'applicazione]),
-      [Analisi e progettazione secondo giudizio esperto],
-      [L'analisi secondo giudizio esperto è fondata sui principi generali di prevenzione incendi e sul bagaglio di conoscenze del _professionista antincendio_, esperto del settore della sicurezza antincendio.],
-    ),
+  #tab(
+    columns: (1fr, 3fr),
+    align: (left + horizon, left + horizon),
+    table.header(th[Metodi], th[Descrizione e limiti d'applicazione]),
+    [Analisi e progettazione secondo giudizio esperto],
+    [L'analisi secondo giudizio esperto è fondata sui principi generali di prevenzione incendi e sul bagaglio di conoscenze del _professionista antincendio_, esperto del settore della sicurezza antincendio.],
     caption: [Metodi aggiuntivi di progettazione della sicurezza antincendio],
   ) <tab_metodi_aggiuntivi_progettazione_sicurezza_antincendi>
 
@@ -277,15 +273,15 @@
 
   + l'_appropriatezza_ degli obiettivi di sicurezza antincendio perseguiti, delle ipotesi di base, dei dati d'ingresso, dei metodi, dei modelli, degli strumenti normativi selezionati ed impiegati a supporto della progettazione antincendio;
 
-    #nota[Ad esempio: appropriata applicazione delle soluzioni conformi, ...]
+    #nota[Ad esempio: appropriata applicazione delle soluzioni conformi,~...]
 
   + la _corrispondenza_ delle misure di prevenzione incendi agli obiettivi di sicurezza perseguiti secondo le indicazioni del presente documento. // FIXME
 
-    #nota[Ad esempio: previsione di adeguato sistema di vie d'esodo per soddisfare l'obiettivo di sicurezza della vita umana, ...]
+    #nota[Ad esempio: previsione di adeguato sistema di vie d'esodo per soddisfare l'obiettivo di sicurezza della vita umana,~...]
 
   + la _correttezza_ nell'applicazione di metodi, modelli e strumenti normativi.
 
-    #nota[Ad esempio: assenza di grossolani errori di calcolo, corrispondenza tra i risultati numerici dei calcoli e le effettive misure antincendio, ...]
+    #nota[Ad esempio: assenza di grossolani errori di calcolo, corrispondenza tra i risultati numerici dei calcoli e le effettive misure antincendio,~...]
 
 + Il progettista assume _piena responsabilità_ in merito alla _valutazione del rischio d'incendio_ riportata nella documentazione progettuale relativa all'attività.
 
@@ -307,7 +303,7 @@
 
 + I parametri impiegati per la progettazione degli impianti sono individuati dai soggetti responsabili della valutazione del rischio di incendio e della progettazione. I responsabili dell'attività in cui sono installati gli impianti hanno l'obbligo di mantenere le condizioni che sono state valutate per l'individuazione dei predetti parametri di progetto.
 
-  #nota[La variazione delle condizioni di esercizio (es.~diversa tipologia delle merci stoccate, aumento della altezza di impilamento, introduzione di processi pericolosi ai fini dell'incendio, ...) potrebbe degradare la prestazione di protezione dell'impianto, pertanto al variare delle condizioni di esercizio dell'ambito protetto è necessario verificare se l'impianto risulta essere ancora efficace per la protezione richiesta.]
+  #nota[La variazione delle condizioni di esercizio (es.~diversa tipologia delle merci stoccate, aumento della altezza di impilamento, introduzione di processi pericolosi ai fini dell'incendio,~...) potrebbe degradare la prestazione di protezione dell'impianto, pertanto al variare delle condizioni di esercizio dell'ambito protetto è necessario verificare se l'impianto risulta essere ancora efficace per la protezione richiesta.]
 
 + Ai fini della valutazione del progetto antincendio dell'attività, prevista dalla normativa vigente, gli impianti devono essere documentati dalla _specifica dell'impianto_ che si intende installare o modificare sostanzialmente. La specifica dell'impianto deve essere a firma di _tecnico abilitato_ nel caso di cui al comma 2 o di _professionista antincendio_ nel caso di cui al comma 3.
 
@@ -323,17 +319,17 @@
 
   + migliore _affidabilità_,
 
-    #nota[Ad esempio, grazie a componenti con minor rateo di guasto, ridondanza delle fonti di alimentazione elettrica, di estinguente, di componenti critici, inserimento di accorgimenti per la riduzione degli errori umani, protezioni specifiche dagli effetti dell'incendio, ...]
+    #nota[Ad esempio, grazie a componenti con minor rateo di guasto, ridondanza delle fonti di alimentazione elettrica, di estinguente, di componenti critici, inserimento di accorgimenti per la riduzione degli errori umani, protezioni specifiche dagli effetti dell'incendio,~...]
 
   + maggiore _manutenibilità_ e _supporto logistico della manutenzione_.
 
-    #nota[Ad esempio, tramite riduzione dei tempi di ripristino dei guasti, programmazione delle manutenzioni per settori dell'impianto, controlli e prove periodiche, ...]
+    #nota[Ad esempio, tramite riduzione dei tempi di ripristino dei guasti, programmazione delle manutenzioni per settori dell'impianto, controlli e prove periodiche,~...]
 
   #nota[Utile riferimento per ispezione, test e manutenzione degli impianti di protezione attiva è rappresentato dalla norma NFPA 25.]
 
 + Al fine di mantenere il livello di sicurezza assicurato all'attività, per sistemi o impianti a disponibilità superiore deve essere prevista la gestione degli _stati degradati_ o dello _stato di indisponibilità_ del sistema.
 
-  #nota[Ad esempio, tramite limitazione della severità degli stati degradati, misure gestionali compensative, condizioni o limitazioni d'esercizio dell'attività, ...]
+  #nota[Ad esempio, tramite limitazione della severità degli stati degradati, misure gestionali compensative, condizioni o limitazioni d'esercizio dell'attività,~...]
 
 + Se nel presente documento non è richiesta disponibilità superiore, non sono dovute specifiche valutazioni per i sistemi o gli impianti realizzati secondo la regola dell'arte.
 
