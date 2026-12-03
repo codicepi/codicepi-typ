@@ -57,6 +57,7 @@
   + determinazione diretta della curva RHR (_rate of heat release_) relativa ai combustibili effettivamente presenti e nella configurazione in cui si trovano, secondo le indicazioni del @ch_fse_scenari o tramite misure presso _laboratorio di prova_, secondo protocolli sperimentali consolidati.
 
     #nota[Le definizioni di _RHR_ e di _laboratorio di prova_ sono riportate nel @ch_definizioni. Ad esempio, utili riferimenti per la determinazione sperimentale della curva RHR sono le norme della serie ISO 9705, la norma ISO 24473, la norma ISO 16405,~...]
+    #nota[Le definizioni di _RHR_ e di _laboratorio di prova_ sono riportate nel @ch_definizioni. Ad esempio, utili riferimenti per la determinazione sperimentale della curva RHR sono le norme della serie ISO 9705, la norma ISO 24473, la norma ISO 16405,~...]
 
 + Il valore di #delta_alpha, valutato in assenza di sistemi di controllo dell'incendio, può essere ridotto di un livello se l'attività è servita da misure di controllo dell'incendio di livello di prestazione V (@ch_controllo_incendio). <item:riduzione_delta_alpha>
 
@@ -118,7 +119,9 @@
       Ambiti ove avvenga impilamento verticale di significative quantità di materiali combustibili con $qty("3,0", "m") < h ≤ qty("5,0", "m")$ [2].
 
       Stoccaggi classificati HHS3 oppure attività classificate HHP1, secondo la norma UNI EN 12845.
+      Stoccaggi classificati HHS3 oppure attività classificate HHP1, secondo la norma UNI EN 12845.
 
+      Ambiti con impianti tecnologici o di processo che impiegano significative quantità di materiali combustibili.
       Ambiti con impianti tecnologici o di processo che impiegano significative quantità di materiali combustibili.
 
       Ambiti con contemporanea presenza di materiali combustibili e lavorazioni pericolose ai fini dell'incendio.
@@ -129,6 +132,7 @@
       Ambiti ove avvenga impilamento verticale di significative quantità di materiali combustibili con $h > qty("5,0", "m")$ [2].
 
       Stoccaggi classificati HHS4 oppure attività classificate HHP2, HHP3 o HHP4, secondo la norma UNI EN 12845.
+      Stoccaggi classificati HHS4 oppure attività classificate HHP2, HHP3 o HHP4, secondo la norma UNI EN 12845.
 
       Ambiti ove siano presenti o in lavorazione significative quantità di sostanze o miscele pericolose ai fini dell'incendio, oppure materiali plastici cellulari/espansi o schiume combustibili non classificati per la reazione al fuoco.
     ],
@@ -136,6 +140,7 @@
       tf(colspan: 3)[
         A meno di valutazioni più approfondite da parte del progettista (es.~dati di letteratura, misure dirette,~...), si ritengono non significative ai fini della presente classificazione almeno le quantità di materiali nei compartimenti con carico di incendio specifico $#q_f ≤ qty("200", "MJ/m^2")$.
 
+        [1] Velocità caratteristica prevalente di crescita dell'incendio.
         [1] Velocità caratteristica prevalente di crescita dell'incendio.
 
         [2] Con h altezza d'impilamento.

@@ -278,7 +278,10 @@
       Le prove sperimentali sono condotte secondo protocolli standardizzati oppure condivisi con la Direzione centrale per la prevenzione e la sicurezza tecnica del Corpo nazionale dei Vigili del fuoco.
 
       Le prove sono svolte alla presenza di rappresentanza qualificata del Corpo nazionale dei Vigili del fuoco, su richiesta del responsabile dell'attività.
+      Le prove sono svolte alla presenza di rappresentanza qualificata del Corpo nazionale dei Vigili del fuoco, su richiesta del responsabile dell'attività.
 
+      Le prove devono essere opportunamente documentate. In particolare i rapporti di prova dovranno definire in modo dettagliato le ipotesi di prova ed i limiti d'utilizzo dei risultati. Tali rapporti di prova, ivi compresi filmati o altri dati monitorati durante la prova, sono messi a disposizione del Corpo nazionale dei Vigili del fuoco.
+    ],
       Le prove devono essere opportunamente documentate. In particolare i rapporti di prova dovranno definire in modo dettagliato le ipotesi di prova ed i limiti d'utilizzo dei risultati. Tali rapporti di prova, ivi compresi filmati o altri dati monitorati durante la prova, sono messi a disposizione del Corpo nazionale dei Vigili del fuoco.
     ],
     caption: [Metodi di progettazione della sicurezza antincendio],
@@ -288,6 +291,12 @@
 
 + Per la verifica di _soluzioni in deroga_ (@ch_progettazione_soluzioni_in_deroga), al fine di dimostrare il raggiungimento dei pertinenti obiettivi di prevenzione incendi indicati al @ch_progettazione_obiettivi, il _professionista antincendio_ può impiegare i metodi per la progettazione della sicurezza antincendio di cui alla @tab_metodi_progettazione_sicurezza_antincendio ed i metodi aggiuntivi della @tab_metodi_aggiuntivi_progettazione_sicurezza_antincendi.
 
+  #tab(
+    columns: (1fr, 3fr),
+    align: (left + horizon, left + horizon),
+    table.header(th[Metodi], th[Descrizione e limiti d'applicazione]),
+    [Analisi e progettazione secondo giudizio esperto],
+    [L'analisi secondo giudizio esperto è fondata sui principi generali di prevenzione incendi e sul bagaglio di conoscenze del _professionista antincendio_, esperto del settore della sicurezza antincendio.],
   #tab(
     columns: (1fr, 3fr),
     align: (left + horizon, left + horizon),
@@ -304,13 +313,16 @@
   + l'_appropriatezza_ degli obiettivi di sicurezza antincendio perseguiti, delle ipotesi di base, dei dati d'ingresso, dei metodi, dei modelli, degli strumenti normativi selezionati ed impiegati a supporto della progettazione antincendio;
 
     #nota[Ad esempio: appropriata applicazione delle soluzioni conformi,~...]
+    #nota[Ad esempio: appropriata applicazione delle soluzioni conformi,~...]
 
   + la _corrispondenza_ delle misure di prevenzione incendi agli obiettivi di sicurezza perseguiti secondo le indicazioni del presente documento;
 
     #nota[Ad esempio: previsione di adeguato sistema di vie d'esodo per soddisfare l'obiettivo di sicurezza della vita umana,~...]
+    #nota[Ad esempio: previsione di adeguato sistema di vie d'esodo per soddisfare l'obiettivo di sicurezza della vita umana,~...]
 
   + la _correttezza_ nell'applicazione di metodi, modelli e strumenti normativi.
 
+    #nota[Ad esempio: assenza di grossolani errori di calcolo, corrispondenza tra i risultati numerici dei calcoli e le effettive misure antincendio,~...]
     #nota[Ad esempio: assenza di grossolani errori di calcolo, corrispondenza tra i risultati numerici dei calcoli e le effettive misure antincendio,~...]
 
 + Il progettista assume _piena responsabilità_ in merito alla _valutazione del rischio d'incendio_ riportata nella documentazione progettuale relativa all'attività.
