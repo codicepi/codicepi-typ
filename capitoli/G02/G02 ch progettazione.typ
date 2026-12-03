@@ -282,8 +282,6 @@
 
       Le prove devono essere opportunamente documentate. In particolare i rapporti di prova dovranno definire in modo dettagliato le ipotesi di prova ed i limiti d'utilizzo dei risultati. Tali rapporti di prova, ivi compresi filmati o altri dati monitorati durante la prova, sono messi a disposizione del Corpo nazionale dei Vigili del fuoco.
     ],
-      Le prove devono essere opportunamente documentate. In particolare i rapporti di prova dovranno definire in modo dettagliato le ipotesi di prova ed i limiti d'utilizzo dei risultati. Tali rapporti di prova, ivi compresi filmati o altri dati monitorati durante la prova, sono messi a disposizione del Corpo nazionale dei Vigili del fuoco.
-    ],
     caption: [Metodi di progettazione della sicurezza antincendio],
   ) <tab_metodi_progettazione_sicurezza_antincendio>
 
@@ -291,12 +289,6 @@
 
 + Per la verifica di _soluzioni in deroga_ (@ch_progettazione_soluzioni_in_deroga), al fine di dimostrare il raggiungimento dei pertinenti obiettivi di prevenzione incendi indicati al @ch_progettazione_obiettivi, il _professionista antincendio_ può impiegare i metodi per la progettazione della sicurezza antincendio di cui alla @tab_metodi_progettazione_sicurezza_antincendio ed i metodi aggiuntivi della @tab_metodi_aggiuntivi_progettazione_sicurezza_antincendi.
 
-  #tab(
-    columns: (1fr, 3fr),
-    align: (left + horizon, left + horizon),
-    table.header(th[Metodi], th[Descrizione e limiti d'applicazione]),
-    [Analisi e progettazione secondo giudizio esperto],
-    [L'analisi secondo giudizio esperto è fondata sui principi generali di prevenzione incendi e sul bagaglio di conoscenze del _professionista antincendio_, esperto del settore della sicurezza antincendio.],
   #tab(
     columns: (1fr, 3fr),
     align: (left + horizon, left + horizon),
