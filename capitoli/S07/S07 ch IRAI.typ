@@ -1,4 +1,4 @@
-#import "../../codicepi-template.typ": *
+#import "../../assets/codicepi-template.typ": *
 
 
 == Rivelazione ed allarme <ch_irai>

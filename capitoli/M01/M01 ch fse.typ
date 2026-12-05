@@ -1,4 +1,4 @@
-#import "../../codicepi-template.typ": *
+#import "../../assets/codicepi-template.typ": *
 
 
 == Metodologia per l'ingegneria della sicurezza antincendio <ch_fse>

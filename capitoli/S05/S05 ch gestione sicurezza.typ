@@ -1,4 +1,4 @@
-#import "../../codicepi-template.typ": *
+#import "../../assets/codicepi-template.typ": *
 
 
 == Gestione della sicurezza antincendio <ch_gestione_sicurezza>

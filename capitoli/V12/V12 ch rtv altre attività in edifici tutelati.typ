@@ -1,4 +1,4 @@
-#import "../../codicepi-template.typ": nota, q_fd, qty, tab, tf, th
+#import "../../assets/codicepi-template.typ": nota, q_fd, qty, tab, tf, th
 
 == Altre attività in edifici tutelati
 

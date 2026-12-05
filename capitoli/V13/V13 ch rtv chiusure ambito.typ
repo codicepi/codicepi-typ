@@ -1,4 +1,4 @@
-#import "../../codicepi-template.typ": R_vita, nota, q_f, qty, tab, tf, th
+#import "../../assets/codicepi-template.typ": R_vita, nota, q_f, qty, tab, tf, th
 
 == Chiusure d'ambito degli edifici civili
 

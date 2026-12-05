@@ -1,4 +1,4 @@
-#import "../../codicepi-template.typ": *
+#import "../../assets/codicepi-template.typ": *
 
 
 == Scenari di incendio per la progettazione prestazionale <ch_fse_scenari>

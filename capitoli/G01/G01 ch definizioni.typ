@@ -1,4 +1,4 @@
-#import "../../codicepi-template.typ": *
+#import "../../assets/codicepi-template.typ": *
 
 == Termini, definizioni e simboli grafici <ch_definizioni>
 

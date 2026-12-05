@@ -1,4 +1,4 @@
-#import "../../codicepi-template.typ": *
+#import "../../assets/codicepi-template.typ": *
 
 
 == Progettazione per la sicurezza antincendio <ch_progettazione>

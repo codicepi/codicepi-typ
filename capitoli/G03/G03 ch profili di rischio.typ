@@ -1,4 +1,4 @@
-#import "../../codicepi-template.typ": *
+#import "../../assets/codicepi-template.typ": *
 
 
 == Determinazione dei profili di rischio delle attività <ch_profili_di_rischio>

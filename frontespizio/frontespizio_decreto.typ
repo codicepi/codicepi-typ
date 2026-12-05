@@ -1,6 +1,6 @@
 // Frontespizio per sito web
 
-#import "../codicepi-template.typ": *
+#import "../assets/codicepi-template.typ": *
 
 // Pagina
 

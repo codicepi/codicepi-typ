@@ -1,4 +1,4 @@
-#import "../../codicepi-template.typ": nota, qty, tf, th
+#import "../../assets/codicepi-template.typ": nota, qty, tf, th
 
 == Vani degli ascensori <ch_ascensori>
 

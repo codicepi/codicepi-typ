@@ -1,4 +1,4 @@
-#import "../../codicepi-template.typ": nota, q_f, q_fd, qty, tab, tf, th
+#import "../../assets/codicepi-template.typ": nota, q_f, q_fd, qty, tab, tf, th
 
 == Attività di intrattenimento e di spettacolo \ a carattere pubblico
 

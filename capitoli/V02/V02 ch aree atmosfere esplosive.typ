@@ -1,4 +1,4 @@
-#import "../../codicepi-template.typ": nota, tab, tf, th
+#import "../../assets/codicepi-template.typ": nota, tab, tf, th
 
 == Aree a rischio per atmosfere esplosive <ch_aree_atmosfere_esplosive>
 

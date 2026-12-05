@@ -1,4 +1,4 @@
-#import "../../codicepi-template.typ": R_ambiente, nota, q_f, qty, tf, th
+#import "../../assets/codicepi-template.typ": R_ambiente, nota, q_f, qty, tf, th
 
 == Aree a rischio specifico <ch_aree_a_rischio_specifico>
 

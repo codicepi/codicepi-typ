@@ -7,7 +7,7 @@
 
 // Template
 
-#import "codicepi-template.typ": *
+#import "assets/codicepi-template.typ": *
 #show: codicepi-template
 
 // Frontespizio

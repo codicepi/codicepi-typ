@@ -1,4 +1,4 @@
-#import "../../codicepi-template.typ": *
+#import "../../assets/codicepi-template.typ": *
 
 
 == Sicurezza degli impianti tecnologici e di servizio <ch_sicurezza_impianti>

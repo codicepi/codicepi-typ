@@ -20,13 +20,13 @@
 
 // EN13501 classificazioni
 
-#import "EN13501-rating.typ": fr
+#import "assets/EN13501-rating.typ": fr
 
 // Configurazioni
 
 #let colore-blu = rgb("#21409a")
-#let colore-verde = rgb("#219a53") // olive // rgb("#21409a")
-#let colore-grigio = silver // rgb("#dddddd")
+#let colore-verde = rgb("#219a53")
+#let colore-grigio = silver
 
 #let tratto-capitolo = stroke(2pt + black)
 #let tratto-paragrafo = stroke(1pt + black)

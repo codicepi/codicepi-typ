@@ -1,4 +1,4 @@
-#import "../../codicepi-template.typ": *
+#import "../../assets/codicepi-template.typ": *
 
 
 == Salvaguardia della vita con la progettazione prestazionale <ch_fse_vita>

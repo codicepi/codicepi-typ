@@ -1,4 +1,4 @@
-#import "../../codicepi-template.typ": nota, q_f, qty, tab, tf, th
+#import "../../assets/codicepi-template.typ": nota, q_f, qty, tab, tf, th
 
 == Attività commerciali <ch_rtv_commerciali>
 

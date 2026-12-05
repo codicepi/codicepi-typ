@@ -1,4 +1,4 @@
-#import "../../codicepi-template.typ": nota, qty, tab, tf, th
+#import "../../assets/codicepi-template.typ": nota, qty, tab, tf, th
 
 == Autorimesse
 
