@@ -20,7 +20,7 @@
 
 // EN13501 classificazioni
 
-#import "assets/EN13501-rating.typ": fr
+#import "EN13501-rating.typ": fr
 
 // Configurazioni
 
