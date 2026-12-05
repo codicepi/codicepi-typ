@@ -95,10 +95,10 @@
 
   + alle classi di reazione al fuoco italiane di cui al DM 26/6/1984; le classi italiane indicate con [Ita] sono quelle minime previste per ciascun livello di prestazione;
 
-  + alle classi di reazione al fuoco europee attribuibili ai soli prodotti da costruzione, con riferimento al DM 10/3/2005; le classi europee indicate con [EU], esplicitate in classi principali e classi aggiuntive (s, d, a), sono quelle minime previste per ciascun livello di prestazione. Sono ammesse classi di reazione al fuoco caratterizzate da numeri cardinali inferiori a quelli indicati in tabella o da lettere precedenti nell'alfabeto (es.~se è consentita la classe C-s2,d1 sono consentite anche le classi B-s2,d1; C-s1,d1; C-s2,d0~...).
+  + alle classi di reazione al fuoco europee attribuibili ai soli prodotti da costruzione, con riferimento al DM 10/3/2005; le classi europee indicate con [EU], esplicitate in classi principali e classi aggiuntive (s, d, a), sono quelle minime previste per ciascun livello di prestazione. Sono ammesse classi di reazione al fuoco caratterizzate da numeri cardinali inferiori a quelli indicati in tabella o da lettere precedenti nell'alfabeto (es.~se è consentita la classe #fr("C-s2,d1") sono consentite anche le classi #fr("B-s2,d1"); #fr("C-s1,d1"); #fr("C-s2,d0")~...).
 
 
-+ Il gruppo di materiali GM0 è costituito da tutti i materiali aventi classe 0 di reazione al fuoco italiana o classe A1 di reazione al fuoco europea. Questi materiali sono anche denominati materiali incombustibili.
++ Il gruppo di materiali GM0 è costituito da tutti i materiali aventi classe 0 di reazione al fuoco italiana o classe #fr("A1") di reazione al fuoco europea. Questi materiali sono anche denominati materiali incombustibili.
 
 + @tab_s01_classificazione_materiali_gruppi_1, @tab_s01_classificazione_materiali_gruppi_2, @tab_s01_classificazione_materiali_gruppi_3, @tab_s01_classificazione_materiali_gruppi_4 riportano la classe di reazione al fuoco per i materiali compresi nei gruppi di materiali GM1, GM2, GM3.
 
@@ -159,21 +159,21 @@
       th[EU],
     ),
     [Rivestimenti a soffitto [1]],
-    table.cell(rowspan: 3)[A2-s1,d0],
-    table.cell(rowspan: 5)[B-s2,d0],
-    table.cell(rowspan: 5)[C-s2,d0],
+    table.cell(rowspan: 3)[#fr("A2-s1,d0")],
+    table.cell(rowspan: 5)[#fr("B-s2,d0")],
+    table.cell(rowspan: 5)[#fr("C-s2,d0")],
     [Controsoffitti, materiali di copertura [2], pannelli di copertura [2], lastre di copertura [2]],
     [Pavimentazioni sopraelevate \ (superficie nascosta)],
     [Rivestimenti a parete [1]],
-    table.cell(rowspan: 2)[B-s1,d0],
+    table.cell(rowspan: 2)[#fr("B-s1,d0")],
     [Partizioni interne, pareti, pareti sospese],
     [Rivestimenti a pavimento [1]],
-    table.cell(rowspan: 2)[Bfl-s1],
-    table.cell(rowspan: 2)[Cfl-s1],
-    table.cell(rowspan: 2)[Cfl-s2],
+    table.cell(rowspan: 2)[#fr("Bfl-s1")],
+    table.cell(rowspan: 2)[#fr("Cfl-s1")],
+    table.cell(rowspan: 2)[#fr("Cfl-s2")],
     [Pavimentazioni sopraelevate \ (superficie calpestabile)],
     footer: [
-      [1] Qualora trattati con prodotti vernicianti ignifughi omologati ai sensi del DM 6/3/1992, questi ultimi devono essere idonei all'impiego previsto e avere la classificazione indicata di seguito (per classi differenti da A2): GM1 e GM2 in classe 1; GM3 in classe 2; per i prodotti vernicianti marcati CE, questi ultimi devono avere indicata la corrispondente classificazione.
+      [1] Qualora trattati con prodotti vernicianti ignifughi omologati ai sensi del DM 6/3/1992, questi ultimi devono essere idonei all'impiego previsto e avere la classificazione indicata di seguito (per classi differenti da #fr("A2")): GM1 e GM2 in classe 1; GM3 in classe 2; per i prodotti vernicianti marcati CE, questi ultimi devono avere indicata la corrispondente classificazione.
 
       [2] Si intendono tutti i materiali utilizzati nell'intero pacchetto costituente la copertura, non soltanto i materiali esposti che costituiscono l'ultimo strato esterno.
     ],
@@ -194,23 +194,23 @@
       th[EU],
     ),
     [Isolanti protetti [1]],
-    [C-s2,d0],
-    [D-s2,d2],
-    [E],
+    [#fr("C-s2,d0")],
+    [#fr("D-s2,d2")],
+    [#fr("E")],
     [Isolanti lineari protetti [1], [3]],
-    [CL-s2,d0],
-    [DL-s2,d2],
-    [EL],
+    [#fr("CL-s2,d0")],
+    [#fr("DL-s2,d2")],
+    [#fr("EL")],
     [Isolanti in vista [2]],
-    [A2-s1,d0],
-    [B-s2,d0],
-    [B-s3,d0],
+    [#fr("A2-s1,d0")],
+    [#fr("B-s2,d0")],
+    [#fr("B-s3,d0")],
     [Isolanti lineari in vista [2], [3]],
-    [A2L-s1,d0],
-    [BL-s3,d0],
-    [BL-s3,d0],
+    [#fr("A2L-s1,d0")],
+    [#fr("BL-s3,d0")],
+    [#fr("BL-s3,d0")],
     footer: [
-      [1] Protetti con materiali non metallici del gruppo GM0 oppure prodotti di classe di resistenza al fuoco K 10 e classe minima di reazione al fuoco B-s1,d0.
+      [1] Protetti con materiali non metallici del gruppo GM0 oppure prodotti di classe di resistenza al fuoco #fr("K 10") e classe minima di reazione al fuoco #fr("B-s1,d0").
 
       [2] Non protetti come indicato nella nota [1] della presente tabella.
 
@@ -244,25 +244,25 @@
     ),
     [Condotte di ventilazione e riscaldamento],
     [[na]],
-    [A2-s1,d0],
+    [#fr("A2-s1,d0")],
     [[na]],
-    [B-s2,d0],
+    [#fr("B-s2,d0")],
     [[na]],
-    [B-s3,d0],
+    [#fr("B-s3,d0")],
     [Condotte di ventilazione \ e riscaldamento preisolate [1]],
     [[na]],
-    [B-s2,d0],
+    [#fr("B-s2,d0")],
     [[na]],
-    [B-s2,d0],
+    [#fr("B-s2,d0")],
     [[na]],
-    [B-s3,d0],
+    [#fr("B-s3,d0")],
     [Raccordi e giunti per condotte di \ ventilazione e riscaldamento ($L < qty("1,5", "m")$)],
     [1],
-    [B-s1,d0],
+    [#fr("B-s1,d0")],
     [1],
-    [B-s2,d0],
+    [#fr("B-s2,d0")],
     [2],
-    [C-s3,d0],
+    [#fr("C-s3,d0")],
     [Canalizzazioni per cavi per energia, \ controllo e comunicazioni [2] [4] [5]],
     [0],
     [[na]],
@@ -272,15 +272,15 @@
     [[na]],
     [Cavi per energia, \ controllo e comunicazioni [2] [3] [6]],
     [[na]],
-    [B2ca-s1a,d0,a1],
+    [#fr("B2ca-s1a,d0,a1")],
     [[na]],
-    [Cca-s1b,d0,a2],
+    [#fr("Cca-s1b,d0,a2")],
     [[na]],
-    [Cca-s3,d1,a3],
+    [#fr("Cca-s3,d1,a3")],
     footer: [
       [na] Non applicabile.
 
-      [1] La classe europea B-s2,d0 è ammessa solo se il componente isolante non è esposto direttamente alle fiamme per la presenza di uno strato di materiale incombustibile o di classe A1 che lo ricopre su tutte le facce, ivi inclusi i punti di interruzione longitudinali e trasversali della condotta. Utili riferimenti: EN 15423, EN 13403.
+      [1] La classe europea #fr("B-s2,d0") è ammessa solo se il componente isolante non è esposto direttamente alle fiamme per la presenza di uno strato di materiale incombustibile o di classe #fr("A1") che lo ricopre su tutte le facce, ivi inclusi i punti di interruzione longitudinali e trasversali della condotta. Utili riferimenti: EN 15423, EN 13403.
 
       [2] Prestazione di reazione al fuoco richiesta solo quando le canalizzazioni, i cavi elettrici o i cavi di segnale non sono incassati in materiali incombustibili.
 
@@ -290,7 +290,7 @@
 
       [5] la classe 1 non è richiesta per le canalizzazioni che soddisfano le prove di comportamento al fuoco previste dalle norme di prodotto armonizzate secondo la direttiva Bassa tensione (Direttiva 2014/35/UE).
 
-      [6] In sostituzione dei cavi Cca-s3,d1,a3 possono essere installati cavi Eca in presenza di IRAI di livello di prestazione III oppure in caso di posa singola.
+      [6] In sostituzione dei cavi #fr("Cca-s3,d1,a3") possono essere installati cavi Eca in presenza di IRAI di livello di prestazione III oppure in caso di posa singola.
     ],
     caption: [Classificazione in gruppi di materiali per impianti],
   ) <tab_s01_classificazione_materiali_gruppi_4>
@@ -304,7 +304,7 @@
 
   + elementi strutturali portanti per i quali sia già richiesta la verifica dei requisiti di resistenza al fuoco; <item:esclusione_requisiti_portanti>
 
-  + materiali protetti con separazioni di classe di resistenza al fuoco almeno K 30 o EI 30.
+  + materiali protetti con separazioni di classe di resistenza al fuoco almeno #fr("K 30") o #fr("EI 30").
 
 + Per eventuali rivestimenti ed altri materiali applicati sugli elementi strutturali di cui al @item:esclusione_requisiti_portanti rimane comunque obbligatoria la verifica dei requisiti di reazione al fuoco, in funzione dei pertinenti livelli di prestazione di reazione al fuoco.
 

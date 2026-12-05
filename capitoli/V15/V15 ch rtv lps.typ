@@ -185,7 +185,7 @@
 
   + di tipo a prova di fumo, tra l'attività classificata OA+HA o OA+HB ed altre attività civili con sistemi d'esodo comuni;
 
-  + di tipo protetto con chiusure almeno E~30-Sa, tra l'attività ed altre attività civili con sistemi d'esodo indipendenti;
+  + di tipo protetto con chiusure almeno #fr("E 30-Sa"), tra l'attività ed altre attività civili con sistemi d'esodo indipendenti;
 
   + di tipo protetto, tra l'attività ed altre attività dei complessi multifunzionali con sistemi d'esodo comuni;
 

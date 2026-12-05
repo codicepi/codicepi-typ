@@ -129,7 +129,7 @@
 
 + In corrispondenza delle proiezioni degli elementi costruttivi di compartimentazione orizzontale e verticale sulle chiusure d'ambito, nelle facciate semplici e nelle _curtain walling_ devono essere realizzate le _fasce di_ _separazione_.
 
-+ Se l'elemento di facciata non poggia direttamente sul solaio e nelle _curtain walling_, deve essere realizzato un elemento di giunzione tra la facciata e le compartimentazioni orizzontali e verticali con classe di resistenza al fuoco almeno EI~30. Per _chiusure d'ambito_ di tipo~SC, detto elemento di giunzione deve avere classe di resistenza al fuoco almeno EI~60.
++ Se l'elemento di facciata non poggia direttamente sul solaio e nelle _curtain walling_, deve essere realizzato un elemento di giunzione tra la facciata e le compartimentazioni orizzontali e verticali con classe di resistenza al fuoco almeno #fr("EI 30"). Per _chiusure d'ambito_ di tipo~SC, detto elemento di giunzione deve avere classe di resistenza al fuoco almeno #fr("EI 60").
 
 ===== Facciata a doppia pelle ventilata
 
@@ -141,20 +141,20 @@
   align: (left + horizon, left + horizon, left + horizon),
   table.header(th[Facciata], th[Caratteristiche intercapedine], th[Caratteristiche delle pelli]),
   table.cell(rowspan: 2)[Non ispezionabile, con pelle esterna chiusa],
-  [In corrispondenza di ogni piano~[1], l'intercapedine è interrotta da setti di compartimentazione E~30, o E~60 per chiusure d'ambito di tipo~SC.],
+  [In corrispondenza di ogni piano~[1], l'intercapedine è interrotta da setti di compartimentazione #fr("E 30"), o #fr("E 60") per chiusure d'ambito di tipo~SC.],
   [Per la _pelle interna_ devono essere applicate le stesse prescrizioni previste per le _facciate semplici_.],
   [Qualsiasi],
-  [Per l'intera altezza e per tutti i piani [1], la _pelle interna_ deve essere EW~30, o EW~60 per chiusure d'ambito di tipo~SC.],
+  [Per l'intera altezza e per tutti i piani [1], la _pelle interna_ deve essere #fr("EW 30"), o #fr("EW 60") per chiusure d'ambito di tipo~SC.],
   table.cell(rowspan: 2)[Non ispezionabile, con pelle esterna aperta],
-  [In corrispondenza di ogni piano~[1], l'intercapedine è interrotta da setti di compartimentazione E~30, o E~60 per chiusure d'ambito di tipo~SC.],
+  [In corrispondenza di ogni piano~[1], l'intercapedine è interrotta da setti di compartimentazione #fr("E 30"), o #fr("E 60") per chiusure d'ambito di tipo~SC.],
   [Per la _pelle interna_ devono essere applicate le stesse prescrizioni previste per le _facciate semplici_.],
   [Qualsiasi],
-  [Per l'intera altezza e per tutti i piani [1], la _pelle interna_ deve essere EW~30, o EW~60 per chiusure d'ambito di tipo~SC.],
+  [Per l'intera altezza e per tutti i piani [1], la _pelle interna_ deve essere #fr("EW 30"), o #fr("EW 60") per chiusure d'ambito di tipo~SC.],
   table.cell(rowspan: 2)[Ispezionabile, \ con pelle esterna chiusa],
-  [In corrispondenza di ogni piano~[1], l'intercapedine è interrotta da setti di compartimentazione E~30, o E~60 per chiusure d'ambito di tipo~SC.],
+  [In corrispondenza di ogni piano~[1], l'intercapedine è interrotta da setti di compartimentazione #fr("E 30"), o #fr("E 60") per chiusure d'ambito di tipo~SC.],
   [Per le _pelli interna_ _ed_ _esterna_ devono essere applicate le stesse prescrizioni previste per le _facciate semplici_.],
   [Qualsiasi],
-  [Per l'intera altezza e per tutti i piani [1], la pelle interna deve essere EW~30 (i→o), o EW~60 (i→o) per chiusure d'ambito di tipo~SC. [2]],
+  [Per l'intera altezza e per tutti i piani [1], la pelle interna deve essere #fr("EW 30 (i→o)"), o #fr("EW 60 (i→o)") per chiusure d'ambito di tipo~SC. [2]],
   [Ispezionabile, \ con pelle esterna aperta],
   [Qualsiasi],
   [Per le _pelli interna_ _ed esterna_ devono essere applicate le stesse prescrizioni previste per le _facciate semplici_.],
@@ -163,7 +163,7 @@
   [Nessuna],
   table.cell(
     colspan: 3,
-  )[[1] Sono ammesse aperture nella compartimentazione se provviste di serranda tagliafuoco o sistema equivalente a chiusura automatica in caso di incendio, con i medesimi requisiti di resistenza al fuoco della facciata. \\ [2] Se l'elemento di facciata non poggia direttamente sul solaio e nelle facciate _curtain walling_, l'elemento di giunzione tra la facciata e le compartimentazioni, orizzontali e verticali, deve avere classe di resistenza al fuoco EI~30, o EI~60 per chiusure d'ambito di tipo SC. \\ [3] Se ad acqua, dimensionato per densità di scarica ≥~#qty("10", "L/min/m^2"). Sono ammesse superfici vetrate in vetro temperato. La portata dell'impianto è aggiuntiva a quella di altri eventuali impianti di spegnimento previsti. Deve essere garantito il funzionamento contemporaneo in erogazione degli ugelli del piano immediatamente superiore a quello interessato dall'incendio, per una durata pari a #qty("60", "minuti"). I dispositivi di erogazione devono essere orientati verso la pelle interna. \\ [4] Ad esempio tramite superfici di ventilazione naturale, alla base ed in sommità della facciata, ciascuna di area pari al~10% della sezione orizzontale dell'intercapedine stessa.],
+  )[[1] Sono ammesse aperture nella compartimentazione se provviste di serranda tagliafuoco o sistema equivalente a chiusura automatica in caso di incendio, con i medesimi requisiti di resistenza al fuoco della facciata. \\ [2] Se l'elemento di facciata non poggia direttamente sul solaio e nelle facciate _curtain walling_, l'elemento di giunzione tra la facciata e le compartimentazioni, orizzontali e verticali, deve avere classe di resistenza al fuoco #fr("EI 30"), o #fr("EI 60") per chiusure d'ambito di tipo SC. \\ [3] Se ad acqua, dimensionato per densità di scarica ≥~#qty("10", "L/min/m^2"). Sono ammesse superfici vetrate in vetro temperato. La portata dell'impianto è aggiuntiva a quella di altri eventuali impianti di spegnimento previsti. Deve essere garantito il funzionamento contemporaneo in erogazione degli ugelli del piano immediatamente superiore a quello interessato dall'incendio, per una durata pari a #qty("60", "minuti"). I dispositivi di erogazione devono essere orientati verso la pelle interna. \\ [4] Ad esempio tramite superfici di ventilazione naturale, alla base ed in sommità della facciata, ciascuna di area pari al~10% della sezione orizzontale dell'intercapedine stessa.],
   caption: [Caratteristiche di resistenza al fuoco per facciate a doppia pelle ventilate],
 ) <tab_facciata_doppia_pelle_ventilata>
 
@@ -179,18 +179,18 @@
 
 + Le canne fumarie devono essere dotate di adeguato isolamento termico o distanza di separazione da elementi combustibili negli attraversamenti al fine di non costituire causa d'incendio.
 
-#nota[Ad esempio, come previsto dalla norma UNI~10683, ove applicabile, oppure utilizzando materiali di opportuna classe di resistenza al fuoco~G (capitolo~S.2).]
+#nota[Ad esempio, come previsto dalla norma UNI~10683, ove applicabile, oppure utilizzando materiali di opportuna classe di resistenza al fuoco~#fr("G") (capitolo~S.2).]
 
 === Realizzazione di fasce di separazione <ch_chiusure_dambito_realizzazione_di_fasce_di_separazione>
 
 ==== Caratteristiche
 
 + In _facciata_, le fasce di separazione ed eventuali altre protezioni devono avere le seguenti caratteristiche:
-  + realizzate con materiali in classe di reazione al fuoco non inferiore a A2-s1,d0;
+  + realizzate con materiali in classe di reazione al fuoco non inferiore a #fr("A2-s1,d0");
 
-  + costituite da uno o più elementi costruttivi aventi classe di resistenza al fuoco E~30-ef (o→i) o, se portanti, RE~30-ef (o→i).
+  + costituite da uno o più elementi costruttivi aventi classe di resistenza al fuoco #fr("E 30-ef (o→i)") o, se portanti, #fr("RE 30-ef (o→i)").
 
-+ In _copertura_, le fasce di separazione ed eventuali altre protezioni devono avere classe di comportamento al fuoco esterno~BROOF (t2), BROOF (t3), BROOF (t4) oppure essere di classe di resistenza al fuoco EI~30.
++ In _copertura_, le fasce di separazione ed eventuali altre protezioni devono avere classe di comportamento al fuoco esterno~#fr("BROOF(t2)"), #fr("BROOF(t3)"), #fr("BROOF(t4)") oppure essere di classe di resistenza al fuoco #fr("EI 30").
 
 #nota[Nell'@fig_esempio_fasce_separazione_protezioni_impianti_combustibili si riporta un esempio di realizzazione di fasce di separazione e protezioni.]
 
@@ -221,9 +221,9 @@ Se la separazione forma un diedro di ampiezza~$α < qty("90", "deg")$, lo svilup
 
 + Per facciate semplici poggiate sui solai realizzati con elementi pesanti in calcestruzzo, pietra o muratura, oppure costituiti da materiali poco deformabili alle alte temperature, la verifica ai fini della classificazione di resistenza al fuoco può essere eseguita facendo ricorso ai metodi di cui al capitolo~S.2.
 
-#nota[Al tale proposito si rammenta che il requisito EI~30 di una parete garantisce automaticamente anche il requisito E~30-ef oppure E~30-i. \ Per gli elementi di facciata realizzati con elementi di tipo leggero sono al momento indisponibili soluzioni basate su calcoli o riferimento a tabelle.]
+#nota[Al tale proposito si rammenta che il requisito #fr("EI 30") di una parete garantisce automaticamente anche il requisito #fr("E 30-ef") oppure #fr("E 30-i"). \ Per gli elementi di facciata realizzati con elementi di tipo leggero sono al momento indisponibili soluzioni basate su calcoli o riferimento a tabelle.]
 
-+ Per gli elementi strutturali la verifica ai fini della classificazione R~30-ef può essere eseguita facendo ricorso ai metodi di cui al capitolo~S.2.
++ Per gli elementi strutturali la verifica ai fini della classificazione #fr("R 30-ef") può essere eseguita facendo ricorso ai metodi di cui al capitolo~S.2.
 
 + Le sigillature tra la facciata continua (_curtain walling_) e la costruzione possono essere verificate secondo la norma EN 1364-4.
 

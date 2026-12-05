@@ -635,7 +635,7 @@
     image("fig/tab_g01_simboli_grafici_1_12.svg"),
     [Attacco di mandata per autopompa [5]],
     footer: [
-      [1] Accanto al simbolo grafico devono indicarsi il simbolo e la classe di resistenza al fuoco (es.~EI 120-$"S"_"a"$). // FIXME macro resist fuoco?
+      [1] Accanto al simbolo grafico devono indicarsi il simbolo e la classe di resistenza al fuoco (es.~#fr("EI 120-Sa")).
 
       [2] Deve essere specificato, anche tramite colori, se la distanza è esterna, interna o di protezione.
 

@@ -192,7 +192,7 @@
   table.cell(colspan: 2)[Non ammessa alcuna comunicazione],
   table.cell(
     colspan: 6,
-  )[[1] Solo se l'area TM1 è inserita in compartimento distinto. \\ [2] In caso di altezza antincendi dell'opera da costruzione di cui fa parte l'autorimessa ≤~#qty("24", "m"). \\ [3] Il requisito Sa per le porte non è richiesto. \\ [4] Via d'esodo a prova di fumo proveniente dall'autorimessa. \\ [5] Per autorimesse AA la comunicazione può avvenire mediante porta E~30.],
+  )[[1] Solo se l'area TM1 è inserita in compartimento distinto. \\ [2] In caso di altezza antincendi dell'opera da costruzione di cui fa parte l'autorimessa ≤~#qty("24", "m"). \\ [3] Il requisito #fr("Sa") per le porte non è richiesto. \\ [4] Via d'esodo a prova di fumo proveniente dall'autorimessa. \\ [5] Per autorimesse AA la comunicazione può avvenire mediante porta #fr("E 30").],
   caption: [Caratteristiche minime delle comunicazioni tra compartimenti],
 ) <tab_v06_compartimentazione>
 

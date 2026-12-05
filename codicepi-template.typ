@@ -18,6 +18,10 @@
 #let max = $"max"$  // massimo
 #let min = $"min"$  // minimo, non minuti
 
+// EN13501 classificazioni
+
+#import "EN13501-rating.typ": fr
+
 // Configurazioni
 
 #let colore-blu = rgb("#21409a")

@@ -110,10 +110,10 @@ TO: locali con affollamento \>~100 persone;
 
 + I piani delle aree di tipo TC e~TO devono essere ubicati a quota ≥~#qty("-5", "m"). Fanno eccezione @item:compartimentazione_aree_tc_interrate e @item:ubicazione_aree_to_interrate.
 
-+ I locali delle aree TC, con piani a quota \<~#qty("-1", "m"), devono essere compartimentati con classe di resistenza al fuoco determinata secondo @ch_resistenza_al_fuoco, comunque~≥~30 e con chiusure dei vani di comunicazione almeno E~30-$S_a$. <item:compartimentazione_aree_tc_interrate>
++ I locali delle aree TC, con piani a quota \<~#qty("-1", "m"), devono essere compartimentati con classe di resistenza al fuoco determinata secondo @ch_resistenza_al_fuoco, comunque~≥~30 e con chiusure dei vani di comunicazione almeno #fr("E 30-Sa"). <item:compartimentazione_aree_tc_interrate>
 
 + I piani delle aree TO possono essere ubicati a quota \<~#qty("-5", "m") e ≥~#qty("-10", "m") se le stesse sono: <item:ubicazione_aree_to_interrate>
-  + inserite in compartimenti di classe ≥~30 e con chiusure dei vani di comunicazione almeno E~30-$S_a$;
+  + inserite in compartimenti di classe ≥~30 e con chiusure dei vani di comunicazione almeno #fr("E 30-Sa");
 
   + dotate di vie di esodo verticali almeno di tipo protetto;
 
@@ -141,13 +141,13 @@ TO: locali con affollamento \>~100 persone;
   [TO, TT, TM],
   table.cell(colspan: 5)[Di tipo protetto],
   [TK],
-  table.cell(colspan: 2)[Di tipo protetto \ e chiusure con requisiti~$S_a$ [1]],
+  table.cell(colspan: 2)[Di tipo protetto \ e chiusure con requisiti~#fr("Sa") [1]],
   table.cell(colspan: 3)[Il resto dell'attività deve essere \ a prova di fumo proveniente dall'area TK [2]],
   [TZ],
   table.cell(colspan: 5)[Secondo risultanze della valutazione del rischio],
   table.cell(
     colspan: 6,
-  )[[1] Di tipo protetto e chiusure con requisiti~$S_a$, se ubicate a quota ≥~#qty("-5", "m"); in caso l'area TK sia ubicata a quota \ \<~#qty("-5", "m"), il resto dell'attività deve essere a prova di fumo proveniente dall'area TK. \\ [2] I locali destinati a lavanderia, stireria e locali cottura almeno di tipo protetto],
+  )[[1] Di tipo protetto e chiusure con requisiti~#fr("Sa"), se ubicate a quota ≥~#qty("-5", "m"); in caso l'area TK sia ubicata a quota \ \<~#qty("-5", "m"), il resto dell'attività deve essere a prova di fumo proveniente dall'area TK. \\ [2] I locali destinati a lavanderia, stireria e locali cottura almeno di tipo protetto],
   caption: [Compartimentazione],
 ) <tab_v05_compartimentazione>
 

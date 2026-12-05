@@ -114,17 +114,17 @@
 
 ==== Soluzioni conformi per il livello di prestazione IV
 
-+ Ai fini della verifica della capacità portante in condizioni di incendio si applicano le soluzioni conformi valide per il livello di prestazione~III di cui a @ch_resistenza_al_fuoco_soluzioni_conformi_per_il_livello_di_prestazione_iii. Non possono essere impiegate le indicazioni di @ch_resistenza_al_fuoco_elementi_strutturali_secondari e @ch_resistenza_al_fuoco_strutture_vulnerabili_in_condizioni_di_incendio.
++ Ai fini della verifica della capacità portante in condizioni di incendio si applicano le soluzioni conformi valide per il livello di prestazione~III di cui a @ch_resistenza_al_fuoco_soluzioni_conformi_per_il_livello_di_prestazione_iii. Non possono essere impiegate le indicazioni dei @ch_resistenza_al_fuoco_elementi_strutturali_secondari e @ch_resistenza_al_fuoco_strutture_vulnerabili_in_condizioni_di_incendio.
 
 + Ai fini del controllo del danneggiamento di tutti gli elementi di compartimentazione sia orizzontali che verticali ad esclusione delle chiusure dei varchi (es.~porte, serrande, barriere passive,~...), appartenenti sia al compartimento di primo innesco che agli altri, vanno verificati i seguenti limiti di deformabilità nelle condizioni di carico termico e meccanico previste per le soluzioni conformi del livello di prestazione~III:
 
-  - $delta_"v,max"$/L = 1/100 rapporto tra _massima inflessione_ $delta_"v,max"$ e la _luce_ L degli elementi caricati verticalmente come travi e solai ortotropi;
-  - $delta_"v,max"$/L = 1/100 rapporto tra _massima inflessione_ $delta_"v,max"$ e la _luce minima_ L degli elementi a piastra;
-  - $delta_"h,max"$/h = 1/100 rapporto tra il _massimo spostamento di interpiano_ $delta_"h,max"$ e l'_altezza di interpiano_ h.
+  - $delta_"v,max"/L = 1/100$ rapporto tra _massima inflessione_ $delta_"v,max"$ e la _luce_ $L$ degli elementi caricati verticalmente come travi e solai ortotropi;
+  - $delta_"v,max"/L = 1/100$ rapporto tra _massima inflessione_ $delta_"v,max"$ e la _luce minima_ $L$ degli elementi a piastra;
+  - $delta_"h,max"/h = 1/100$ rapporto tra il _massimo spostamento di interpiano_ $delta_"h,max"$ e l'_altezza di interpiano_ $h$.
 
 + I giunti tra gli elementi di compartimentazione, se presenti, devono essere in grado di assecondare i movimenti previsti in condizioni di incendio. A tale fine è possibile impiegare giunti lineari testati in base alla norma EN~1366-4, caratterizzati dalla _percentuale di movimento_ (M%) idonea.
 
-+ Ai fini della capacità di compartimentazione, gli elementi di chiusura dei vani di comunicazione fra compartimenti devono essere a tenuta di fumo (EI~$S_200$) e le pareti devono essere dotate di _resistenza meccanica_ (M) aggiuntiva, per una classe determinata come per il livello di prestazione~III.
++ Ai fini della capacità di compartimentazione, gli elementi di chiusura dei vani di comunicazione fra compartimenti devono essere a tenuta di fumo (#fr("EI S200")) e le pareti devono essere dotate di _resistenza meccanica_ (#fr("M")) aggiuntiva, per una classe determinata come per il livello di prestazione~III. // FIXME resist al fuoco
 
 ==== Soluzioni conformi per il livello di prestazione V
 
@@ -377,7 +377,7 @@
     [fattore di limitazione della partecipazione alla combustione dell'i-esimo materiale combustibile pari a:
       #definizioni(
         [0],
-        [per i materiali contenuti in contenitori appositamente progettati per resistere al fuoco per un tempo congruente con la classe di resistenza al fuoco e comunque classe minima almeno~EI~15 (es.~armadi resistenti al fuoco per liquidi infiammabili,~...);],
+        [per i materiali contenuti in contenitori appositamente progettati per resistere al fuoco per un tempo congruente con la classe di resistenza al fuoco e comunque classe minima almeno~#fr("EI 15") (es.~armadi resistenti al fuoco per liquidi infiammabili,~...);],
 
         [0,85],
         [per i materiali contenuti in contenitori non combustibili, che conservino la loro integrità durante l'esposizione all'incendio e non appositamente progettati per resistere al fuoco (es.~fusti, contenitori o armadi metallici,~...);],
@@ -625,7 +625,7 @@
   [Capacità di chiusura di un varco da parte di un elemento costruttivo in condizioni normalizzate di incendio e di sollecitazione meccanica.],
   [S],
   [Tenuta di fumo],
-  [Capacità di un elemento di chiusura di limitare o ridurre il passaggio di gas o fumi freddi in condizioni di prova normalizzate. Il requisito si specializza in: \ $S_a$: se la tenuta al passaggio dei gas o fumi è garantita a temperatura ambiente; \ $S_m$ (o S200): se la tenuta al passaggio dei gas o fumi è garantita sia a temperatura ambiente che a #qty("200", "°C").],
+  [Capacità di un elemento di chiusura di limitare o ridurre il passaggio di gas o fumi freddi in condizioni di prova normalizzate. Il requisito si specializza in: \ #fr("Sa"): se la tenuta al passaggio dei gas o fumi è garantita a temperatura ambiente; \ #fr("Sm") (o #fr("S200")): se la tenuta al passaggio dei gas o fumi è garantita sia a temperatura ambiente che a #qty("200", "°C").],
   [P o PH],
   [Continuità di corrente \ o capacità di segnalazione],
   [Capacità di funzionamento di un cavo percorso da corrente o da segnale ottico in condizioni di incendio normalizzate],
@@ -656,17 +656,17 @@
 
 + Le norme contenute nelle tabelle di cui al presente capitolo sono indicate genericamente con la classifica EN senza far riferimento allo status vigente (prEN, ENV, EN).
 
-+ Alla classificazione REI-M di un prodotto per un dato intervallo di tempo corrisponde automaticamente anche la classificazione REI, RE, R per lo stesso periodo indipendentemente dalla presenza di tale valore nella tabella pertinente.
++ Alla classificazione #fr("REI-M") di un prodotto per un dato intervallo di tempo corrisponde automaticamente anche la classificazione #fr("REI"), #fr("RE"), R per lo stesso periodo indipendentemente dalla presenza di tale valore nella tabella pertinente.
 
-+ Alla classificazione EI-M di un prodotto per un dato intervallo di tempo corrisponde automaticamente anche la classificazione EI e E per lo stesso periodo indipendentemente dalla presenza di tale valore nella tabella pertinente.
++ Alla classificazione #fr("EI-M") di un prodotto per un dato intervallo di tempo corrisponde automaticamente anche la classificazione #fr("EI") e E per lo stesso periodo indipendentemente dalla presenza di tale valore nella tabella pertinente.
 
-+ Al requisito I di un prodotto per un dato intervallo di tempo corrisponde automaticamente anche il requisito W per lo stesso periodo indipendentemente dalla presenza di tale valore nella tabella pertinente.
++ Al requisito #fr("I") di un prodotto per un dato intervallo di tempo corrisponde automaticamente anche il requisito #fr("W") per lo stesso periodo indipendentemente dalla presenza di tale valore nella tabella pertinente.
 
 + Ai fini della resistenza al fuoco, gli elementi costruttivi ed i prodotti da costruzione non marcati CE possono essere classificati con qualsiasi classe discreta compresa tra 15 e #qty("360", "minuti") (15, 20, 30, 45, 60, 90 120, 180, 240, 360). In caso di obbligo di marcatura CE successivo alla classificazione, le classi non ammesse non sono impiegabili.
 
 + La classificazione di resistenza al fuoco di un prodotto per un dato intervallo di tempo è estendibile a tutte le classi inferiori.
 
-#nota[Ad esempio se un elemento strutturale è classificato REI 60-M, esso ricomprende anche le classi REI 45-M, REI 20-M e REI 15-M.]
+#nota[Ad esempio se un elemento strutturale è classificato #fr("REI 60-M"), esso ricomprende anche le classi #fr("REI 45-M"), #fr("REI 20-M") e #fr("REI 15-M").]
 
 ==== Elementi portanti privi di funzione di compartimento antincendio
 
@@ -730,7 +730,7 @@
     colspan: 10,
   )[EN 13501-2; EN 1365-1; EN 1992-1.2; EN 1993-1.3; EN 1994-1.2; EN 1995-1.2; EN 1996-1.2; EN 1999-1.2],
   table.cell(colspan: 11)[Classificazione:],
-  [RE],
+  [#fr("RE")],
   [ ],
   [20],
   [30],
@@ -741,7 +741,7 @@
   [180],
   [240],
   [360],
-  [REI],
+  [#fr("REI")],
   [15],
   [20],
   [30],
@@ -752,7 +752,7 @@
   [180],
   [240],
   [360],
-  [REI-M],
+  [#fr("REI-M")],
   [ ],
   [ ],
   [30],
@@ -810,7 +810,7 @@
   [ ],
   [ ],
   [ ],
-  [RE],
+  [#fr("RE")],
   [ ],
   [20],
   [30],
@@ -821,7 +821,7 @@
   [180],
   [240],
   [360],
-  [REI],
+  [#fr("REI")],
   [15],
   [20],
   [30],
@@ -902,7 +902,7 @@
   [ ],
   [ ],
   [ ],
-  [EI],
+  [#fr("EI")],
   [15],
   [20],
   [30],
@@ -913,7 +913,7 @@
   [180],
   [240],
   [ ],
-  [EI-M],
+  [#fr("EI-M")],
   [ ],
   [ ],
   [30],
@@ -959,7 +959,7 @@
   [Norme],
   table.cell(colspan: 10)[EN 13501-2; EN 1364-2],
   table.cell(colspan: 11)[Classificazione:],
-  [EI],
+  [#fr("EI")],
   [15],
   [ ],
   [30],
@@ -1013,7 +1013,7 @@
   [ ],
   [ ],
   [ ],
-  [EI],
+  [#fr("EI")],
   [15],
   [ ],
   [30],
@@ -1024,7 +1024,7 @@
   [ ],
   [ ],
   [ ],
-  [EI-W],
+  [#fr("EI-W")],
   [ ],
   [20],
   [30],
@@ -1038,7 +1038,7 @@
   [Annotazioni],
   table.cell(
     colspan: 10,
-  )[La classificazione è completata da "(i→o)", "(o→i)", o "(i↔o)", per indicare se l'elemento è stato sottoposto a prova e se rispetta i requisiti sull'incendio proveniente dall'interno o dall'esterno o da ambedue le direzioni. \ Laddove previsto, la "stabilità meccanica" indica che l'eventuale caduta di parti non è suscettibile di provocare danni agli occupanti nel periodo indicato per la classificazione E o EI.],
+  )[La classificazione è completata da "(i→o)", "(o→i)", o "(i↔o)", per indicare se l'elemento è stato sottoposto a prova e se rispetta i requisiti sull'incendio proveniente dall'interno o dall'esterno o da ambedue le direzioni. \ Laddove previsto, la "stabilità meccanica" indica che l'eventuale caduta di parti non è suscettibile di provocare danni agli occupanti nel periodo indicato per la classificazione E o #fr("EI").],
   caption: [Facciate (curtain walls) e muri esterni (che includono parti vetrate)],
 )
 
@@ -1073,7 +1073,7 @@
   [ ],
   [ ],
   [ ],
-  [RE],
+  [#fr("RE")],
   [ ],
   [ ],
   [30],
@@ -1084,7 +1084,7 @@
   [ ],
   [ ],
   [ ],
-  [REI],
+  [#fr("REI")],
   [ ],
   [ ],
   [30],
@@ -1133,7 +1133,7 @@
   [180],
   [240],
   [ ],
-  [EI],
+  [#fr("EI")],
   [15],
   [20],
   [30],
@@ -1184,7 +1184,7 @@
   [180],
   [240],
   [ ],
-  [EI],
+  [#fr("EI")],
   [15],
   [20],
   [30],
@@ -1223,7 +1223,7 @@
   table.header(th[Si applica a], th[Porte a tenuta di fumo]),
   [Norme],
   [EN 13501-2; EN 1634-3],
-  table.cell(colspan: 2)[Classificazione: S200 o $S_a$ a secondo delle condizioni di prova],
+  table.cell(colspan: 2)[Classificazione: #fr("S200") o #fr("Sa") a secondo delle condizioni di prova],
   [Annotazioni],
   [L'aggiunta del simbolo "C" indica che il prodotto soddisfa anche il criterio della "chiusura automatica" (prova di tipo "pass/fail") [1]],
   table.cell(
@@ -1266,7 +1266,7 @@
   [180],
   [240],
   [ ],
-  [EI],
+  [#fr("EI")],
   [15],
   [20],
   [30],
@@ -1329,7 +1329,7 @@
   [180],
   [240],
   [ ],
-  [EI],
+  [#fr("EI")],
   [15],
   [20],
   [30],
@@ -1431,7 +1431,7 @@
   [Norme],
   table.cell(colspan: 10)[EN 13501-3; EN 1366-1],
   table.cell(colspan: 11)[Classificazione:],
-  [EI],
+  [#fr("EI")],
   [15],
   [20],
   [30],
@@ -1480,7 +1480,7 @@
   [Norme],
   table.cell(colspan: 10)[EN 13501-3; EN 1366-2],
   table.cell(colspan: 11)[Classificazione:],
-  [EI],
+  [#fr("EI")],
   [15],
   [20],
   [30],
@@ -1679,7 +1679,7 @@
   [Norme],
   table.cell(colspan: 10)[EN 13501-4; EN 1363-1,2,3; EN 1366-8; EN 12101-7],
   table.cell(colspan: 11)[Classificazione:],
-  [EI],
+  [#fr("EI")],
   [ ],
   [ ],
   [30],
@@ -1766,7 +1766,7 @@
   [Norme],
   table.cell(colspan: 10)[EN 13501-4; EN 1363-1,2,3; EN 1366-2,8,10; EN 12101-8],
   table.cell(colspan: 11)[Classificazione:],
-  [EI],
+  [#fr("EI")],
   [ ],
   [ ],
   [30],
@@ -2066,27 +2066,27 @@
 
 ==== Murature non portanti di blocchi
 
-+ @tab_s02_murature_non_portanti_blocchi_1 riporta i valori minimi espressi in millimetri dello spessore~s di murature di blocchi di laterizio (escluso l'intonaco) esposte su un lato, sufficienti a garantire i requisiti~EI o~EI-M per le classi indicate, con le seguenti limitazioni:
++ @tab_s02_murature_non_portanti_blocchi_1 riporta i valori minimi espressi in millimetri dello spessore~s di murature di blocchi di laterizio (escluso l'intonaco) esposte su un lato, sufficienti a garantire i requisiti~#fr("EI") o~#fr("EI-M") per le classi indicate, con le seguenti limitazioni:
   + altezza della parete fra i due solai o distanza fra due elementi di irrigidimento con equivalente funzione di vincolo dei solai ≤~#qty("4", "m");
 
-  + per i requisiti EI, presenza di #qty("10", "mm") di intonaco su ambedue le facce oppure #qty("20", "mm") sulla sola faccia esposta al fuoco;
+  + per i requisiti #fr("EI"), presenza di #qty("10", "mm") di intonaco su ambedue le facce oppure #qty("20", "mm") sulla sola faccia esposta al fuoco;
 
-  + per i requisiti EI-M, presenza di #qty("10", "mm") di intonaco su ambedue le facce.
+  + per i requisiti #fr("EI-M"), presenza di #qty("10", "mm") di intonaco su ambedue le facce.
 
-+ @tab_s02_murature_non_portanti_blocchi_2 riporta i valori minimi espressi in millimetri dello spessore~s di murature di blocchi di calcestruzzo normale (escluso l'intonaco) esposte su un lato, sufficienti a garantire i requisiti EI o EI-M per le classi indicate, con le seguenti limitazioni:
++ @tab_s02_murature_non_portanti_blocchi_2 riporta i valori minimi espressi in millimetri dello spessore~s di murature di blocchi di calcestruzzo normale (escluso l'intonaco) esposte su un lato, sufficienti a garantire i requisiti #fr("EI") o #fr("EI-M") per le classi indicate, con le seguenti limitazioni:
   + altezza della parete fra i due solai o distanza fra due elementi di irrigidimento con equivalente funzione di vincolo dei solai ≤~#qty("4", "m");
 
-  + per i requisiti EI, facciavista o con #qty("10", "mm") di intonaco su ambedue le facce oppure #qty("20", "mm") sulla sola faccia esposta al fuoco.
+  + per i requisiti #fr("EI"), facciavista o con #qty("10", "mm") di intonaco su ambedue le facce oppure #qty("20", "mm") sulla sola faccia esposta al fuoco.
 
-  + per i requisiti EI-M, presenza di #qty("10", "mm") di intonaco su ambedue le facce.
+  + per i requisiti #fr("EI-M"), presenza di #qty("10", "mm") di intonaco su ambedue le facce.
 
-+ @tab_s02_murature_non_portanti_blocchi_3 riporta i valori minimi espressi in millimetri dello spessore~s di murature di blocchi di calcestruzzo leggero (massa volumica netta ≤~#qty("1700", "kg/m^3")) o aerato autoclavato, esposte su un lato, sufficienti a garantire i requisiti EI per le classi indicate, con la seguente limitazione:
++ @tab_s02_murature_non_portanti_blocchi_3 riporta i valori minimi espressi in millimetri dello spessore~s di murature di blocchi di calcestruzzo leggero (massa volumica netta ≤~#qty("1700", "kg/m^3")) o aerato autoclavato, esposte su un lato, sufficienti a garantire i requisiti #fr("EI") per le classi indicate, con la seguente limitazione:
   + altezza della parete fra i due solai o distanza fra due elementi di irrigidimento con equivalente funzione di vincolo dei solai ≤~#qty("4", "m").
 
-+ @tab_s02_murature_non_portanti_blocchi_4 riporta i valori minimi espressi in millimetri dello spessore~s di murature di blocchi di pietra squadrata esposte su un lato, sufficienti a garantire i requisiti EI o EI-M per le classi indicate, con le seguenti limitazioni:
++ @tab_s02_murature_non_portanti_blocchi_4 riporta i valori minimi espressi in millimetri dello spessore~s di murature di blocchi di pietra squadrata esposte su un lato, sufficienti a garantire i requisiti #fr("EI") o #fr("EI-M") per le classi indicate, con le seguenti limitazioni:
   + altezza della parete fra i due solai o distanza fra due elementi di irrigidimento con equivalente funzione di vincolo dei solai ≤~#qty("4", "m").
 
-  + per i requisiti EI-M, presenza di #qty("10", "mm") di intonaco su ambedue le facce.
+  + per i requisiti #fr("EI-M"), presenza di #qty("10", "mm") di intonaco su ambedue le facce.
 
 
 
@@ -2102,47 +2102,47 @@
     th[Intonaco normale],
     th[Intonaco protettivo antincendio],
   ),
-  [EI 30],
+  [#fr("EI 30")],
   [s = 120],
   [80],
   [100],
   [80],
-  [EI 60],
+  [#fr("EI 60")],
   [s = 150],
   [100],
   [120],
   [80],
-  [EI 90],
+  [#fr("EI 90")],
   [s = 180],
   [120],
   [150],
   [100],
-  [EI 120],
+  [#fr("EI 120")],
   [s = 200],
   [150],
   [180],
   [120],
-  [EI 180],
+  [#fr("EI 180")],
   [s = 250],
   [180],
   [200],
   [150],
-  [EI 240],
+  [#fr("EI 240")],
   [s = 300],
   [200],
   [250],
   [180],
-  [EI 120-M],
+  [#fr("EI 120-M")],
   [s = 200],
   [200],
   [200],
   [-],
-  [EI 180-M],
+  [#fr("EI 180-M")],
   [s = 250],
   [200],
   [200],
   [-],
-  [EI 240-M],
+  [#fr("EI 240-M")],
   [s = 300],
   [200],
   [250],
@@ -2165,47 +2165,47 @@
     th[Intonaco normale],
     th[Intonaco protettivo antincendio],
   ),
-  [EI 30],
+  [#fr("EI 30")],
   [s = 120],
   [100 [1]],
   [100 [1]],
   [80 [1]],
-  [EI 60],
+  [#fr("EI 60")],
   [s = 150],
   [120 [1]],
   [120 [1]],
   [100 [1]],
-  [EI 90],
+  [#fr("EI 90")],
   [s = 180],
   [150],
   [150],
   [120 [1]],
-  [EI 120],
+  [#fr("EI 120")],
   [s = 240],
   [180],
   [200],
   [150],
-  [EI 180],
+  [#fr("EI 180")],
   [s = 280],
   [240],
   [250],
   [180],
-  [EI 240],
+  [#fr("EI 240")],
   [s = 340],
   [300],
   [300],
   [200],
-  [EI 120-M],
+  [#fr("EI 120-M")],
   [s = 240],
   [240],
   [200],
   [200],
-  [EI 180-M],
+  [#fr("EI 180-M")],
   [s = 280],
   [240],
   [250],
   [200],
-  [EI 240-M],
+  [#fr("EI 240-M")],
   [s = 340],
   [300],
   [300],
@@ -2250,30 +2250,30 @@
   columns: (1fr, 1fr),
   align: (left + horizon, left + horizon),
   table.header(th[Classe], th[Blocco pieno di pietra squadrata]),
-  [EI 30],
+  [#fr("EI 30")],
   [s = 150],
-  [EI 60],
+  [#fr("EI 60")],
   [s = 150],
-  [EI 90-M],
+  [#fr("EI 90-M")],
   [s = 250],
-  [EI 120-M],
+  [#fr("EI 120-M")],
   [s = 250],
-  [EI 180-M],
+  [#fr("EI 180-M")],
   [s = 360],
-  [EI 240-M],
+  [#fr("EI 240-M")],
   [s = 360],
   caption: [Murature non portanti in blocchi di pietra squadrata (Requisiti E, I, M)],
 ) <tab_s02_murature_non_portanti_blocchi_4>
 
 ==== Murature portanti di blocchi
 
-+ @tab_murature_portanti_blocchi riporta i valori minimi espressi in millimetri dello spessore~s di murature portanti di blocchi (escluso l'intonaco) esposte su un lato, sufficienti a garantire i requisiti REI o REI-M per le classi indicate, con le seguenti limitazioni:
++ @tab_murature_portanti_blocchi riporta i valori minimi espressi in millimetri dello spessore~s di murature portanti di blocchi (escluso l'intonaco) esposte su un lato, sufficienti a garantire i requisiti #fr("REI") o #fr("REI-M") per le classi indicate, con le seguenti limitazioni:
   + rapporto h/s ≤ 20;
 
-  + per i requisiti REI:
+  + per i requisiti #fr("REI"):
     + $h ≤ qty("8", "m")$, dove h è l'altezza della parete fra due solai o elementi di irrigidimento con equivalente funzione di vincolo dei solai;
 
-  + per i requisiti REI-M:
+  + per i requisiti #fr("REI-M"):
     + $h ≤ qty("4", "m")$, dove h è l'altezza della parete fra due solai o elementi di irrigidimento con equivalente funzione di vincolo dei solai;
 
     + presenza di #qty("10", "mm") di intonaco su ambedue le facce.
@@ -2303,13 +2303,13 @@
     th[REI \ 30],
     th[REI \ 60],
     th[REI \ 90],
-    th[REI 120],
-    th[REI 180],
-    th[REI 240],
-    th[REI 90-M],
-    th[REI 120-M],
-    th[REI 180-M],
-    th[REI 240-M],
+    th[#fr("REI 120")],
+    th[#fr("REI 180")],
+    th[#fr("REI 240")],
+    th[#fr("REI 90-M")],
+    th[#fr("REI 120-M")],
+    th[#fr("REI 180-M")],
+    th[#fr("REI 240-M")],
   ),
   [Laterizio [1]],
   [Pieno \ (foratura ≤~15%)],
@@ -2393,9 +2393,9 @@
 
 + @tab_s02_solette_piene_solai_alleggeriti_1 riporta i valori minimi espressi in millimetri dello spessore totale~H di solette e solai, della distanza~a dall'asse delle armature longitudinali alla superficie esposta sufficienti a garantire il requisito~R per le classi indicate.
 
-+ Per garantire i requisiti di tenuta e isolamento i solai di cui a @tab_s02_solette_piene_solai_alleggeriti_1 devono presentare uno strato pieno di materiale isolante, non combustibile e con conducibilità termica non superiore a quella del calcestruzzo, di cui almeno una parte in calcestruzzo armato. @tab_s02_solette_piene_solai_alleggeriti_2 riporta i valori minimi espressi in millimetri dello spessore~h dello strato di materiale isolante e della parte~d~di c.a., sufficienti a garantire i requisiti EI per le classi indicate. <item:spessori_solai_requisiti_ei>
++ Per garantire i requisiti di tenuta e isolamento i solai di cui a @tab_s02_solette_piene_solai_alleggeriti_1 devono presentare uno strato pieno di materiale isolante, non combustibile e con conducibilità termica non superiore a quella del calcestruzzo, di cui almeno una parte in calcestruzzo armato. @tab_s02_solette_piene_solai_alleggeriti_2 riporta i valori minimi espressi in millimetri dello spessore~h dello strato di materiale isolante e della parte~d~di c.a., sufficienti a garantire i requisiti #fr("EI") per le classi indicate. <item:spessori_solai_requisiti_ei>
 
-+ Gli spessori h e d del precedente @item:spessori_solai_requisiti_ei, sono sufficienti a garantire i requisiti EI anche per tipologie di solai diverse da quelle riportate in @tab_s02_solette_piene_solai_alleggeriti_1.
++ Gli spessori h e d del precedente @item:spessori_solai_requisiti_ei, sono sufficienti a garantire i requisiti #fr("EI") anche per tipologie di solai diverse da quelle riportate in @tab_s02_solette_piene_solai_alleggeriti_1.
 
 #nota[Nel caso di interposizione di uno strato di materiale combustibile (es.~strato di materiale per il contenimento energetico o per l'isolamento acustico,~...) lo spessore di quest'ultimo non concorre a determinare lo spessore h.]
 
@@ -2563,9 +2563,9 @@
 
   + area complessiva di armatura $A_S$~≤ 0,04~$A_C$ area della sezione trasversale del pilastro.
 
-+ @tab_s02_travi_pilastri_pareti_calcestruzzo_armato_ordinario_precompresso_3 riporta i valori minimi (mm) dello spessore s e della distanza a dall'asse delle armature longitudinali alla superficie esposta sufficienti a garantire i requisiti REI o REI-M per le classi indicate di pareti portanti esposte su uno o due lati che rispettano le limitazione: altezza effettiva della parete (da nodo a nodo) ≤~#qty("6", "m") (per pareti di piani intermedi) oppure ≤~#qty("4,5", "m") (per pareti dell'ultimo piano o per edifici monopiano).
++ @tab_s02_travi_pilastri_pareti_calcestruzzo_armato_ordinario_precompresso_3 riporta i valori minimi (mm) dello spessore s e della distanza a dall'asse delle armature longitudinali alla superficie esposta sufficienti a garantire i requisiti #fr("REI") o #fr("REI-M") per le classi indicate di pareti portanti esposte su uno o due lati che rispettano le limitazione: altezza effettiva della parete (da nodo a nodo) ≤~#qty("6", "m") (per pareti di piani intermedi) oppure ≤~#qty("4,5", "m") (per pareti dell'ultimo piano o per edifici monopiano).
 
-+ @tab_s02_travi_pilastri_pareti_calcestruzzo_armato_ordinario_precompresso_4 riporta i valori minimi (mm) dello spessore s sufficiente a garantire i requisiti EI o EI-M per le classi indicate di pareti non portanti esposte su un lato che rispettano entrambe le seguenti limitazioni:
++ @tab_s02_travi_pilastri_pareti_calcestruzzo_armato_ordinario_precompresso_4 riporta i valori minimi (mm) dello spessore s sufficiente a garantire i requisiti #fr("EI") o #fr("EI-M") per le classi indicate di pareti non portanti esposte su un lato che rispettano entrambe le seguenti limitazioni:
   + altezza effettiva della parete (da nodo a nodo) ≤~#qty("6", "m") (per pareti di piani intermedi) oppure ≤~#qty("4,5", "m") (per pareti dell'ultimo piano o per edifici monopiano);
 
   + rapporto tra altezza di libera inflessione e spessore <~40.
@@ -2656,22 +2656,22 @@
   columns: (1fr, 1fr, 1fr),
   align: (left + horizon, left + horizon, left + horizon),
   table.header(th[Classe], th[Esposto su un lato], th[Esposto su due lati]),
-  [REI 30],
+  [#fr("REI 30")],
   [s = 120; a = 10],
   [s = 120; a = 10],
-  [REI 60],
+  [#fr("REI 60")],
   [s = 130; a = 10],
   [s = 140; a = 10],
-  [REI 90-M],
+  [#fr("REI 90-M")],
   [s = 140; a = 25],
   [s = 170; a = 25],
-  [REI 120-M],
+  [#fr("REI 120-M")],
   [s = 160; a = 35],
   [s = 220; a = 35],
-  [REI 180-M],
+  [#fr("REI 180-M")],
   [s = 210; a = 50],
   [s = 270; a = 55],
-  [REI 240-M],
+  [#fr("REI 240-M")],
   [s = 270; a = 60],
   [s = 350; a = 60],
   table.cell(
@@ -2684,17 +2684,17 @@
   columns: (1fr, 1fr),
   align: (left + horizon, left + horizon),
   table.header(th[Classe], th[Esposto su un lato]),
-  [EI 30],
+  [#fr("EI 30")],
   [s = 60],
-  [EI 60],
+  [#fr("EI 60")],
   [s = 80],
-  [EI 90],
+  [#fr("EI 90")],
   [s = 100],
-  [EI 120-M],
+  [#fr("EI 120-M")],
   [s = 120],
-  [EI 180-M],
+  [#fr("EI 180-M")],
   [s = 150],
-  [EI 240-M],
+  [#fr("EI 240-M")],
   [s = 175],
   caption: [Pareti non portanti in cemento armato (requisiti E, I, M)],
 ) <tab_s02_travi_pilastri_pareti_calcestruzzo_armato_ordinario_precompresso_4>

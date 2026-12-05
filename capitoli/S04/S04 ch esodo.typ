@@ -236,7 +236,7 @@
   align: (left + horizon, left + horizon, left + horizon),
   table.header(th[Criterio], th[Caratteristiche], th[Esempio]),
   [1],
-  [La porzione di chiusura d'ambito dell'opera da costruzione su cui è collocata la via d'esodo esterna (orizzontale o verticale, anche adiacente all'opera da costruzione) deve possedere caratteristiche di resistenza al fuoco non inferiori a EI~30, oppure E~30 nel caso di vie d'esodo realizzate con materiali e strutture incombustibili. \ Tale porzione è ottenuta come _area di influenza_ della proiezione del piano di calpestio della via d'esodo sulla costruzione con $r_"offset"$ pari a #qty("1,80", "m"). \ La porzione ottenuta è prolungata perpendicolarmente fino al più basso _piano di riferimento_ o fino a terra. \ Gli infissi, anche parzialmente ricompresi nella porzione, devono avere pari classe di resistenza al fuoco.],
+  [La porzione di chiusura d'ambito dell'opera da costruzione su cui è collocata la via d'esodo esterna (orizzontale o verticale, anche adiacente all'opera da costruzione) deve possedere caratteristiche di resistenza al fuoco non inferiori a #fr("EI 30"), oppure #fr("E 30") nel caso di vie d'esodo realizzate con materiali e strutture incombustibili. \ Tale porzione è ottenuta come _area di influenza_ della proiezione del piano di calpestio della via d'esodo sulla costruzione con $r_"offset"$ pari a #qty("1,80", "m"). \ La porzione ottenuta è prolungata perpendicolarmente fino al più basso _piano di riferimento_ o fino a terra. \ Gli infissi, anche parzialmente ricompresi nella porzione, devono avere pari classe di resistenza al fuoco.],
   [ ],
   [2],
   [La via d'esodo esterna (orizzontale o verticale) deve essere distaccata di almeno #qty("2,50", "m") dall'opera da costruzione, da aperture di smaltimento o di evacuazione di fumi e calore dell'incendio. \ Deve essere collegata alle porte di piano tramite passerelle realizzate con materiali incombustibili. Le passerelle devono essere protette dall'incendio tramite l'adozione della soluzione del criterio~1.],
@@ -623,12 +623,12 @@
 + Il numero minimo di vie d'esodo verticali ed orizzontali per ciascun ambito dell'attività è determinato in relazione ai vincoli imposti da @ch_esodo_vie_desodo_ed_uscite_indipendenti per il numero minimo di vie d'esodo e da @ch_esodo_corridoi_ciechi per l'ammissibilità dei corridoi ciechi.
 
 + Al fine di evitare la diffusione degli effluenti dell'incendio alle vie d'esodo:
-  + le vie di esodo verticali che collegano i compartimenti dell'attività devono essere _protette_ da vani con resistenza al fuoco determinata secondo @ch_resistenza_al_fuoco e comunque non inferiore alla classe~30 con chiusure dei varchi di comunicazione almeno E~30-$S_a$;
+  + le vie di esodo verticali che collegano i compartimenti dell'attività devono essere _protette_ da vani con resistenza al fuoco determinata secondo @ch_resistenza_al_fuoco e comunque non inferiore alla classe~30 con chiusure dei varchi di comunicazione almeno #fr("E 30-Sa");
 
 
 #nota[Ad esempio, non è necessario proteggere la scala che scende da un soppalco inserito nello stesso compartimento e si possono impiegare _scale_ _senza protezione_ all'interno dei _compartimenti multipiano_ (@ch_compartimentazione).]
 
-+ per le vie d'esodo verticali _a prova di fumo_ proveniente dai compartimenti collegati è ammesso l'impiego di chiusure dei varchi di comunicazione almeno E~30.
++ per le vie d'esodo verticali _a prova di fumo_ proveniente dai compartimenti collegati è ammesso l'impiego di chiusure dei varchi di comunicazione almeno #fr("E 30").
 
 + Al fine di evitare la diffusione degli effluenti dell'incendio alle vie d'esodo fuori terra, qualora l'edificio abbia piani a quota <~#qty("-5", "m"), le vie d'esodo interrate, se non a prova di fumo, devono essere inserite in compartimento distinto dalle vie d'esodo fuori terra.
 
@@ -729,7 +729,7 @@
 + Si considerano _indipendenti_ coppie di vie d'esodo orizzontali per le quali sia verificata almeno una delle seguenti condizioni: <item:indipendenza_vie_esodo_orizzontali>
   + l'angolo formato dai percorsi rettilinei sia ≥~#qty("45", "deg");
 
-  + tra i percorsi esista separazione di adeguata resistenza al fuoco a tutta altezza con caratteristiche di resistenza al fuoco non inferiori a EI~30.
+  + tra i percorsi esista separazione di adeguata resistenza al fuoco a tutta altezza con caratteristiche di resistenza al fuoco non inferiori a #fr("EI 30").
 
 + Si considerano _indipendenti_ coppie di uscite da un _locale_ o da uno _spazio a cielo libero_ per le quali sia verificata almeno una delle condizioni del @item:indipendenza_vie_esodo_orizzontali per i percorsi di raggiungimento.
 
@@ -907,7 +907,7 @@
   [Nessuna],
   table.cell(
     colspan: 3,
-  )[Gli ambiti serviti devono avere densità di affollamento ≤~#qty("0,4", "persone/m^2") e, se aperti al pubblico, affollamento complessivo ≤~300~occupanti, altrimenti affollamento complessivo ≤~500~occupanti. In tali ambiti non è ammessa presenza di sostanze o miscele pericolose in quantità significative, o di lavorazioni pericolose ai fini dell'incendio. Ciascun locale dove gli occupanti possono dormire deve essere protetto ed avere chiusure almeno E~30-$S_a$. \ [1] Se costituita da più porzioni continue con caratteristiche differenti, la _max lunghezza omessa_~$L_"om"$ è calcolata come _media pesata_, senza considerare le porzioni con~$L_"om"$ _illimitata_ (esempio in @tab_s04_corridoi_ciechi_5). Le caratteristiche di protezione dovrebbero essere crescenti nel senso dell'esodo. \ [2] Gli ambiti serviti siano sorvegliati da IRAI di livello di prestazione~III (@ch_irai) e sia prevista gestione della sicurezza di livello di prestazione~II (@ch_gestione_sicurezza).],
+  )[Gli ambiti serviti devono avere densità di affollamento ≤~#qty("0,4", "persone/m^2") e, se aperti al pubblico, affollamento complessivo ≤~300~occupanti, altrimenti affollamento complessivo ≤~500~occupanti. In tali ambiti non è ammessa presenza di sostanze o miscele pericolose in quantità significative, o di lavorazioni pericolose ai fini dell'incendio. Ciascun locale dove gli occupanti possono dormire deve essere protetto ed avere chiusure almeno #fr("E 30-Sa"). \ [1] Se costituita da più porzioni continue con caratteristiche differenti, la _max lunghezza omessa_~$L_"om"$ è calcolata come _media pesata_, senza considerare le porzioni con~$L_"om"$ _illimitata_ (esempio in @tab_s04_corridoi_ciechi_5). Le caratteristiche di protezione dovrebbero essere crescenti nel senso dell'esodo. \ [2] Gli ambiti serviti siano sorvegliati da IRAI di livello di prestazione~III (@ch_irai) e sia prevista gestione della sicurezza di livello di prestazione~II (@ch_gestione_sicurezza).],
   caption: [Condizioni per l'omissione di porzione di corridoio cieco],
 ) <tab_s04_corridoi_ciechi_3>
 

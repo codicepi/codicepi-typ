@@ -155,7 +155,7 @@
 
 #nota[Ad esempio: le tubazioni del servizio comune di utenze di un edificio di civile abitazione alimentato dall'impianto gas, cioè le sottocolonne e le colonne montanti, devono essere installate all'esterno, sulla facciata dell'edificio servito.]
 
-+ In caso di eventuali brevi attraversamenti di locali, le tubazioni di cui al @item:installazione_esterna_condutture_gas devono essere poste in guaina di classe europea A1 di reazione al fuoco, aerata alle due estremità verso l'esterno e di diametro superiore di almeno #qty("20", "mm") rispetto alla tubazione interna.
++ In caso di eventuali brevi attraversamenti di locali, le tubazioni di cui al @item:installazione_esterna_condutture_gas devono essere poste in guaina di classe europea #fr("A1") di reazione al fuoco, aerata alle due estremità verso l'esterno e di diametro superiore di almeno #qty("20", "mm") rispetto alla tubazione interna.
 
 + È consentita l'installazione delle condutture all'interno delle opere da costruzione, a condizione che sia effettuata la valutazione del rischio di atmosfere esplosive (@ch_aree_atmosfere_esplosive).
 

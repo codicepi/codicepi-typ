@@ -68,7 +68,7 @@
 
 ==== Soluzioni conformi per il livello di prestazione III
 
-+ Si applicano le soluzioni conformi per il livello di prestazione II, impiegando elementi a tenuta di fumo ($S_a$) per la realizzazione dei compartimenti antincendio.
++ Si applicano le soluzioni conformi per il livello di prestazione II, impiegando elementi a tenuta di fumo (#fr("Sa")) per la realizzazione dei compartimenti antincendio.
 
 ==== Soluzioni alternative
 
@@ -141,7 +141,7 @@
 + Il _filtro_ è un _compartimento antincendio_ dotato di tutte le seguenti ulteriori caratteristiche:
   + avente classe di resistenza al fuoco ≥~#qty("30", "minuti");
 
-  + munito di due o più chiusure dei varchi almeno E~30-$S_a$;
+  + munito di due o più chiusure dei varchi almeno #fr("E 30-Sa");
 
   + avente carico di incendio specifico $#q_f ≤ qty("50", "MJ/m^2")$;
 
@@ -164,7 +164,7 @@
 
 + areato direttamente verso l'esterno con aperture di superficie utile complessiva ≥~#qty("1", "m^2"). Tali aperture devono essere permanentemente aperte o dotate di chiusure apribili in modo automatico in caso di incendio. È escluso l'impiego di condotti.
 
-+ Per i varchi del _filtro a prova di fumo_ è ammesso l'impiego di chiusure E~30.
++ Per i varchi del _filtro a prova di fumo_ è ammesso l'impiego di chiusure #fr("E 30").
 
 ==== Superfici vulnerabili di chiusura esterna del compartimento
 
@@ -470,7 +470,7 @@
 
 #nota[Ad esempio, per il _filtro_ o per la _scala d'esodo protetta_ è prescritta la classe minima di resistenza al fuoco pari a~30.]
 
-+ In caso di compartimenti adiacenti afferenti a diversi _responsabili di attività_, gli elementi di separazione tra tali compartimenti devono avere caratteristiche di resistenza al fuoco non inferiori a EI~60.
++ In caso di compartimenti adiacenti afferenti a diversi _responsabili di attività_, gli elementi di separazione tra tali compartimenti devono avere caratteristiche di resistenza al fuoco non inferiori a #fr("EI 60").
 
 #nota[L'obiettivo è di proteggere l'attività dai _terzi confinanti_ mediante elementi di separazione dotati di un livello minimo di resistenza al fuoco.]
 
@@ -480,7 +480,7 @@
 
 + Tutte le chiusure dei varchi di comunicazione tra compartimenti devono possedere analoga classe di resistenza al fuoco ed essere munite di _dispositivo di autochiusura_ (es.~porte) o essere mantenute permanentemente chiuse (es.~sportelli di cavedi impiantistici).
 
-+ Tutte le chiusure dei varchi tra compartimenti e vie di esodo di una stessa attività dovrebbero essere almeno a tenuta (E) ed a tenuta di fumi freddi ($S_a$). Non è normalmente richiesto il requisito di isolamento (I) e di irraggiamento (W).
++ Tutte le chiusure dei varchi tra compartimenti e vie di esodo di una stessa attività dovrebbero essere almeno a tenuta (E) ed a tenuta di fumi freddi (#fr("Sa")). Non è normalmente richiesto il requisito di isolamento (I) e di irraggiamento (W).
 
 + Le porte tagliafuoco installate lungo le principali vie di passaggio degli occupanti dovrebbero essere preferibilmente munite di _fermo elettromagnetico in apertura_, asservito ad IRAI.
 

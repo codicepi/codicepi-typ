@@ -215,7 +215,7 @@
 
 + Le aree di tipo~TM1 con carico di incendio specifico $#q_f > qty("200", "MJ/m^2")$ dotate di misura di controllo dell'incendio (@ch_controllo_incendio) di livello di prestazione~IV possono comunicare con le aree di tipo TA.
 
-+ Sono ammesse comunicazioni di tipo protetto con chiusure almeno E~30-Sa tra le attività di tipo~SC prive di aree di tipo~TA e altre attività.
++ Sono ammesse comunicazioni di tipo protetto con chiusure almeno #fr("E 30-Sa") tra le attività di tipo~SC prive di aree di tipo~TA e altre attività.
 
 ==== Esodo
 

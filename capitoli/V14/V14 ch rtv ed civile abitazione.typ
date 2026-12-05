@@ -323,4 +323,4 @@ TZ: altre aree.
 
 + Le canne fumarie devono essere dotate di adeguato isolamento termico o distanza di separazione da elementi combustibili negli attraversamenti al fine di non costituire causa d'incendio.
 
-#nota[Ad esempio, come previsto dalla norma UNI~10683, ove applicabile, oppure utilizzando materiali di opportuna classe di resistenza al fuoco G (capitolo~S.2).]
+#nota[Ad esempio, come previsto dalla norma UNI~10683, ove applicabile, oppure utilizzando materiali di opportuna classe di resistenza al fuoco #fr("G") (capitolo~S.2).]

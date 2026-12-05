@@ -135,7 +135,7 @@
 + Le aree~TA devono essere compartimentate rispetto alle aree~TK2, oppure devono essere interposte distanze di separazione (@ch_compartimentazione) assumendo il carico d'incendio specifico delle aree~TK2 $#q_f ≥ qty("600", "MJ/m^2")$.
 
 + Sono ammesse le seguenti comunicazioni tra diverse attività (@ch_compartimentazione):
-  + di tipo protetto e chiusure almeno E~30-$S_a$ tra le attività commerciali con aree di tipo TB1 o TB2 ed _altre attività_, con sistemi d'esodo indipendenti;
+  + di tipo protetto e chiusure almeno #fr("E 30-Sa") tra le attività commerciali con aree di tipo TB1 o TB2 ed _altre attività_, con sistemi d'esodo indipendenti;
 
 #nota[Si ammettono comunicazioni delle aree TB1 o TB2 anche verso attività industriali produttive o artigianali.]
 
